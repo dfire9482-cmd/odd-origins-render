@@ -1,0 +1,28 @@
+name: collect parts
+on:
+  workflow_dispatch:
+    inputs:
+      run_id: {description: 'render run id', required: true}
+      video: {description: 'video id', required: true}
+permissions:
+  contents: write
+  actions: read
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: ${{ inputs.run_id }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          pattern: ${{ inputs.video }}_part*
+          path: dl
+      - name: push the part videos to branch out-${{ inputs.video }}
+        run: |
+          mkdir -p out && find dl -name '${{ inputs.video }}_part*.mp4' -exec cp {} out/ \;
+          ls -la out
+          git config user.name "render-bot"; git config user.email "render-bot@users.noreply.github.com"
+          git checkout --orphan out-${{ inputs.video }}
+          git rm -rq --cached . ; git add out ; git commit -qm "${{ inputs.video }} parts"
+          git push -f origin out-${{ inputs.video }}
