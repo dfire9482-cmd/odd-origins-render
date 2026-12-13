@@ -25,7 +25,10 @@ jobs:
         working-directory: bubble_render
         run: python3 render_part.py ${{ matrix.part }} ${{ matrix.start }} ${{ matrix.end }} ../out
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
           name: bubble_part${{ matrix.part }}
-          path: out/bubble_part${{ matrix.part }}.mp4
+          path: |
+            out/bubble_part${{ matrix.part }}.mp4
+            out/frames_part${{ matrix.part }}/
           retention-days: 3

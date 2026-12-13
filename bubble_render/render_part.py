@@ -40,6 +40,6 @@ vid = os.path.basename(here).replace('_render', ''); mp4 = os.path.join(out, f'{
 # the fps filter then repeated frames - right frame count, only ~42 % unique frames. Never encode still sequences that way.)
 subprocess.check_call(['ffmpeg', '-v', 'error', '-y', '-framerate', '60', '-start_number', str(a), '-i', os.path.join(fdir, 'f%05d.jpg'), '-frames:v', str(total),
                        '-c:v', 'libx264', '-preset', 'slow', '-crf', '14', '-pix_fmt', 'yuv420p', '-profile:v', 'high', '-g', '120', '-r', '60', '-an', tmp])
-n = int(subprocess.check_output(['ffprobe', '-v', 'error', '-count_frames', '-select_streams', 'v:0', '-show_entries', 'stream=nb_read_frames', '-of', 'csv=p=0', tmp]).decode())
+n = int(re.sub(r'\D', '', subprocess.check_output(['ffprobe', '-v', 'error', '-count_frames', '-select_streams', 'v:0', '-show_entries', 'stream=nb_read_frames', '-of', 'csv=p=0', tmp]).decode()) or 0)   # ffprobe can print '190,'
 shutil.copyfile(tmp, mp4)
 print(f'\nDONE part {part}: {n} frames (expected {total}) -> {mp4}  ({os.path.getsize(mp4) / 1e6:.1f} MB)', 'OK' if n == total else '!! FRAME COUNT MISMATCH')
