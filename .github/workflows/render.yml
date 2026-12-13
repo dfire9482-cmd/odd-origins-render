@@ -1,0 +1,31 @@
+name: render bubble
+on: workflow_dispatch
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        include: [{"part": 1, "start": 0, "end": 189}, {"part": 2, "start": 190, "end": 379}, {"part": 3, "start": 380, "end": 569}, {"part": 4, "start": 570, "end": 759}, {"part": 5, "start": 760, "end": 949}, {"part": 6, "start": 950, "end": 1139}, {"part": 7, "start": 1140, "end": 1329}, {"part": 8, "start": 1330, "end": 1519}, {"part": 9, "start": 1520, "end": 1709}, {"part": 10, "start": 1710, "end": 1899}, {"part": 11, "start": 1900, "end": 2089}, {"part": 12, "start": 2090, "end": 2279}, {"part": 13, "start": 2280, "end": 2469}, {"part": 14, "start": 2470, "end": 2659}, {"part": 15, "start": 2660, "end": 2849}, {"part": 16, "start": 2850, "end": 3039}, {"part": 17, "start": 3040, "end": 3229}, {"part": 18, "start": 3230, "end": 3419}, {"part": 19, "start": 3420, "end": 3609}, {"part": 20, "start": 3610, "end": 3799}]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 20}
+      - name: libraries
+        run: |
+          sudo apt-get -qq update
+          sudo apt-get -qq install -y ffmpeg libnss3 libatk1.0-0 libatk-bridge2.0-0 libcups2 libgbm1 libxkbcommon0 libxcomposite1 libxdamage1 libxrandr2 libpango-1.0-0 libcairo2 libxshmfence1 >/dev/null
+          sudo apt-get -qq install -y libasound2t64 >/dev/null || sudo apt-get -qq install -y libasound2 >/dev/null
+      - name: remotion
+        working-directory: bubble_render
+        run: npm install --no-audit --no-fund --loglevel=error && npx remotion browser ensure
+      - name: render part ${{ matrix.part }}
+        working-directory: bubble_render
+        run: python3 render_part.py ${{ matrix.part }} ${{ matrix.start }} ${{ matrix.end }} ../out
+      - uses: actions/upload-artifact@v4
+        with:
+          name: bubble_part${{ matrix.part }}
+          path: out/bubble_part${{ matrix.part }}.mp4
+          retention-days: 3
