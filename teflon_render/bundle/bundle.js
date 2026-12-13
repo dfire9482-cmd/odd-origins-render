@@ -1,7 +1,7 @@
 /******/ (() => { // webpackBootstrap
 /******/ 	var __webpack_modules__ = ({
 
-/***/ 3102
+/***/ 8685
 (__unused_webpack_module, __unused_webpack___webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -102537,17 +102537,17 @@ class ColourEffect extends Effect {
   }
 }
 
-;// ./src/videos/bubble/timeline.ts
+;// ./src/videos/teflon/timeline.ts
 const FPS = 30;
-const OLD_TOTAL = 1900;
-const WORDS = [["Two", 0, 0.185], ["men", 0.185, 0.43], ["invented", 0.43, 0.85], ["something", 0.85, 1.43], ["nobody", 1.43, 2.039], ["wanted.", 2.039, 2.41], ["Twice.", 2.57, 3.18], ["In", 3.42, 4.09], ["1957,", 4.09, 4.96], ["in", 5.05, 5.229], ["a", 5.229, 5.49], ["garage", 5.49, 5.92], ["in", 5.92, 6.18], ["Hawthorne,", 6.18, 6.662], ["New", 6.662, 6.89], ["Jersey,", 6.89, 7.2], ["engineer", 7.28, 7.92], ["Alfred", 7.92, 8.15], ["Fielding", 8.15, 8.599], ["and", 8.599, 8.83], ["Swiss", 8.83, 8.99], ["inventor", 8.99, 9.57], ["Marc", 9.57, 9.79], ["Chavannes", 9.79, 10.19], ["sealed", 10.19, 10.57], ["two", 10.57, 10.95], ["shower", 10.95, 11.19], ["curtains", 11.19, 11.66], ["together.", 11.66, 12.18], ["Air", 12.34, 12.53], ["got", 12.53, 12.67], ["trapped", 12.67, 13.3], ["in", 13.3, 13.52], ["neat", 13.52, 13.69], ["little", 13.69, 14.16], ["bubbles,", 14.16, 14.53], ["and", 14.62, 14.82], ["they", 14.82, 15.02], ["were", 15.02, 15.33], ["sure", 15.33, 15.61], ["they'd", 15.61, 15.728], ["found", 15.728, 15.84], ["the", 15.84, 16.12], ["future", 16.12, 16.43], ["of", 16.43, 16.6], ["home", 16.6, 17.01], ["decor:", 17.01, 17.31], ["textured", 17.4, 18.124], ["plastic", 18.124, 18.5], ["wallpaper.", 18.5, 19.33], ["Nobody", 19.57, 20.23], ["bought", 20.23, 20.418], ["it.", 20.418, 20.63], ["Who", 20.79, 20.99], ["wants", 20.99, 21.09], ["to", 21.09, 21.24], ["live", 21.24, 21.67], ["inside", 21.67, 22.02], ["a", 22.02, 22.36], ["padded", 22.36, 22.57], ["room?", 22.57, 22.79], ["So", 23.02, 23.276], ["they", 23.276, 23.62], ["tried", 23.62, 23.87], ["again,", 23.87, 24.3], ["as", 24.38, 24.5], ["greenhouse", 24.5, 25.11], ["insulation", 25.11, 26.14], ["to", 26.14, 26.34], ["keep", 26.34, 26.48], ["plants", 26.48, 26.69], ["warm.", 26.69, 26.9], ["The", 27.06, 27.278], ["bubbles", 27.278, 27.715], ["didn't", 27.715, 27.933], ["keep", 27.933, 28.13], ["much", 28.13, 28.29], ["of", 28.29, 28.53], ["anything", 28.53, 29.242], ["warm.", 29.242, 29.46], ["Another", 29.62, 30.23], ["flop.", 30.23, 30.54], ["Two", 30.77, 31.008], ["failures,", 31.008, 31.72], ["one", 31.8, 32.07], ["garage,", 32.07, 32.65], ["and", 32.73, 32.981], ["rolls", 32.981, 33.31], ["of", 33.31, 33.57], ["plastic", 33.57, 33.986], ["piling", 33.986, 34.45], ["up.", 34.45, 34.74], ["They", 34.9, 35.062], ["started", 35.062, 35.387], ["a", 35.387, 35.56], ["company", 35.56, 36.12], ["anyway", 36.12, 36.42], ["and", 36.42, 36.686], ["called", 36.686, 36.97], ["it", 36.97, 37.24], ["Sealed", 37.24, 37.498], ["Air.", 37.498, 37.66], ["Then", 37.83, 38.026], ["their", 38.026, 38.222], ["marketer,", 38.222, 38.81], ["Frederick", 38.89, 39.532], ["Bowers,", 39.532, 39.96], ["heard", 40.04, 40.26], ["some", 40.26, 41.05], ["news.", 41.05, 41.34], ["IBM", 41.5, 41.68], ["was", 41.68, 42.15], ["about", 42.15, 42.53], ["to", 42.53, 42.84], ["ship", 42.84, 43.1], ["its", 43.1, 43.45], ["new", 43.45, 43.767], ["1401", 43.767, 44], ["computer,", 44, 44.9], ["a", 44.99, 45.11], ["delicate,", 45.11, 45.75], ["expensive", 45.83, 46.52], ["machine,", 46.52, 47.2], ["and", 47.29, 47.42], ["it", 47.42, 47.75], ["needed", 47.75, 48.02], ["protecting", 48.02, 48.69], ["on", 48.69, 48.81], ["the", 48.81, 49], ["road.", 49, 49.19], ["Bowers", 49.42, 49.75], ["had", 49.75, 50.012], ["a", 50.012, 50.28], ["roll", 50.28, 50.49], ["of", 50.49, 50.604], ["failed", 50.604, 50.9], ["wallpaper.", 50.9, 51.59], ["IBM", 51.75, 52.313], ["said", 52.313, 52.84], ["yes.", 52.84, 53.44], ["Packing", 53.68, 53.994], ["companies", 53.994, 54.465], ["everywhere", 54.465, 55.249], ["followed,", 55.249, 55.72], ["and", 55.8, 55.973], ["the", 55.973, 56.11], ["wallpaper", 56.11, 56.61], ["nobody", 56.61, 57.183], ["wanted", 57.183, 57.56], ["ended", 57.56, 57.84], ["up", 57.84, 58.047], ["inside", 58.047, 58.54], ["millions", 58.54, 58.82], ["of", 58.82, 59.084], ["boxes.", 59.084, 59.43], ["And", 59.66, 59.79], ["somewhere,", 59.79, 60.46], ["right", 60.54, 60.9], ["now,", 60.9, 61.26], ["somebody", 61.35, 62.11], ["just", 62.11, 62.29], ["popped", 62.29, 62.62], ["a", 62.62, 62.83], ["bubble.", 62.83, 63.09]];
-const CAPS = [[0, 2], [3, 5], [6, 6], [7, 8], [9, 11], [12, 13], [14, 15], [16, 18], [19, 21], [22, 24], [25, 27], [28, 28], [29, 31], [32, 34], [35, 35], [36, 38], [39, 41], [42, 44], [45, 46], [47, 49], [50, 52], [53, 55], [56, 58], [59, 60], [61, 63], [64, 64], [65, 67], [68, 70], [71, 71], [72, 74], [75, 77], [78, 79], [80, 81], [82, 83], [84, 85], [86, 88], [89, 91], [92, 94], [95, 97], [98, 100], [101, 101], [102, 104], [105, 106], [107, 109], [110, 112], [113, 115], [116, 118], [119, 120], [121, 122], [123, 125], [126, 128], [129, 129], [130, 132], [133, 135], [136, 136], [137, 139], [140, 142], [143, 143], [144, 146], [147, 149], [150, 152], [153, 154], [155, 156], [157, 158], [159, 161], [162, 163]];
-const SHOT_START = { "hook": 0, "twice": 77, "garage": 103, "curtains": 218, "bubbles": 370, "decor": 439, "nobody": 587, "padded": 624, "green": 691, "cold": 812, "flop": 889, "pile": 923, "company": 1047, "bowers": 1135, "ibm": 1245, "delicate": 1350, "road": 1419, "roll": 1483, "yes": 1552, "follow": 1610, "boxes": 1674, "end": 1790, "pop": 1840 };
-const SHOT_REAL = { "hook": 0, "twice": 2.57, "garage": 3.42, "curtains": 7.28, "bubbles": 12.34, "decor": 14.62, "nobody": 19.57, "padded": 20.79, "green": 23.02, "cold": 27.06, "flop": 29.62, "pile": 30.77, "company": 34.9, "bowers": 37.83, "ibm": 41.5, "delicate": 44.99, "road": 47.29, "roll": 49.42, "yes": 51.75, "follow": 53.68, "boxes": 55.8, "end": 59.66, "pop": 61.35 };
-const WORDS_REAL = [["Two", 0, 0.185], ["men", 0.185, 0.43], ["invented", 0.43, 0.85], ["something", 0.85, 1.43], ["nobody", 1.43, 2.039], ["wanted.", 2.039, 2.41], ["Twice.", 2.57, 3.18], ["In", 3.42, 4.09], ["1957,", 4.09, 4.96], ["in", 5.05, 5.229], ["a", 5.229, 5.49], ["garage", 5.49, 5.92], ["in", 5.92, 6.18], ["Hawthorne,", 6.18, 6.662], ["New", 6.662, 6.89], ["Jersey,", 6.89, 7.2], ["engineer", 7.28, 7.92], ["Alfred", 7.92, 8.15], ["Fielding", 8.15, 8.599], ["and", 8.599, 8.83], ["Swiss", 8.83, 8.99], ["inventor", 8.99, 9.57], ["Marc", 9.57, 9.79], ["Chavannes", 9.79, 10.19], ["sealed", 10.19, 10.57], ["two", 10.57, 10.95], ["shower", 10.95, 11.19], ["curtains", 11.19, 11.66], ["together.", 11.66, 12.18], ["Air", 12.34, 12.53], ["got", 12.53, 12.67], ["trapped", 12.67, 13.3], ["in", 13.3, 13.52], ["neat", 13.52, 13.69], ["little", 13.69, 14.16], ["bubbles,", 14.16, 14.53], ["and", 14.62, 14.82], ["they", 14.82, 15.02], ["were", 15.02, 15.33], ["sure", 15.33, 15.61], ["they'd", 15.61, 15.728], ["found", 15.728, 15.84], ["the", 15.84, 16.12], ["future", 16.12, 16.43], ["of", 16.43, 16.6], ["home", 16.6, 17.01], ["decor:", 17.01, 17.31], ["textured", 17.4, 18.124], ["plastic", 18.124, 18.5], ["wallpaper.", 18.5, 19.33], ["Nobody", 19.57, 20.23], ["bought", 20.23, 20.418], ["it.", 20.418, 20.63], ["Who", 20.79, 20.99], ["wants", 20.99, 21.09], ["to", 21.09, 21.24], ["live", 21.24, 21.67], ["inside", 21.67, 22.02], ["a", 22.02, 22.36], ["padded", 22.36, 22.57], ["room?", 22.57, 22.79], ["So", 23.02, 23.276], ["they", 23.276, 23.62], ["tried", 23.62, 23.87], ["again,", 23.87, 24.3], ["as", 24.38, 24.5], ["greenhouse", 24.5, 25.11], ["insulation", 25.11, 26.14], ["to", 26.14, 26.34], ["keep", 26.34, 26.48], ["plants", 26.48, 26.69], ["warm.", 26.69, 26.9], ["The", 27.06, 27.278], ["bubbles", 27.278, 27.715], ["didn't", 27.715, 27.933], ["keep", 27.933, 28.13], ["much", 28.13, 28.29], ["of", 28.29, 28.53], ["anything", 28.53, 29.242], ["warm.", 29.242, 29.46], ["Another", 29.62, 30.23], ["flop.", 30.23, 30.54], ["Two", 30.77, 31.008], ["failures,", 31.008, 31.72], ["one", 31.8, 32.07], ["garage,", 32.07, 32.65], ["and", 32.73, 32.981], ["rolls", 32.981, 33.31], ["of", 33.31, 33.57], ["plastic", 33.57, 33.986], ["piling", 33.986, 34.45], ["up.", 34.45, 34.74], ["They", 34.9, 35.062], ["started", 35.062, 35.387], ["a", 35.387, 35.56], ["company", 35.56, 36.12], ["anyway", 36.12, 36.42], ["and", 36.42, 36.686], ["called", 36.686, 36.97], ["it", 36.97, 37.24], ["Sealed", 37.24, 37.498], ["Air.", 37.498, 37.66], ["Then", 37.83, 38.026], ["their", 38.026, 38.222], ["marketer,", 38.222, 38.81], ["Frederick", 38.89, 39.532], ["Bowers,", 39.532, 39.96], ["heard", 40.04, 40.26], ["some", 40.26, 41.05], ["news.", 41.05, 41.34], ["IBM", 41.5, 41.68], ["was", 41.68, 42.15], ["about", 42.15, 42.53], ["to", 42.53, 42.84], ["ship", 42.84, 43.1], ["its", 43.1, 43.45], ["new", 43.45, 43.767], ["1401", 43.767, 44], ["computer,", 44, 44.9], ["a", 44.99, 45.11], ["delicate,", 45.11, 45.75], ["expensive", 45.83, 46.52], ["machine,", 46.52, 47.2], ["and", 47.29, 47.42], ["it", 47.42, 47.75], ["needed", 47.75, 48.02], ["protecting", 48.02, 48.69], ["on", 48.69, 48.81], ["the", 48.81, 49], ["road.", 49, 49.19], ["Bowers", 49.42, 49.75], ["had", 49.75, 50.012], ["a", 50.012, 50.28], ["roll", 50.28, 50.49], ["of", 50.49, 50.604], ["failed", 50.604, 50.9], ["wallpaper.", 50.9, 51.59], ["IBM", 51.75, 52.313], ["said", 52.313, 52.84], ["yes.", 52.84, 53.44], ["Packing", 53.68, 53.994], ["companies", 53.994, 54.465], ["everywhere", 54.465, 55.249], ["followed,", 55.249, 55.72], ["and", 55.8, 55.973], ["the", 55.973, 56.11], ["wallpaper", 56.11, 56.61], ["nobody", 56.61, 57.183], ["wanted", 57.183, 57.56], ["ended", 57.56, 57.84], ["up", 57.84, 58.047], ["inside", 58.047, 58.54], ["millions", 58.54, 58.82], ["of", 58.82, 59.084], ["boxes.", 59.084, 59.43], ["And", 59.66, 59.79], ["somewhere,", 59.79, 60.46], ["right", 60.54, 60.9], ["now,", 60.9, 61.26], ["somebody", 61.35, 62.11], ["just", 62.11, 62.29], ["popped", 62.29, 62.62], ["a", 62.62, 62.83], ["bubble.", 62.83, 63.09]];
-const END_REAL = 63.32;
-const VOICE_END = 63.32;
-const WARP = (/* unused pure expression or super */ null && ([[0, 0], [63.32, 63.32]]));
+const OLD_TOTAL = 1829;
+const WORDS = [["Two", 0, 0.17], ["chemists", 0.17, 0.6], ["opened", 0.6, 1.14], ["a", 1.14, 1.26], ["tank", 1.26, 1.44], ["that", 1.44, 1.57], ["should", 1.57, 1.8], ["have", 1.8, 2.16], ["been", 2.16, 2.34], ["full.", 2.34, 2.52], ["Nothing", 2.69, 3.04], ["came", 3.04, 3.47], ["out.", 3.47, 3.8], ["April", 4.03, 4.61], ["6,", 4.61, 5.01], ["1938.", 5.09, 6.3], ["DuPont's", 6.46, 6.88], ["lab", 6.88, 7.13], ["in", 7.13, 7.43], ["Deepwater,", 7.43, 7.96], ["New", 7.96, 8.37], ["Jersey.", 8.37, 8.74], ["Roy", 8.91, 9.148], ["Plunkett", 9.148, 9.56], ["was", 9.56, 9.76], ["twenty-seven,", 9.76, 10.81], ["hunting", 10.89, 11.2], ["for", 11.2, 11.55], ["a", 11.55, 11.74], ["new", 11.74, 11.99], ["gas", 11.99, 12.108], ["to", 12.108, 12.39], ["cool", 12.39, 12.56], ["refrigerators.", 12.56, 13.53], ["He", 13.69, 13.98], ["and", 13.98, 14.11], ["his", 14.11, 14.4], ["assistant,", 14.4, 14.95], ["Jack", 15.03, 15.323], ["Rebok,", 15.323, 15.91], ["had", 16, 16.2], ["filled", 16.2, 16.57], ["metal", 16.57, 17.03], ["cylinders", 17.03, 17.6], ["with", 17.6, 17.8], ["it.", 17.8, 18], ["They", 18.23, 18.43], ["opened", 18.43, 18.94], ["the", 18.94, 19.06], ["valve", 19.06, 19.44], ["on", 19.44, 19.558], ["one.", 19.558, 19.89], ["No", 20.05, 20.29], ["gas", 20.29, 20.6], ["at", 20.6, 20.988], ["all.", 20.988, 21.3], ["But", 21.53, 21.63], ["the", 21.63, 21.77], ["cylinder", 21.77, 22.36], ["still", 22.36, 22.568], ["weighed", 22.568, 22.88], ["exactly", 22.88, 23.37], ["what", 23.37, 23.66], ["a", 23.66, 23.778], ["full", 23.778, 24.04], ["one", 24.04, 24.26], ["should.", 24.26, 24.47], ["Something", 24.64, 25.29], ["was", 25.29, 25.52], ["inside.", 25.52, 26.03], ["Cutting", 26.26, 26.64], ["open", 26.64, 26.84], ["a", 26.84, 27.113], ["pressurized", 27.113, 27.73], ["tank", 27.73, 27.99], ["could", 27.99, 28.11], ["have", 28.11, 28.55], ["killed", 28.55, 28.78], ["them.", 28.78, 28.99], ["They", 29.16, 29.357], ["did", 29.357, 29.53], ["it", 29.53, 29.75], ["anyway.", 29.75, 30.34], ["Inside", 30.57, 31.02], ["was", 31.02, 31.32], ["a", 31.32, 31.43], ["slippery", 31.43, 32.12], ["white", 32.12, 32.49], ["powder.", 32.49, 32.77], ["Almost", 32.94, 33.45], ["nothing", 33.45, 33.86], ["stuck", 33.86, 34.12], ["to", 34.12, 34.269], ["it,", 34.269, 34.49], ["and", 34.58, 34.787], ["almost", 34.787, 35.23], ["no", 35.23, 35.33], ["chemical", 35.33, 36.029], ["could", 36.029, 36.17], ["hurt", 36.17, 36.443], ["it.", 36.443, 36.65], ["The", 36.82, 37.06], ["gas", 37.06, 37.23], ["had", 37.23, 37.33], ["turned", 37.33, 37.7], ["into", 37.7, 38.093], ["something", 38.093, 38.61], ["new.", 38.61, 38.82], ["The", 39.06, 39.34], ["military", 39.34, 40.12], ["got", 40.12, 40.33], ["it", 40.33, 40.443], ["first.", 40.443, 40.64], ["It", 40.8, 40.94], ["sealed", 40.94, 41.41], ["pipes", 41.41, 41.726], ["inside", 41.726, 42.18], ["the", 42.18, 42.54], ["top-secret", 42.54, 43.04], ["Manhattan", 43.04, 43.66], ["Project,", 43.66, 43.95], ["and", 44.04, 44.39], ["in", 44.39, 44.59], ["1945", 44.59, 44.865], ["it", 44.865, 45.23], ["got", 45.23, 45.38], ["a", 45.38, 45.77], ["name:", 45.77, 46.24], ["Teflon.", 46.32, 46.99], ["Then,", 47.23, 47.73], ["in", 47.82, 48.49], ["1954,", 48.49, 49.2], ["a", 49.29, 49.39], ["French", 49.39, 49.57], ["engineer", 49.57, 50.29], ["named", 50.29, 50.54], ["Marc", 50.54, 50.827], ["Gr\xE9goire", 50.827, 51.14], ["was", 51.14, 51.46], ["coating", 51.46, 51.787], ["his", 51.787, 52.06], ["fishing", 52.06, 52.364], ["gear", 52.364, 52.556], ["with", 52.556, 52.748], ["it.", 52.748, 52.94], ["His", 53.11, 53.25], ["wife", 53.25, 53.76], ["had", 53.76, 53.883], ["a", 53.883, 54.077], ["better", 54.077, 54.463], ["idea:", 54.463, 54.85], ["try", 54.93, 55.21], ["it", 55.21, 55.426], ["on", 55.426, 55.674], ["her", 55.674, 55.922], ["pans.", 55.922, 56.17], ["So", 56.4, 56.69], ["the", 56.69, 56.83], ["next", 56.83, 57], ["time", 57, 57.35], ["an", 57.35, 57.52], ["egg", 57.52, 57.88], ["slides", 57.88, 58.2], ["off", 58.2, 58.4], ["your", 58.4, 58.6], ["pan,", 58.6, 58.8], ["thank", 58.89, 59.14], ["a", 59.14, 59.43], ["tank", 59.43, 59.67], ["that", 59.67, 59.815], ["looked", 59.815, 60.32], ["empty.", 60.32, 60.74]];
+const CAPS = [[0, 2], [3, 5], [6, 8], [9, 9], [10, 12], [13, 14], [15, 15], [16, 18], [19, 19], [20, 21], [22, 24], [25, 25], [26, 28], [29, 31], [32, 33], [34, 36], [37, 37], [38, 39], [40, 42], [43, 45], [46, 48], [49, 51], [52, 54], [55, 55], [56, 58], [59, 61], [62, 64], [65, 66], [67, 69], [70, 72], [73, 75], [76, 78], [79, 81], [82, 82], [83, 85], [86, 88], [89, 91], [92, 93], [94, 96], [97, 99], [100, 100], [101, 103], [104, 106], [107, 107], [108, 110], [111, 112], [113, 115], [116, 118], [119, 120], [121, 123], [124, 126], [127, 127], [128, 128], [129, 129], [130, 131], [132, 134], [135, 137], [138, 140], [141, 143], [144, 144], [145, 147], [148, 150], [151, 153], [154, 155], [156, 158], [159, 161], [162, 164], [165, 165], [166, 168], [169, 171]];
+const SHOT_START = { "hook": 0, "nothing": 81, "date": 121, "roy": 267, "filled": 411, "valve": 547, "nogas": 602, "weigh": 646, "inside": 739, "danger": 788, "cut": 875, "powder": 917, "slip": 988, "new": 1105, "military": 1172, "secret": 1224, "name": 1321, "france": 1417, "wife": 1593, "egg": 1692, "thank": 1767 };
+const SHOT_REAL = { "hook": 0, "nothing": 2.69, "date": 4.03, "roy": 8.91, "filled": 13.69, "valve": 18.23, "nogas": 20.05, "weigh": 21.53, "inside": 24.64, "danger": 26.26, "cut": 29.16, "powder": 30.57, "slip": 32.94, "new": 36.82, "military": 39.06, "secret": 40.8, "name": 44.04, "france": 47.23, "wife": 53.11, "egg": 56.4, "thank": 58.89 };
+const WORDS_REAL = [["Two", 0, 0.17], ["chemists", 0.17, 0.6], ["opened", 0.6, 1.14], ["a", 1.14, 1.26], ["tank", 1.26, 1.44], ["that", 1.44, 1.57], ["should", 1.57, 1.8], ["have", 1.8, 2.16], ["been", 2.16, 2.34], ["full.", 2.34, 2.52], ["Nothing", 2.69, 3.04], ["came", 3.04, 3.47], ["out.", 3.47, 3.8], ["April", 4.03, 4.61], ["6,", 4.61, 5.01], ["1938.", 5.09, 6.3], ["DuPont's", 6.46, 6.88], ["lab", 6.88, 7.13], ["in", 7.13, 7.43], ["Deepwater,", 7.43, 7.96], ["New", 7.96, 8.37], ["Jersey.", 8.37, 8.74], ["Roy", 8.91, 9.148], ["Plunkett", 9.148, 9.56], ["was", 9.56, 9.76], ["twenty-seven,", 9.76, 10.81], ["hunting", 10.89, 11.2], ["for", 11.2, 11.55], ["a", 11.55, 11.74], ["new", 11.74, 11.99], ["gas", 11.99, 12.108], ["to", 12.108, 12.39], ["cool", 12.39, 12.56], ["refrigerators.", 12.56, 13.53], ["He", 13.69, 13.98], ["and", 13.98, 14.11], ["his", 14.11, 14.4], ["assistant,", 14.4, 14.95], ["Jack", 15.03, 15.323], ["Rebok,", 15.323, 15.91], ["had", 16, 16.2], ["filled", 16.2, 16.57], ["metal", 16.57, 17.03], ["cylinders", 17.03, 17.6], ["with", 17.6, 17.8], ["it.", 17.8, 18], ["They", 18.23, 18.43], ["opened", 18.43, 18.94], ["the", 18.94, 19.06], ["valve", 19.06, 19.44], ["on", 19.44, 19.558], ["one.", 19.558, 19.89], ["No", 20.05, 20.29], ["gas", 20.29, 20.6], ["at", 20.6, 20.988], ["all.", 20.988, 21.3], ["But", 21.53, 21.63], ["the", 21.63, 21.77], ["cylinder", 21.77, 22.36], ["still", 22.36, 22.568], ["weighed", 22.568, 22.88], ["exactly", 22.88, 23.37], ["what", 23.37, 23.66], ["a", 23.66, 23.778], ["full", 23.778, 24.04], ["one", 24.04, 24.26], ["should.", 24.26, 24.47], ["Something", 24.64, 25.29], ["was", 25.29, 25.52], ["inside.", 25.52, 26.03], ["Cutting", 26.26, 26.64], ["open", 26.64, 26.84], ["a", 26.84, 27.113], ["pressurized", 27.113, 27.73], ["tank", 27.73, 27.99], ["could", 27.99, 28.11], ["have", 28.11, 28.55], ["killed", 28.55, 28.78], ["them.", 28.78, 28.99], ["They", 29.16, 29.357], ["did", 29.357, 29.53], ["it", 29.53, 29.75], ["anyway.", 29.75, 30.34], ["Inside", 30.57, 31.02], ["was", 31.02, 31.32], ["a", 31.32, 31.43], ["slippery", 31.43, 32.12], ["white", 32.12, 32.49], ["powder.", 32.49, 32.77], ["Almost", 32.94, 33.45], ["nothing", 33.45, 33.86], ["stuck", 33.86, 34.12], ["to", 34.12, 34.269], ["it,", 34.269, 34.49], ["and", 34.58, 34.787], ["almost", 34.787, 35.23], ["no", 35.23, 35.33], ["chemical", 35.33, 36.029], ["could", 36.029, 36.17], ["hurt", 36.17, 36.443], ["it.", 36.443, 36.65], ["The", 36.82, 37.06], ["gas", 37.06, 37.23], ["had", 37.23, 37.33], ["turned", 37.33, 37.7], ["into", 37.7, 38.093], ["something", 38.093, 38.61], ["new.", 38.61, 38.82], ["The", 39.06, 39.34], ["military", 39.34, 40.12], ["got", 40.12, 40.33], ["it", 40.33, 40.443], ["first.", 40.443, 40.64], ["It", 40.8, 40.94], ["sealed", 40.94, 41.41], ["pipes", 41.41, 41.726], ["inside", 41.726, 42.18], ["the", 42.18, 42.54], ["top-secret", 42.54, 43.04], ["Manhattan", 43.04, 43.66], ["Project,", 43.66, 43.95], ["and", 44.04, 44.39], ["in", 44.39, 44.59], ["1945", 44.59, 44.865], ["it", 44.865, 45.23], ["got", 45.23, 45.38], ["a", 45.38, 45.77], ["name:", 45.77, 46.24], ["Teflon.", 46.32, 46.99], ["Then,", 47.23, 47.73], ["in", 47.82, 48.49], ["1954,", 48.49, 49.2], ["a", 49.29, 49.39], ["French", 49.39, 49.57], ["engineer", 49.57, 50.29], ["named", 50.29, 50.54], ["Marc", 50.54, 50.827], ["Gr\xE9goire", 50.827, 51.14], ["was", 51.14, 51.46], ["coating", 51.46, 51.787], ["his", 51.787, 52.06], ["fishing", 52.06, 52.364], ["gear", 52.364, 52.556], ["with", 52.556, 52.748], ["it.", 52.748, 52.94], ["His", 53.11, 53.25], ["wife", 53.25, 53.76], ["had", 53.76, 53.883], ["a", 53.883, 54.077], ["better", 54.077, 54.463], ["idea:", 54.463, 54.85], ["try", 54.93, 55.21], ["it", 55.21, 55.426], ["on", 55.426, 55.674], ["her", 55.674, 55.922], ["pans.", 55.922, 56.17], ["So", 56.4, 56.69], ["the", 56.69, 56.83], ["next", 56.83, 57], ["time", 57, 57.35], ["an", 57.35, 57.52], ["egg", 57.52, 57.88], ["slides", 57.88, 58.2], ["off", 58.2, 58.4], ["your", 58.4, 58.6], ["pan,", 58.6, 58.8], ["thank", 58.89, 59.14], ["a", 59.14, 59.43], ["tank", 59.43, 59.67], ["that", 59.67, 59.815], ["looked", 59.815, 60.32], ["empty.", 60.32, 60.74]];
+const END_REAL = 60.97;
+const VOICE_END = 60.967;
+const WARP = (/* unused pure expression or super */ null && ([[0, 0], [60.967, 60.967]]));
 const warp = (t) => t;
 
 ;// ./src/engine/core/clock.ts
@@ -102624,35 +102624,33 @@ const clock_T = (shot, word, n = 1) => {
 };
 
 
-;// ./src/videos/bubble/look.ts
-
+;// ./src/videos/teflon/look.ts
 
 const TOD = [[0, "day"]];
 const STORE_FX = false;
 const INTERIOR = {
   shots: [
     "hook",
-    "twice",
-    "garage",
-    "curtains",
-    "bubbles",
-    "decor",
-    "nobody",
-    "padded",
-    "green",
-    "cold",
-    "flop",
-    "pile",
-    "company",
-    "bowers",
-    "ibm",
-    "delicate",
-    "roll",
-    "yes",
-    "follow",
-    "boxes",
-    "end",
-    "pop"
+    "nothing",
+    "date",
+    "roy",
+    "filled",
+    "valve",
+    "nogas",
+    "weigh",
+    "inside",
+    "danger",
+    "cut",
+    "powder",
+    "slip",
+    "new",
+    "military",
+    "secret",
+    "name",
+    "france",
+    "wife",
+    "egg",
+    "thank"
   ],
   centre: [0, -1],
   pool: [0, 0, -0.8],
@@ -102662,8 +102660,8 @@ const INTERIOR = {
   warm: [-2.4, 2.6, 0.8]
 };
 const MOOD = (f) => {
-  const b = shotAt(f).name, t = f / 30;
-  return b === "cold" ? 0.45 * Math.min(1, Math.max(0, (t - SHOT_REAL.cold) / 0.8)) : b === "flop" ? 0.45 : 0;
+  const b = shotAt(f).name;
+  return b === "danger" || b === "cut" ? 0.3 : b === "secret" || b === "military" || b === "name" ? 0.15 : 0;
 };
 
 ;// ./src/engine/look/look.ts
@@ -105328,7 +105326,7 @@ const Character = ({ c, f, cam, vel }) => {
   ] });
 };
 
-;// ./src/videos/bubble/props.tsx
+;// ./src/videos/teflon/props.tsx
 
 
 
@@ -105505,22 +105503,6 @@ const brick = (key, rep) => card(key, 256, 128, (g) => {
     g.fillRect(c * 64 + r % 2 * 32 + 3, r * 32 + 3, 58, 26);
   }
 }, rep);
-const BENCH = [0, 0, -2.2];
-const ROLLER = [0.55, 1.12, -2.2];
-const SHEET0 = 0.95;
-const BOARD = [-2.6, 1.75, -3.12];
-const SIGN = [0.4, 2.55, -3.1];
-const PILE = [3, 0, -1.6];
-const WP_SIGN = [2.1, 0, -1.3];
-const POT = [0.4, 0.86, -2.3];
-const DESK = [0.5, 0, -1.7];
-const NEWS = [0.15, 0.95, -1.5];
-const CPU = [0.2, 0, -2.1];
-const TAG = [1.05, 1.15, -1.68];
-const CART = [-0.35, 0, -0.55];
-const BELT = [0, 0, -1.2];
-const COUNT = [0, 2.35, -3.1];
-const KIDBOX = [0.55, 0, -0.75];
 const Room = ({ wall, floor, side, h = 3.65 }) => /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { children: [
   /* @__PURE__ */ (0,jsx_runtime.jsx)("mesh", { geometry: BOX, material: cm("#efe0c0"), position: [0, h + 0.05, 2.6], scale: [9.2, 0.1, 12] }),
   /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#6b5240", p: [0, h - 0.06, -3.17], s: [9, 0.12, 0.06] }),
@@ -105535,317 +105517,244 @@ const Pendant = ({ p, c = "#2f6f73" }) => /* @__PURE__ */ (0,jsx_runtime.jsxs)("
   /* @__PURE__ */ (0,jsx_runtime.jsx)("mesh", { geometry: CONE, material: cm(c), position: [0, 0, 0], scale: [0.32, 0.22, 0.32] }),
   /* @__PURE__ */ (0,jsx_runtime.jsx)("mesh", { geometry: SPH, material: bm("#fff1c8"), position: [0, -0.1, 0], scale: 0.07 })
 ] });
-const BubbleSheet = ({ p, w, d, k, r = [0, 0, 0], tint = "#7cc4bf" }) => {
-  if (w <= 0.01) return null;
-  const sp = Math.min(0.11, Math.max(0.05, Math.min(w, d) / 4)), nx = Math.max(1, Math.floor(w / sp)), nz = Math.max(1, Math.floor(d / sp)), rr = sp * 0.42;
-  return /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { position: p, rotation: r, children: [
-    /* @__PURE__ */ (0,jsx_runtime.jsx)("mesh", { geometry: BOX, material: glass(tint, 0.9), position: [0, 4e-3, 0], scale: [w, 8e-3, d] }),
-    k > 0.01 && Array.from({ length: nx * nz }, (_, i) => {
-      const ix = i % nx, iz = Math.floor(i / nx), kk = props_cl(k * 1.6 - ix / nx * 0.6);
-      return kk <= 0.01 ? null : /* @__PURE__ */ (0,jsx_runtime.jsx)("mesh", { geometry: HEMI, material: cm("#e9fbfd"), position: [-w / 2 + (ix + 0.5) * (w / nx), 8e-3, -d / 2 + (iz + 0.5) * (d / nz)], scale: [rr * props_pop(kk), rr * 0.9 * props_pop(kk), rr * props_pop(kk)], castShadow: true }, i);
-    })
-  ] });
-};
-const Roll = ({ p, r = 0.22, l = 0.9, rot = [0, 0, Math.PI / 2] }) => /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { position: p, rotation: rot, children: [
-  /* @__PURE__ */ (0,jsx_runtime.jsx)("mesh", { geometry: CYL, material: tm("rollside", bubbleTex("rollside", "#bfe6ea", "#e3f8fa", "#ffffff", [3, 1])), scale: [r, l, r], castShadow: true }),
-  /* @__PURE__ */ (0,jsx_runtime.jsx)("mesh", { geometry: CYL, material: cm("#8a5a32"), scale: [r * 0.3, l + 0.02, r * 0.3] })
-] });
 const Window = ({ p, w = 1.3, h = 1.2, sky = "#bfe3f2" }) => /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { position: p, children: [
   /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#fbf3e0", p: [0, 0, 0], s: [w + 0.14, h + 0.14, 0.05] }),
   /* @__PURE__ */ (0,jsx_runtime.jsx)(Q, { m: bm(sky), p: [0, 0, 0.03], s: [w, h] }),
   /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#fbf3e0", p: [0, 0, 0.05], s: [0.05, h, 0.03] }),
   /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#fbf3e0", p: [0, 0, 0.05], s: [w, 0.05, 0.03] })
 ] });
-const Box = ({ p, s = 1, open = 0, wrap = false, r = 0 }) => /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { position: p, rotation: [0, r, 0], scale: s, children: [
-  /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#c9935a", p: [0, 0.2, 0], s: [0.5, 0.4, 0.4] }),
-  /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#b07c45", p: [0, 0.2, 0.201], s: [0.5, 0.04, 2e-3] }),
-  open > 0 ? /* @__PURE__ */ (0,jsx_runtime.jsxs)(jsx_runtime.Fragment, { children: [
-    /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#d8a56a", p: [-0.25 - 0.1 * open, 0.4 + 0.08 * open, 0], s: [0.22, 0.01, 0.4], r: [0, 0, 1.2 * open] }),
-    /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#d8a56a", p: [0.25 + 0.1 * open, 0.4 + 0.08 * open, 0], s: [0.22, 0.01, 0.4], r: [0, 0, -1.2 * open] })
-  ] }) : /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#d8a56a", p: [0, 0.405, 0], s: [0.5, 0.01, 0.4] }),
-  wrap && /* @__PURE__ */ (0,jsx_runtime.jsx)(BubbleSheet, { p: [0, 0.405, 0], w: 0.36, d: 0.3, k: 1, r: [0.25, 0, 0.1] })
+const subway = (key, a, rep) => card(key, 128, 64, (g) => {
+  g.fillStyle = "rgba(36,23,38,0.35)";
+  g.fillRect(0, 0, 128, 64);
+  g.fillStyle = a;
+  g.fillRect(2, 2, 60, 28);
+  g.fillRect(66, 2, 60, 28);
+  g.fillRect(-30, 34, 60, 28);
+  g.fillRect(34, 34, 60, 28);
+  g.fillRect(98, 34, 60, 28);
+}, rep);
+const concrete = (key, rep) => speckle(key, "#a7a49c", "#96938b", rep);
+const SCALE = [1.3, 0, -1.25];
+const CYLH = 1.15;
+const DIAL = [1.95, 1.25, -1.55];
+const LABCAL = [-2.6, 2.05, -3.18];
+const BENCH = [-1.2, 0, -2.4];
+const PLATE = [-1, 0.92, -2.15];
+const VISE = [0.2, 1.05, -2];
+const PIPE_Y = 1.35;
+const CRATE = [-1.6, 0, -1.5];
+const TABLE = [0.2, 0, -1.6];
+const STOVE = [2.6, 0, -2.75];
+const PAN = [0.3, 0.98, -2.45];
+const Cylinder = ({ p, r = [0, 0, 0], valve = 0, c = "#4a7a5e", tag = false }) => /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { position: p, rotation: r, children: [
+  /* @__PURE__ */ (0,jsx_runtime.jsx)(Cy, { c, p: [0, CYLH / 2, 0], r: 0.14, h: CYLH }),
+  /* @__PURE__ */ (0,jsx_runtime.jsx)("mesh", { geometry: SPH, material: cm(c), position: [0, CYLH, 0], scale: [0.14, 0.08, 0.14] }),
+  /* @__PURE__ */ (0,jsx_runtime.jsx)(Cy, { c: "#c9c4bd", p: [0, CYLH + 0.1, 0], r: 0.035, h: 0.12 }),
+  /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { position: [0, CYLH + 0.17, 0], rotation: [0, valve * Math.PI * 1.5, 0], children: [
+    /* @__PURE__ */ (0,jsx_runtime.jsx)(Cy, { c: "#c8432a", p: [0, 0, 0], r: 0.09, h: 0.025 }),
+    /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#c8432a", p: [0, 0.01, 0], s: [0.2, 0.02, 0.03] })
+  ] }),
+  tag && /* @__PURE__ */ (0,jsx_runtime.jsx)(Q, { m: textCard("tfe", [["TFE", 1, "#241726"]], "#fbf3e0", 256, 160), p: [0, CYLH * 0.6, 0.145], s: [0.2, 0.13] })
 ] });
-const Plant = ({ p, k, flop = 0, big = false }) => {
-  const g = lerpC("#3f9a6a", "#7a7a3a", k), s = big ? 1.5 : 1;
-  return /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { position: p, scale: s, children: [
-    /* @__PURE__ */ (0,jsx_runtime.jsx)(Cy, { c: "#c8632a", p: [0, 0.09, 0], r: 0.12, h: 0.18 }),
-    /* @__PURE__ */ (0,jsx_runtime.jsx)(Cy, { c: "#5a3a22", p: [0, 0.185, 0], r: 0.105, h: 0.01 }),
-    /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { position: [0, 0.19, 0], rotation: [0, 0, -1.25 * flop], children: [
-      /* @__PURE__ */ (0,jsx_runtime.jsx)(Cy, { c: lerpC("#4f7a3a", "#6b5a32", k), p: [0, 0.2 * (1 - 0.35 * k), 0], r: 0.012, h: 0.4 * (1 - 0.35 * k) }),
-      [[-0.07, 0.28, 0], [0.08, 0.34, 0.02], [0, 0.42, -0.03]].map((q, i) => /* @__PURE__ */ (0,jsx_runtime.jsx)("mesh", { geometry: SPH, material: cm(g), position: [q[0] * (1 + 0.5 * k), q[1] * (1 - 0.4 * k), q[2]], scale: [0.1, 0.07 * (1 - 0.4 * k), 0.08], castShadow: true }, i))
-    ] })
-  ] });
-};
-const Person0 = () => null;
-const Garage = ({ fx }) => {
-  const wall = tm("gwall", planks("gwall", "#8a5a32", "#7a4e2c", [6, 1.4])), floor = tm("gfloor2", speckle("gfloor2", "#b3aa9c", "#a1978a", [6, 4]));
-  const sh = fx.sheet ?? 0, cu = fx.curtains ?? 0, sg = fx.sign ?? 0, xs = fx.xs ?? 0, n = Math.round(fx.rolls ?? 0);
+const Flask = ({ p, c, s = 1 }) => /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { position: p, scale: s, children: [
+  /* @__PURE__ */ (0,jsx_runtime.jsx)("mesh", { geometry: SPH, material: glass("#dff2f6", 0.55), position: [0, 0.1, 0], scale: 0.1 }),
+  /* @__PURE__ */ (0,jsx_runtime.jsx)("mesh", { geometry: SPH, material: cm(c), position: [0, 0.07, 0], scale: [0.085, 0.06, 0.085] }),
+  /* @__PURE__ */ (0,jsx_runtime.jsx)(Cy, { c: "#dff2f6", p: [0, 0.24, 0], r: 0.025, h: 0.16, m: glass("#dff2f6", 0.55) })
+] });
+const Powder = ({ p, k, glow = 0, t = 0 }) => k <= 0.01 ? null : /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { position: p, children: [
+  /* @__PURE__ */ (0,jsx_runtime.jsx)("mesh", { geometry: SPH, material: cm("#fbfbf8"), position: [0, 0, 0], scale: [0.22 * k, 0.09 * k, 0.16 * k], castShadow: true }),
+  [[-0.16, 0.08], [0.17, -0.05], [0.05, 0.12]].map(([x, z], i) => /* @__PURE__ */ (0,jsx_runtime.jsx)("mesh", { geometry: SPH, material: cm("#f4f2ec"), position: [x * k, 0, z * k], scale: [0.08 * k, 0.04 * k, 0.07 * k] }, i)),
+  glow > 0 && Array.from({ length: 6 }, (_, i) => {
+    const a = i * 1.05 + t * 2;
+    return /* @__PURE__ */ (0,jsx_runtime.jsx)("mesh", { geometry: SPH, material: bm("#fff6b0", 0.9 * glow), position: [Math.cos(a) * 0.25, 0.1 + 0.08 * Math.sin(t * 6 + i), Math.sin(a) * 0.18], scale: 0.025 * (0.6 + 0.4 * Math.sin(t * 9 + i)) }, "g" + i);
+  })
+] });
+const Sparks = ({ p, k, t }) => k <= 0 ? null : /* @__PURE__ */ (0,jsx_runtime.jsx)("group", { position: p, children: Array.from({ length: 14 }, (_, i) => {
+  const u = (t * 3 + i * 0.071) % 1, a = i * 2.4;
+  return /* @__PURE__ */ (0,jsx_runtime.jsx)("mesh", { geometry: BOX, material: bm(i % 3 ? "#ffd23a" : "#ff7a1a", k * (1 - u)), position: [Math.cos(a) * u * 0.5, u * 0.35 - u * u * 0.4, 0.05 + Math.sin(a) * u * 0.3], rotation: [0, 0, a], scale: [0.05, 0.012, 0.012] }, i);
+}) });
+const Lab = ({ fx }) => {
+  const wall = tm("labwall", subway("labwall", "#eef3ee", [14, 16])), floor = tm("labfloor", tiles("labfloor", "#e8d8b0", "#2f6f73", [16, 22])), t = fx.t;
+  const nd = fx.needle ?? 0;
   return /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { children: [
     /* @__PURE__ */ (0,jsx_runtime.jsx)(Room, { wall, floor }),
-    /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { position: [-4.48, 1.35, -0.6], rotation: [0, Math.PI / 2, 0], children: [
-      /* @__PURE__ */ (0,jsx_runtime.jsx)(Q, { m: tm("gdoor", planks("gdoor", "#efe0c0", "#e2d0aa", [1, 2.6], false)), p: [0, 0, 0], s: [3, 2.7] }),
-      /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#6b5240", p: [0, 1.4, 0], s: [3.2, 0.1, 0.08] })
-    ] }),
-    /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { position: [4.47, 1.6, -1.4], rotation: [0, -Math.PI / 2, 0], children: [
-      /* @__PURE__ */ (0,jsx_runtime.jsx)(Q, { m: cm("#d8b07a"), p: [0, 0, 0], s: [1.8, 1.1] }),
-      /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#5b7fb5", p: [-0.5, 0.1, 0.03], s: [0.08, 0.5, 0.03] }),
-      /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#c8432a", p: [-0.5, 0.36, 0.03], s: [0.22, 0.08, 0.04] }),
-      /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#9aa0a8", p: [0.1, 0, 0.03], s: [0.5, 0.16, 0.02] }),
-      /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#7a3b22", p: [-0.2, 0, 0.03], s: [0.14, 0.12, 0.04] }),
-      /* @__PURE__ */ (0,jsx_runtime.jsx)(Cy, { c: "#f2b234", p: [0.6, 0.15, 0.05], r: 0.12, h: 0.06, rot: [Math.PI / 2, 0, 0] })
-    ] }),
-    /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#a8743e", p: [BENCH[0] + 0.3, 0.88, BENCH[2]], s: [4.3, 0.08, 0.8] }),
-    [-1.75, 2.35].map((x) => [-0.32, 0.32].map((z) => /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#6b5240", p: [x, 0.42, BENCH[2] + z], s: [0.08, 0.84, 0.08] }, x + "" + z))),
-    /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#8a5a32", p: [BENCH[0] + 0.3, 0.18, BENCH[2]], s: [4.2, 0.05, 0.7] }),
-    /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { position: ROLLER, children: [
-      /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#2f6f73", p: [-0.2, 0.05, 0], s: [0.06, 0.45, 0.6] }),
-      /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#2f6f73", p: [0.2, 0.05, 0], s: [0.06, 0.45, 0.6] }),
-      /* @__PURE__ */ (0,jsx_runtime.jsx)(Cy, { c: "#c9c4bd", p: [0, 0.12, 0], r: 0.08, h: 0.55, rot: [Math.PI / 2, 0, 0] }),
-      /* @__PURE__ */ (0,jsx_runtime.jsx)(Cy, { c: "#c9c4bd", p: [0, -0.04, 0], r: 0.08, h: 0.55, rot: [Math.PI / 2, 0, 0] }),
-      /* @__PURE__ */ (0,jsx_runtime.jsx)(Cy, { c: "#c8432a", p: [0.24, 0.12, 0.33], r: 0.05, h: 0.04, rot: [Math.PI / 2, 0, 0] }),
-      /* @__PURE__ */ (0,jsx_runtime.jsx)("mesh", { geometry: SPH, material: bm(fx.sheet !== void 0 && sh < 0.99 ? "#ff6a3a" : "#7a3b22"), position: [-0.24, 0.24, 0.31], scale: 0.03 })
-    ] }),
-    /* @__PURE__ */ (0,jsx_runtime.jsx)(Cy, { c: "#9aa0a8", p: [-0.9, 2.05, BENCH[2] - 0.05], r: 0.015, h: 1.6, rot: [0, 0, Math.PI / 2] }),
-    [[-1.35, "cstripe", "#f2e3c0", "#3f9a8c"], [-0.55, "cplain", "#e9c3cf", "#e9c3cf"]].map(([x, k, a, b]) => /* @__PURE__ */ (0,jsx_runtime.jsx)(Q, { m: tm(k, stripes(k, a, b, [3, 1])), p: [x, 2 - 0.5 * (1 - cu * 0.6), BENCH[2] - 0.05], s: [0.7, 1 * (1 - cu * 0.6)] }, k)),
-    /* @__PURE__ */ (0,jsx_runtime.jsx)(BubbleSheet, { p: [SHEET0 + 0.7 * sh, 0.93, BENCH[2]], w: 1.4 * sh, d: 0.5, k: fx.bubbles ?? 0 }),
-    /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { position: BOARD, children: [
-      /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#6b5240", p: [0, 0, 0], s: [1.5, 1, 0.04] }),
-      /* @__PURE__ */ (0,jsx_runtime.jsx)(Q, { m: tm("board2", card("board2", 768, 448, (g, W, H) => {
-        g.fillStyle = "#2f4a3a";
-        g.fillRect(0, 0, W, H);
-        g.fillStyle = "#f4ead6";
-        g.textAlign = "left";
-        for (const [i, s] of ["#1 WALLPAPER", "#2 GREENHOUSES"].entries()) {
-          fit(g, s, W * 0.56, 70);
-          g.fillText(s, 30, H * (0.3 + i * 0.4));
-        }
-      })), p: [0, 0, 0.025], s: [1.38, 0.88] }),
-      [0, 1].map((i) => xs > i ? /* @__PURE__ */ (0,jsx_runtime.jsx)(Q, { m: textCard("strike", [["FAILED", 1, "#ffffff"]], "#e8322a", 512, 160, null), p: [0.47, 0.18 - i * 0.35, 0.035], s: [0.4, 0.15], r: [0, 0, 0.12], sc: props_pop(props_cl(xs - i)) }, i) : null)
-    ] }),
-    /* @__PURE__ */ (0,jsx_runtime.jsx)(Q, { m: textCard("cal57", [["MAY", 1, "#fbf3e0"], ["1957", 2, "#241726"]], "#fbf3e0", 384, 448), p: [2, 1.85, -3.18], s: [0.42, 0.5] }),
-    sg > 0 && /* @__PURE__ */ (0,jsx_runtime.jsx)(Q, { m: textCard("sealed", [["SEALED AIR CORP.", 1, "#fbf3e0"]], "#c8432a", 1024, 224), p: SIGN, s: [2.3, 0.5], sc: props_pop(sg) }),
-    Array.from({ length: n }, (_, i) => {
-      const row = i < 4 ? 0 : i < 7 ? 1 : 2, j = row === 0 ? i : row === 1 ? i - 4 : i - 7, cnt = [4, 3, 2][row];
-      return /* @__PURE__ */ (0,jsx_runtime.jsx)(Roll, { p: [PILE[0], 0.22 + row * 0.38, PILE[2] - (cnt - 1) * 0.23 + j * 0.46], r: 0.21, l: 1, rot: [0, 0, Math.PI / 2] }, i);
-    }),
-    /* @__PURE__ */ (0,jsx_runtime.jsx)(Pendant, { p: [0.2, 2.95, -0.9], c: "#3f8a86" })
-  ] });
-};
-const Living = ({ fx, today = false }) => {
-  const wall = today ? tm("lwall2", stripes("lwall2", "#f2e3c0", "#ecd6a6", [14, 1])) : tm("lwall", bubbleTex("lwall", "#3f8a86", "#7cc4bf", "#e9fbfd", [16, 6]));
-  const floor = tm("lfloor", planks("lfloor", "#9a6a3c", "#8a5a32", [10, 7], false));
-  const b = fx.bulge ?? 0;
-  return /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { children: [
-    /* @__PURE__ */ (0,jsx_runtime.jsx)(Room, { wall, floor }),
-    !today && b > 0 && Array.from({ length: 7 }, (_, i) => /* @__PURE__ */ (0,jsx_runtime.jsx)("mesh", { geometry: SPH, material: tm("lwallb", bubbleTex("lwallb", "#3f8a86", "#7cc4bf", "#e9fbfd", [3, 2])), position: [-3 + i, 1.6, -3.2], scale: [0.5, 0.9, 0.25 + 0.35 * b] }, i)),
-    /* @__PURE__ */ (0,jsx_runtime.jsx)("mesh", { geometry: PLANE, material: cm(today ? "#c8432a" : "#d0532f"), rotation: [-Math.PI / 2, 0, 0], position: [0, 6e-3, -0.9], scale: [3.4, 2.2, 1], receiveShadow: true }),
-    /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { position: [-1.3, 0, -2.6], children: [
-      /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: today ? "#2a5f9a" : "#f2992a", p: [0, 0.3, 0], s: [1.9, 0.36, 0.8] }),
-      /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: today ? "#2a5f9a" : "#f2992a", p: [0, 0.72, -0.3], s: [1.9, 0.6, 0.2] }),
-      /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: today ? "#234f80" : "#d0532f", p: [-1, 0.5, 0], s: [0.18, 0.5, 0.8] }),
-      /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: today ? "#234f80" : "#d0532f", p: [1, 0.5, 0], s: [0.18, 0.5, 0.8] })
-    ] }),
-    /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { position: [-2.9, 0, -2.6], children: [
-      /* @__PURE__ */ (0,jsx_runtime.jsx)(Cy, { c: props_INK, p: [0, 0.75, 0], r: 0.02, h: 1.5 }),
-      /* @__PURE__ */ (0,jsx_runtime.jsx)(Cy, { c: "#6b5240", p: [0, 0.02, 0], r: 0.18, h: 0.04 }),
-      /* @__PURE__ */ (0,jsx_runtime.jsx)("mesh", { geometry: CONE, material: cm("#f2e3c0"), position: [0, 1.55, 0], scale: [0.26, 0.3, 0.26], rotation: [Math.PI, 0, 0] })
-    ] }),
-    /* @__PURE__ */ (0,jsx_runtime.jsx)(Window, { p: [1.7, 1.7, -3.18] }),
-    /* @__PURE__ */ (0,jsx_runtime.jsx)(Q, { m: cm("#e8322a"), p: [1.7, 2.45, -3.15], s: [1.6, 0.14] }),
-    !today && /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { position: WP_SIGN, children: [
-      /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#6b5240", p: [0, 0.5, -0.05], s: [0.05, 1, 0.05] }),
-      /* @__PURE__ */ (0,jsx_runtime.jsx)(Q, { m: textCard("wpsign", [["NEW!", 1, "#c8432a"], ["BUBBLE", 1.2, "#241726"], ["WALLPAPER", 1.2, "#241726"]], "#fbf3e0", 512, 448), p: [0, 1.2, 0], s: [0.8, 0.7], r: [0, -0.3, 0] }),
-      (fx.sold ?? 0) > 0 && /* @__PURE__ */ (0,jsx_runtime.jsx)(Q, { m: textCard("sold0b", [["0 SOLD", 1, "#ffffff"]], "#e8322a", 512, 192, null), p: [0.02, 1.12, 0.06], s: [0.78, 0.3], r: [0, -0.3, 0.2], sc: props_pop(fx.sold) })
-    ] }),
-    today && /* @__PURE__ */ (0,jsx_runtime.jsx)(Box, { p: KIDBOX, s: 1.4, open: fx.open ?? 0, wrap: (fx.open ?? 0) > 0.5, r: -0.25 }),
-    today && fx.hold && /* @__PURE__ */ (0,jsx_runtime.jsx)(BubbleSheet, { p: fx.hold, w: 0.36, d: 0.24, k: 1, r: [Math.PI / 2, 0, 0] }),
-    today && fx.hold && /* @__PURE__ */ (0,jsx_runtime.jsx)(Burst, { p: [fx.hold[0] + 0.08, fx.hold[1] + 0.05, fx.hold[2] + 0.03], k: fx.burst ?? 0 }),
-    /* @__PURE__ */ (0,jsx_runtime.jsx)(Pendant, { p: [0.2, 2.95, -0.6], c: today ? "#c8432a" : "#f2b234" })
-  ] });
-};
-const Greenhouse = ({ fx }) => {
-  const k = fx.cold ?? 0, t = fx.t, floor = tm("ghfloor2", brick("ghfloor2", [5, 6]));
-  const pane = glass("#d6eef4", 0.28), sheet = tm("ghsheet", bubbleTex("ghsheet", "rgba(220,245,248,0.35)", "rgba(240,252,253,0.75)", "rgba(255,255,255,0.95)", [10, 6]), true);
-  return /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { children: [
-    /* @__PURE__ */ (0,jsx_runtime.jsx)("mesh", { geometry: BOX, material: floor, position: [0, -0.05, 2.6], scale: [9.2, 0.1, 12], receiveShadow: true }),
-    /* @__PURE__ */ (0,jsx_runtime.jsx)(Q, { m: bm(lerpC("#bfe3f2", "#9fb8d8", k)), p: [0, 4, -12], s: [40, 12] }),
-    /* @__PURE__ */ (0,jsx_runtime.jsx)("mesh", { geometry: PLANE, material: cm(lerpC("#8fb86a", "#eef3f6", k)), rotation: [-Math.PI / 2, 0, 0], position: [0, -0.02, -8], scale: [40, 10, 1] }),
-    [[0, -3.25, 0], [-4.55, -0.2, Math.PI / 2], [4.55, -0.2, -Math.PI / 2]].map(([x, z, r], i) => /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { position: [x, 1.7, z], rotation: [0, r, 0], children: [
-      /* @__PURE__ */ (0,jsx_runtime.jsx)(Q, { m: pane, p: [0, 0, 0], s: [i ? 6.2 : 9.2, 3.4] }),
-      /* @__PURE__ */ (0,jsx_runtime.jsx)(Q, { m: sheet, p: [0, -0.2, 0.02], s: [i ? 6 : 9, 2.8] }),
-      Array.from({ length: i ? 5 : 7 }, (_, j) => /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#fbf3e0", p: [(i ? -3 : -4.5) + j * 1.5, 0, 0.03], s: [0.07, 3.4, 0.07] }, j)),
-      /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#fbf3e0", p: [0, 0.2, 0.03], s: [i ? 6.2 : 9.2, 0.07, 0.07] })
-    ] }, i)),
-    k > 0.02 && Array.from({ length: 40 }, (_, i) => {
-      const u = (t * 0.35 + i * 0.137) % 1;
-      return /* @__PURE__ */ (0,jsx_runtime.jsx)("mesh", { geometry: SPH, material: bm("#ffffff", 0.9 * k), position: [-5 + i * 0.731 % 10, 3.6 - u * 3.8, -3.8 - i % 5 * 0.9], scale: 0.045 }, i);
-    }),
-    k > 0.02 && /* @__PURE__ */ (0,jsx_runtime.jsx)(Q, { m: bm("#ffffff", 0.25 * k), p: [0, 0.5, -3.2], s: [9, 1] }),
-    /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#8a5a32", p: [0, 0.82, -2.3], s: [6.4, 0.08, 0.8] }),
-    [-3, 3].map((x) => /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#6b5240", p: [x, 0.4, -2.3], s: [0.08, 0.8, 0.7] }, x)),
-    [-2.6, -1.8, -1, 1.2, 2, 2.8].map((x, i) => /* @__PURE__ */ (0,jsx_runtime.jsx)(Plant, { p: [x, 0.86, -2.3 + i % 2 * 0.15], k }, i)),
-    /* @__PURE__ */ (0,jsx_runtime.jsx)(Plant, { p: POT, k, flop: fx.flop ?? 0, big: true }),
-    /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { position: [-2.2, 0, -0.9], children: [
-      /* @__PURE__ */ (0,jsx_runtime.jsx)(Cy, { c: "#3f9a8c", p: [0, 0.18, 0], r: 0.14, h: 0.36 }),
-      /* @__PURE__ */ (0,jsx_runtime.jsx)(Cy, { c: "#3f9a8c", p: [0.2, 0.3, 0], r: 0.025, h: 0.35, rot: [0, 0, -0.9] })
-    ] }),
-    /* @__PURE__ */ (0,jsx_runtime.jsx)(Q, { m: textCard("ghsign", [["GREENHOUSE", 1, "#fbf3e0"]], "#3f8a5a", 768, 192), p: [0, 2.75, -3.12], s: [1.6, 0.4] })
-  ] });
-};
-const Office = ({ fx }) => {
-  const wall = tm("owall", stripes("owall", "#cfe0c8", "#c2d6ba", [14, 1])), floor = tm("ofloor", tiles("ofloor", "#e8d8b0", "#c9b48a", [14, 10]));
-  const r = fx.ring ?? 0, sh = r > 0 ? Math.sin(fx.t * 60) * 0.03 * r : 0;
-  return /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { children: [
-    /* @__PURE__ */ (0,jsx_runtime.jsx)(Room, { wall, floor }),
-    /* @__PURE__ */ (0,jsx_runtime.jsx)(Window, { p: [-1.6, 1.75, -3.18], w: 1.2, h: 1.1 }),
-    /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { position: [2.6, 0, -3.18], children: [
-      /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#7a4e2c", p: [0, 1.05, 0], s: [1, 2.1, 0.06] }),
-      /* @__PURE__ */ (0,jsx_runtime.jsx)(Q, { m: textCard("odoor", [["SEALED AIR", 1, "#241726"], ["CORP.", 0.7, "#241726"]], "#e6eef2", 512, 384), p: [0, 1.45, 0.04], s: [0.72, 0.6] }),
-      /* @__PURE__ */ (0,jsx_runtime.jsx)("mesh", { geometry: SPH, material: cm("#f2b234"), position: [0.38, 1, 0.06], scale: 0.04 })
-    ] }),
-    /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { position: [-3.6, 0, -2.75], children: [
-      /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#7f8a94", p: [0, 0.65, 0], s: [0.6, 1.3, 0.6] }),
-      [0.3, 0.7, 1.1].map((y) => /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#9aa6b0", p: [0, y, 0.305], s: [0.5, 0.3, 0.02] }, y))
-    ] }),
-    /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { position: DESK, children: [
-      /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#8a5a32", p: [0, 0.76, 0], s: [1.7, 0.06, 0.8] }),
-      [-0.78, 0.78].map((x) => /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#6b5240", p: [x, 0.37, 0], s: [0.08, 0.74, 0.7] }, x)),
-      /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#6b5240", p: [0.55, 0.45, 0], s: [0.55, 0.55, 0.7] }),
-      /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { position: [0.6, 0.79, 0.05], rotation: [0, -0.3, sh], children: [
-        /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#241726", p: [0, 0.06, 0], s: [0.24, 0.12, 0.2] }),
-        /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#241726", p: [0, 0.16 + r * 0.04, 0], s: [0.28, 0.05, 0.07] })
-      ] }),
-      /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { position: [-0.35, 0.79, 0], children: [
-        /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#3d4a66", p: [0, 0.07, 0], s: [0.42, 0.14, 0.32] }),
-        /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#fbf3e0", p: [0, 0.2, -0.1], s: [0.3, 0.14, 0.01], r: [-0.3, 0, 0] })
-      ] })
-    ] }),
-    (fx.news ?? 0) > 0 && /* @__PURE__ */ (0,jsx_runtime.jsx)(Q, { m: textCard("ibmnews", [["THE DAILY NEWS", 0.6, "#241726"], ["IBM TO SHIP", 1.1, "#241726"], ["NEW 1401 COMPUTER", 0.9, "#c8432a"]], "#f4ead6", 640, 512), p: NEWS, s: [0.5, 0.4], r: [-0.25, 0.15, 0], sc: props_pop(fx.news) }),
-    /* @__PURE__ */ (0,jsx_runtime.jsx)(Q, { m: textCard("sealed2", [["SEALED AIR CORP.", 1, "#fbf3e0"]], "#c8432a", 1024, 224), p: [0.3, 2.55, -3.18], s: [2, 0.44] }),
-    /* @__PURE__ */ (0,jsx_runtime.jsx)(Pendant, { p: [0.4, 2.95, -1.2], c: "#2a5f9a" })
-  ] });
-};
-const Ibm = ({ fx }) => {
-  const wall = cm("#dfe6ee"), floor = tm("ifloor", tiles("ifloor", "#eef2f6", "#d3dbe4", [16, 12])), t = fx.t, w = fx.wrap ?? 0;
-  const lights = (n, ph) => Array.from({ length: n }, (_, i) => Math.sin(t * 7 + i * 2.1 + ph) > 0.2 ? "#ffcf4a" : "#c8432a");
-  return /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { children: [
-    /* @__PURE__ */ (0,jsx_runtime.jsx)(Room, { wall, floor }),
-    /* @__PURE__ */ (0,jsx_runtime.jsx)(Q, { m: textCard("ibmsign", [["IBM", 1, "#2a5f9a"]], "none", 512, 256, null), p: [0.2, 2.6, -3.18], s: [1.3, 0.65] }),
-    /* @__PURE__ */ (0,jsx_runtime.jsx)(Q, { m: textCard("ibmsub", [["1401 DATA PROCESSING SYSTEM", 1, "#3d4a66"]], "none", 1024, 128, null), p: [0.2, 2.15, -3.18], s: [3, 0.36] }),
-    [-2.5, 2.9].map((x) => /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { position: [x, 0, -2.6], children: [
-      /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#5b7fb5", p: [0, 0.95, 0], s: [0.9, 1.9, 0.6] }),
-      [1.45, 0.95].map((y, j) => /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { position: [0, y, 0.31], children: [
-        /* @__PURE__ */ (0,jsx_runtime.jsx)("mesh", { geometry: CYL, material: cm("#c9d3de"), rotation: [Math.PI / 2, 0, 0], scale: [0.22, 0.03, 0.22] }),
-        /* @__PURE__ */ (0,jsx_runtime.jsx)("mesh", { geometry: BOX, material: cm("#3d4a66"), position: [0, 0, 0.02], rotation: [0, 0, t * (j ? -3 : 3)], scale: [0.3, 0.04, 0.02] })
-      ] }, j))
-    ] }, x)),
-    /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { position: CPU, children: [
-      /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#4f6f9a", p: [0, 0.75, 0], s: [1.8, 1.5, 0.8] }),
-      /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#6c8cb8", p: [0, 0.75, 0.41], s: [1.6, 1.3, 0.02] }),
-      /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#3d4a66", p: [-0.35, 1.05, 0.43], s: [0.8, 0.45, 0.02] }),
-      lights(12, 0).map((c, i) => /* @__PURE__ */ (0,jsx_runtime.jsx)("mesh", { geometry: SPH, material: bm(c), position: [-0.68 + i % 6 * 0.13, 1.15 - Math.floor(i / 6) * 0.17, 0.45], scale: 0.035 }, i)),
-      /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#c9d3de", p: [0.45, 0.6, 0.43], s: [0.5, 0.7, 0.02] }),
-      w > 0 && /* @__PURE__ */ (0,jsx_runtime.jsx)("mesh", { geometry: BOX, material: tm("wrapbox", bubbleTex("wrapbox", "rgba(205,239,242,0.45)", "rgba(233,251,253,0.85)", "rgba(255,255,255,1)", [6, 4]), true), position: [0, 0.78 * w, 0], scale: [1.95, 1.62 * w, 0.95] })
-    ] }),
-    (fx.tag ?? 0) > 0 && /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { position: TAG, children: [
-      /* @__PURE__ */ (0,jsx_runtime.jsx)(Cy, { c: props_INK, p: [0, 0.1, 0], r: 4e-3, h: 0.2 }),
-      /* @__PURE__ */ (0,jsx_runtime.jsx)(Q, { m: textCard("pricetag", [["$$$$$", 1, "#241726"]], "#f2b234", 384, 192), p: [0, -0.08, 0.02], s: [0.42, 0.2], r: [0, 0, 0.12], sc: props_pop(fx.tag) })
-    ] }),
-    (fx.ok ?? 0) > 0 && /* @__PURE__ */ (0,jsx_runtime.jsx)(Q, { m: textCard("approved", [["APPROVED", 1, "#2f8a4a"]], "none", 768, 224, "#2f8a4a"), p: [CPU[0], 1, CPU[2] + 0.52], s: [1.3, 0.38], r: [0, 0, 0.12], sc: props_pop(fx.ok) }),
-    (fx.roll ?? 0) > 0 && /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { position: CART, scale: props_pop(fx.roll), children: [
-      /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#9aa0a8", p: [0, 0.45, 0], s: [0.7, 0.05, 0.45] }),
-      [-0.3, 0.3].map((x) => /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#7f8a94", p: [x, 0.22, 0], s: [0.04, 0.45, 0.4] }, x)),
-      /* @__PURE__ */ (0,jsx_runtime.jsx)(Roll, { p: [0, 0.7, 0], r: 0.2, l: 0.6, rot: [0, 0, Math.PI / 2] })
-    ] }),
-    /* @__PURE__ */ (0,jsx_runtime.jsx)(Pendant, { p: [0.2, 2.95, -0.6], c: "#c9d3de" })
-  ] });
-};
-const Road = ({ fx }) => {
-  const t = fx.t, k = fx.truck ?? 0, x = -4.5 + 9 * k, bump = Math.abs(Math.sin(t * 9)) * 0.06, jit = Math.sin(t * 23) * 0.05;
-  return /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { children: [
-    /* @__PURE__ */ (0,jsx_runtime.jsx)(Q, { m: bm("#bfe3f2"), p: [0, 5, -14], s: [60, 14] }),
-    [[-9, 3.2], [-4, 2.4], [3, 3.6], [9, 2.8]].map(([hx, hh], i) => /* @__PURE__ */ (0,jsx_runtime.jsx)("mesh", { geometry: SPH, material: cm("#8fb86a"), position: [hx, 0, -11], scale: [3.2, hh, 1.5] }, i)),
-    /* @__PURE__ */ (0,jsx_runtime.jsx)("mesh", { geometry: PLANE, material: cm("#8fb86a"), rotation: [-Math.PI / 2, 0, 0], position: [0, -0.01, -3], scale: [60, 20, 1] }),
-    /* @__PURE__ */ (0,jsx_runtime.jsx)("mesh", { geometry: PLANE, material: tm("road", card("road", 256, 128, (g) => {
-      g.fillStyle = "#5a5560";
-      g.fillRect(0, 0, 256, 128);
-      g.fillStyle = "#f2b234";
-      g.fillRect(0, 60, 120, 8);
-    }, [10, 1])), rotation: [-Math.PI / 2, 0, 0], position: [0, 0, -1.4], scale: [60, 3.4, 1], receiveShadow: true }),
-    [-6, -2, 2, 6].map((px, i) => /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { position: [px, 0, -3.6], children: [
-      /* @__PURE__ */ (0,jsx_runtime.jsx)(Cy, { c: "#7a4e2c", p: [0, 1.6, 0], r: 0.05, h: 3.2 }),
-      /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#7a4e2c", p: [0, 3, 0], s: [1, 0.06, 0.06] })
-    ] }, i)),
-    /* @__PURE__ */ (0,jsx_runtime.jsx)(Q, { m: textCard("roadsign", [["NEW YORK 40", 1, "#fbf3e0"]], "#2f8a4a", 512, 160), p: [4.3, 1.9, -2.9], s: [1, 0.32] }),
-    /* @__PURE__ */ (0,jsx_runtime.jsx)(Cy, { c: "#9aa0a8", p: [4.3, 0.9, -2.95], r: 0.03, h: 1.8 }),
-    /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { position: [x, bump, -1.3], scale: 1.35, children: [
-      /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#2a5f9a", p: [1.15, 0.85, 0], s: [0.9, 1, 1.3] }),
-      /* @__PURE__ */ (0,jsx_runtime.jsx)(Q, { m: bm("#bfe3f2"), p: [1.61, 1.05, 0], s: [1, 0.4], r: [0, Math.PI / 2, 0] }),
-      /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#fbf3e0", p: [-0.5, 0.42, 0], s: [2.5, 0.12, 1.4] }),
-      [-1.2, -0.1, 1.2].map((wx) => [-0.62, 0.62].map((wz) => /* @__PURE__ */ (0,jsx_runtime.jsx)(Cy, { c: "#241726", p: [wx, 0.3, wz], r: 0.3, h: 0.18, rot: [Math.PI / 2, 0, 0] }, wx + "" + wz))),
-      /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { position: [-0.6, 1.08 + Math.max(0, jit), 0], rotation: [0, 0, jit * 0.6], children: [
-        /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#c9935a", p: [0, 0, 0], s: [1.6, 1.2, 1.1] }),
-        /* @__PURE__ */ (0,jsx_runtime.jsx)(Q, { m: textCard("crate", [["IBM 1401", 1, "#241726"], ["FRAGILE", 1.1, "#c8432a"]], "#d8a56a", 512, 384, null), p: [0, 0.05, 0.56], s: [1.3, 0.95] })
-      ] })
-    ] })
-  ] });
-};
-const Warehouse = ({ fx }) => {
-  const wall = tm("wwall", planks("wwall", "#9aa6b0", "#8a96a2", [12, 1])), floor = tm("wfloor", speckle("wfloor", "#a9a5a0", "#95918c", [6, 4])), t = fx.t, st = fx.stack ?? 0, c = fx.count ?? 0;
-  const num = Math.round(Math.pow(c, 3) * 1e6);
-  return /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { children: [
-    /* @__PURE__ */ (0,jsx_runtime.jsx)(Room, { wall, floor, h: 3.65 }),
-    [-3.2, 2.6].map((x) => /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { position: [x, 0, -2.8], children: [
-      [0.02, 1, 2].map((y) => /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#c8632a", p: [0, y + 0.03, 0], s: [1.9, 0.06, 0.6] }, y)),
-      [-0.92, 0.92].map((px) => /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#c8632a", p: [px, 1.4, 0], s: [0.06, 2.8, 0.6] }, px)),
-      [0.05, 1.05].map((y) => [-0.55, 0, 0.55].map((bx) => /* @__PURE__ */ (0,jsx_runtime.jsx)(Box, { p: [bx, y, 0], s: 0.85 }, y + "" + bx)))
-    ] }, x)),
-    /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { position: BELT, children: [
-      /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#3d4a66", p: [0, 0.55, 0], s: [6.5, 0.1, 0.7] }),
-      [-3, -1, 1, 3].map((x) => /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#5b6270", p: [x, 0.27, 0], s: [0.08, 0.54, 0.6] }, x)),
-      Array.from({ length: 6 }, (_, i) => {
-        const u = (t * 0.25 + i / 6) % 1;
-        return /* @__PURE__ */ (0,jsx_runtime.jsx)(Box, { p: [-3.1 + u * 6.2, 0.6, 0], s: 0.6, open: 0.8, wrap: true }, i);
+    /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#2f6f73", p: [0, 1.1, -3.19], s: [9, 0.1, 0.03] }),
+    /* @__PURE__ */ (0,jsx_runtime.jsx)(Q, { m: textCard("dupont", [["DU PONT", 1, "#fbf3e0"], ["JACKSON LABORATORY", 0.6, "#fbf3e0"]], "#2a5f9a", 768, 256), p: [0.6, 2.75, -3.18], s: [1.8, 0.6] }),
+    /* @__PURE__ */ (0,jsx_runtime.jsx)(Q, { m: textCard("cal38b", [["APRIL", 0.8, "#c8432a"], ["6", 1.6, "#241726"], ["1938", 0.9, "#241726"]], "#fbf3e0", 384, 448), p: LABCAL, s: [0.42, 0.5] }),
+    /* @__PURE__ */ (0,jsx_runtime.jsx)(Window, { p: [-1, 1.9, -3.18], w: 1.1, h: 1 }),
+    /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#6b5240", p: [BENCH[0], 0.88, BENCH[2]], s: [3, 0.08, 0.8] }),
+    /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#8a5a32", p: [BENCH[0], 0.44, BENCH[2]], s: [2.9, 0.8, 0.7] }),
+    [[-2.4, "#3f9a8c"], [-2.1, "#f2b234"], [-1.8, "#c8432a"], [-0.2, "#5b7fb5"]].map(([x, c], i) => /* @__PURE__ */ (0,jsx_runtime.jsx)(Flask, { p: [x, 0.92, BENCH[2] - 0.1], c }, i)),
+    /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { position: [-1.5, 0.92, BENCH[2] - 0.15], children: [
+      /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#dfe6ee", p: [0, 0.15, 0], s: [0.5, 0.3, 0.35] }),
+      /* @__PURE__ */ (0,jsx_runtime.jsx)(Q, { m: textCard("dryice", [["DRY ICE", 1, "#2a5f9a"]], "#dfe6ee", 384, 128, null), p: [0, 0.15, 0.18], s: [0.4, 0.13] }),
+      Array.from({ length: 5 }, (_, i) => {
+        const u = (t * 0.4 + i * 0.2) % 1;
+        return /* @__PURE__ */ (0,jsx_runtime.jsx)("mesh", { geometry: SPH, material: bm("#ffffff", 0.35 * (1 - u)), position: [Math.sin(i * 2 + t) * 0.1, 0.32 + u * 0.4, 0], scale: 0.07 + u * 0.1 }, i);
       })
     ] }),
-    st > 0 && Array.from({ length: 24 }, (_, i) => {
-      const col = i % 8, row = Math.floor(i / 8), kk = props_cl(st * 3 - (row * 0.6 + col * 0.06));
-      return kk <= 0 ? null : /* @__PURE__ */ (0,jsx_runtime.jsx)(Box, { p: [-2.6 + col * 0.74, row * 0.62, 0.6], s: 1.3 * props_pop(kk) }, i);
-    }),
-    c > 0 && /* @__PURE__ */ (0,jsx_runtime.jsx)(Q, { m: textCard("cnt" + (c >= 0.999 ? "M" : num), [[c >= 0.999 ? "MILLIONS!" : num.toLocaleString("en-US"), 1, "#241726"]], "#f2b234", 768, 224), p: COUNT, s: [2, 0.58], sc: props_pop(props_cl(c * 4)) }),
-    /* @__PURE__ */ (0,jsx_runtime.jsx)(Q, { m: textCard("wsign", [["SHIPPING", 1, "#fbf3e0"]], "#2a5f9a", 768, 192), p: [0, 3, -3.18], s: [1.8, 0.45] }),
-    /* @__PURE__ */ (0,jsx_runtime.jsx)(Pendant, { p: [-1.4, 3.1, -0.8], c: "#5b6270" }),
-    /* @__PURE__ */ (0,jsx_runtime.jsx)(Pendant, { p: [1.6, 3.1, -0.8], c: "#5b6270" })
+    (fx.slide !== void 0 || fx.acid !== void 0 || fx.glow !== void 0) && /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { position: PLATE, children: [
+      /* @__PURE__ */ (0,jsx_runtime.jsx)(Cy, { c: "#fbfbf8", p: [0, 0.01, 0], r: 0.22, h: 0.02 }),
+      /* @__PURE__ */ (0,jsx_runtime.jsx)(Powder, { p: [0, 0.03, 0], k: 0.6, glow: fx.glow ?? 0, t }),
+      fx.slide !== void 0 && /* @__PURE__ */ (0,jsx_runtime.jsx)("mesh", { geometry: SPH, material: cm("#2a5f9a"), position: [-0.05 + 0.5 * (fx.slide ?? 0), 0.05 - 0.4 * Math.max(0, (fx.slide ?? 0) - 0.55) ** 2 * 4, 0.06], scale: [0.06, 0.035, 0.05] }),
+      fx.acid !== void 0 && /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { position: [0.12, 0.35, 0.02], rotation: [0, 0, 1 * Math.min(1, (fx.acid ?? 0) * 2)], children: [
+        /* @__PURE__ */ (0,jsx_runtime.jsx)(Cy, { c: "#dff2f6", p: [0, 0.1, 0], r: 0.05, h: 0.2, m: glass("#dff2f6", 0.6) }),
+        /* @__PURE__ */ (0,jsx_runtime.jsx)(Q, { m: textCard("acid", [["ACID", 1, "#c8432a"]], "#fbf3e0", 256, 128, null), p: [0, 0.1, 0.052], s: [0.09, 0.05] })
+      ] }),
+      (fx.acid ?? 0) > 0.4 && Array.from({ length: 4 }, (_, i) => /* @__PURE__ */ (0,jsx_runtime.jsx)("mesh", { geometry: SPH, material: cm("#8fe0a0"), position: [-0.12 + i * 0.07, 0.05, 0.08 - i % 2 * 0.05], scale: 0.025 }, i))
+    ] }),
+    [2.6, 2.95, 3.3, 3.65].map((x, i) => /* @__PURE__ */ (0,jsx_runtime.jsx)(Cylinder, { p: [x, 0, -2.8 + i % 2 * 0.12], c: i % 2 ? "#4a7a5e" : "#5b6e66" }, i)),
+    /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#6b5240", p: [3.1, 0.75, -2.65], s: [1.6, 0.06, 0.06] }),
+    fx.sc === "lab" && /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { children: [
+      /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#7f8a94", p: [SCALE[0], 0.06, SCALE[2]], s: [0.6, 0.12, 0.5] }),
+      /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#5b6270", p: [SCALE[0] + 0.45, 0.65, SCALE[2] - 0.3], s: [0.06, 1.2, 0.06] }),
+      /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { position: DIAL, children: [
+        /* @__PURE__ */ (0,jsx_runtime.jsx)(Cy, { c: "#fbf3e0", p: [0, 0, 0], r: 0.22, h: 0.04, rot: [Math.PI / 2, 0, 0] }),
+        /* @__PURE__ */ (0,jsx_runtime.jsx)(Q, { m: textCard("dialface", [["EMPTY      FULL", 1, "#241726"]], "none", 512, 128, null), p: [0, 0.1, 0.025], s: [0.36, 0.09] }),
+        /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#c8432a", p: [0, 0, 0.03], s: [0.02, 0.17, 0.01], r: [0, 0, 1.2 - 2.4 * nd] })
+      ] }),
+      /* @__PURE__ */ (0,jsx_runtime.jsx)(Cylinder, { p: [SCALE[0], 0.12, SCALE[2]], valve: fx.valve ?? 0, tag: true }),
+      (fx.quiz ?? 0) > 0 && /* @__PURE__ */ (0,jsx_runtime.jsx)(Q, { m: textCard("quiz", [["?", 1, "#c8432a"]], "none", 256, 256, null), p: [SCALE[0], 1.75, SCALE[2]], s: [0.4, 0.4], sc: props_pop(fx.quiz) })
+    ] }),
+    /* @__PURE__ */ (0,jsx_runtime.jsx)(Pendant, { p: [0.2, 2.95, -0.9], c: "#2f6f73" })
   ] });
 };
-const Burst = ({ p, k }) => k <= 0 ? null : /* @__PURE__ */ (0,jsx_runtime.jsx)("group", { position: p, children: Array.from({ length: 8 }, (_, i) => {
-  const a = i * Math.PI / 4, r = 0.05 + 0.25 * k;
-  return /* @__PURE__ */ (0,jsx_runtime.jsx)("mesh", { geometry: BOX, material: bm("#f2b234", Math.max(0, 1 - k * 0.8)), position: [Math.cos(a) * r, Math.sin(a) * r, 0.04], rotation: [0, 0, a], scale: [0.09, 0.022, 0.01] }, i);
-}) });
-const BubbleProps = ({ fx }) => {
+const Basement = ({ fx }) => {
+  const wall = tm("bwall", brick("bwall", [8, 6])), floor = tm("bfloor", concrete("bfloor", [6, 6])), t = fx.t, sp = fx.split ?? 0;
+  const sawX = fx.saw !== void 0 ? Math.sin(fx.saw * 14) * 0.12 : 0;
+  return /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { children: [
+    /* @__PURE__ */ (0,jsx_runtime.jsx)(Room, { wall, floor }),
+    /* @__PURE__ */ (0,jsx_runtime.jsx)(Q, { m: textCard("danger", [["DANGER", 1, "#fbf3e0"], ["HIGH PRESSURE", 0.6, "#fbf3e0"]], "#c8432a", 640, 320), p: [-2.3, 2.1, -3.18], s: [1.1, 0.55] }),
+    Array.from({ length: 7 }, (_, i) => /* @__PURE__ */ (0,jsx_runtime.jsx)("mesh", { geometry: SPH, material: cm("#c9b48a"), position: [1.9 + i % 4 * 0.42, 0.14 + Math.floor(i / 4) * 0.24, -2.75], scale: [0.24, 0.13, 0.17], castShadow: true }, i)),
+    /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#7a4e2c", p: [0.2, 0.88, -2], s: [2.8, 0.08, 0.8] }),
+    [-1.1, 1.5].map((x) => /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#5a3a22", p: [x, 0.42, -2], s: [0.08, 0.84, 0.7] }, x)),
+    /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#3d4a66", p: [0.2, 1, -2], s: [0.22, 0.2, 0.3] }),
+    /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { position: [VISE[0] - 0.25 - 0.3 * sp, VISE[1] + 0.1, VISE[2]], children: [
+      /* @__PURE__ */ (0,jsx_runtime.jsx)(Cy, { c: "#4a7a5e", p: [0, 0, 0], r: 0.14, h: 0.6, rot: [0, 0, Math.PI / 2] }),
+      /* @__PURE__ */ (0,jsx_runtime.jsx)("mesh", { geometry: SPH, material: cm("#4a7a5e"), position: [-0.3, 0, 0], scale: [0.08, 0.14, 0.14] })
+    ] }),
+    /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { position: [VISE[0] + 0.35 + 0.3 * sp, VISE[1] + 0.1, VISE[2]], children: [
+      /* @__PURE__ */ (0,jsx_runtime.jsx)(Cy, { c: "#4a7a5e", p: [0, 0, 0], r: 0.14, h: 0.6, rot: [0, 0, Math.PI / 2] }),
+      /* @__PURE__ */ (0,jsx_runtime.jsx)(Cy, { c: "#c9c4bd", p: [0.33, 0, 0], r: 0.035, h: 0.1, rot: [0, 0, Math.PI / 2] })
+    ] }),
+    sp > 0.05 && /* @__PURE__ */ (0,jsx_runtime.jsx)("mesh", { geometry: CYL, material: cm("#fbfbf8"), position: [VISE[0] + 0.05, VISE[1] + 0.1, VISE[2]], rotation: [0, 0, Math.PI / 2], scale: [0.12, 0.02 + 0.6 * sp, 0.12] }),
+    /* @__PURE__ */ (0,jsx_runtime.jsx)(Powder, { p: [VISE[0] + 0.05, 0.93, VISE[2] + 0.25], k: fx.powder ?? 0 }),
+    fx.saw !== void 0 && sp < 0.05 && /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { position: [VISE[0] + 0.05 + sawX, VISE[1] + 0.32, VISE[2]], children: [
+      /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#9aa0a8", p: [0, 0, 0], s: [0.55, 0.02, 0.01] }),
+      /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#c8432a", p: [0, 0.12, 0], s: [0.55, 0.03, 0.03] }),
+      /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#c8432a", p: [-0.27, 0.06, 0], s: [0.03, 0.12, 0.03] }),
+      /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#7a3b22", p: [0.33, 0.04, 0], s: [0.12, 0.08, 0.04] })
+    ] }),
+    /* @__PURE__ */ (0,jsx_runtime.jsx)(Sparks, { p: [VISE[0] + 0.05, VISE[1] + 0.18, VISE[2] + 0.1], k: fx.sparks ?? 0, t }),
+    /* @__PURE__ */ (0,jsx_runtime.jsx)(Pendant, { p: [0.2, 2.95, -1.4], c: "#7a3b22" })
+  ] });
+};
+const Secret = ({ fx }) => {
+  const wall = tm("swall", concrete("swall", [8, 4])), floor = tm("sfloor", concrete("sfloor2", [6, 6])), t = fx.t;
+  return /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { children: [
+    /* @__PURE__ */ (0,jsx_runtime.jsx)(Room, { wall, floor }),
+    [PIPE_Y, PIPE_Y + 0.75].map((y, j) => /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { children: [
+      /* @__PURE__ */ (0,jsx_runtime.jsx)(Cy, { c: "#5f6b3a", p: [0.6, y, -3], r: 0.13, h: 7.6, rot: [0, 0, Math.PI / 2] }),
+      [-2.6, -1, 0.6, 2.2, 3.6].map((x, i) => /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { position: [x, y, -3], children: [
+        /* @__PURE__ */ (0,jsx_runtime.jsx)(Cy, { c: "#4a5530", p: [0, 0, 0], r: 0.19, h: 0.12, rot: [0, 0, Math.PI / 2] }),
+        /* @__PURE__ */ (0,jsx_runtime.jsx)(Cy, { c: "#fbfbf8", p: [0.07, 0, 0], r: 0.17, h: 0.02, rot: [0, 0, Math.PI / 2], m: bm("#ffffff") })
+      ] }, i))
+    ] }, j)),
+    /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { position: [0.9, PIPE_Y + 0.38, -2.86], children: [
+      /* @__PURE__ */ (0,jsx_runtime.jsx)(Cy, { c: "#c8432a", p: [0, 0, 0], r: 0.12, h: 0.04, rot: [Math.PI / 2, 0, 0] }),
+      /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#c8432a", p: [0, 0, 0.02], s: [0.26, 0.03, 0.03], r: [0, 0, t * 0.3] })
+    ] }),
+    /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { position: [-3, 0, -3.18], children: [
+      /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#5b6270", p: [0, 1.1, 0], s: [1.1, 2.2, 0.06] }),
+      /* @__PURE__ */ (0,jsx_runtime.jsx)(Q, { m: textCard("topsecret", [["TOP SECRET", 1, "#fbf3e0"], ["AUTHORIZED PERSONNEL ONLY", 0.45, "#fbf3e0"]], "#c8432a", 768, 320), p: [0, 1.55, 0.04], s: [0.95, 0.4], sc: fx.secret === void 0 ? 1 : props_pop(fx.secret) })
+    ] }),
+    /* @__PURE__ */ (0,jsx_runtime.jsx)(Q, { m: textCard("mp", [["PROJECT Y", 1, "#241726"]], "#f2b234", 512, 160), p: [2.4, 2.75, -3.18], s: [1, 0.32] }),
+    (fx.crate ?? 0) > 0 && /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { position: CRATE, scale: props_pop(fx.crate), children: [
+      /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#c9935a", p: [0, 0.4, 0], s: [0.9, 0.8, 0.7] }),
+      /* @__PURE__ */ (0,jsx_runtime.jsx)(Q, { m: textCard("teflon45", [["TEFLON", 1.2, "#241726"], ["1945", 0.8, "#c8432a"]], "#d8a56a", 512, 384, null), p: [0, 0.42, 0.36], s: [0.75, 0.56] })
+    ] }),
+    /* @__PURE__ */ (0,jsx_runtime.jsx)(Pendant, { p: [0.2, 2.95, -0.9], c: "#5f6b3a" })
+  ] });
+};
+const Pan = ({ p, coat = 1, r = [0, 0, 0] }) => /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { position: p, rotation: r, children: [
+  /* @__PURE__ */ (0,jsx_runtime.jsx)(Cy, { c: "#3d3a40", p: [0, 0, 0], r: 0.2, h: 0.05 }),
+  /* @__PURE__ */ (0,jsx_runtime.jsx)(Cy, { c: lerpC("#5a5560", "#f4f2ec", coat), p: [0, 0.026, 0], r: 0.18, h: 4e-3 }),
+  /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#241726", p: [0.33, 0.02, 0], s: [0.28, 0.03, 0.04] })
+] });
+const France = ({ fx }) => {
+  const wall = tm("fwall", subway("fwall", "#f2e3c0", [12, 14])), floor = tm("ffloor", tiles("ffloor", "#c8632a", "#e8d8b0", [12, 16])), co = fx.coat ?? 0;
+  return /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { children: [
+    /* @__PURE__ */ (0,jsx_runtime.jsx)(Room, { wall, floor }),
+    /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { position: [-1.2, 1.85, -3.18], children: [
+      /* @__PURE__ */ (0,jsx_runtime.jsx)(Window, { p: [0, 0, 0], w: 1, h: 1, sky: "#9fd0ec" }),
+      /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#2a5f9a", p: [-0.78, 0, 0.03], s: [0.45, 1.1, 0.04] }),
+      /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#2a5f9a", p: [0.78, 0, 0.03], s: [0.45, 1.1, 0.04] })
+    ] }),
+    /* @__PURE__ */ (0,jsx_runtime.jsx)(Q, { m: textCard("fr54", [["1954", 1, "#241726"]], "#fbf3e0", 256, 160), p: [1, 2.2, -3.18], s: [0.4, 0.25] }),
+    /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#7a4e2c", p: [TABLE[0], 0.38, TABLE[2]], s: [1.5, 0.76, 0.9] }),
+    /* @__PURE__ */ (0,jsx_runtime.jsx)("mesh", { geometry: BOX, material: tm("check", card("check", 64, 64, (g) => {
+      g.fillStyle = "#fbf3e0";
+      g.fillRect(0, 0, 64, 64);
+      g.fillStyle = "#c8432a";
+      g.fillRect(0, 0, 32, 32);
+      g.fillRect(32, 32, 32, 32);
+    }, [8, 5])), position: [TABLE[0], 0.775, TABLE[2]], scale: [1.6, 0.02, 1] }),
+    /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { position: [TABLE[0] - 0.35, 0.79, TABLE[2] + 0.1], children: [
+      /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#2f6f73", p: [0, 0.08, 0], s: [0.4, 0.16, 0.25] }),
+      /* @__PURE__ */ (0,jsx_runtime.jsx)(Cy, { c: "#c9c4bd", p: [0.45, 0.1, 0.05], r: 0.09, h: 0.06, rot: [Math.PI / 2, 0, 0] }),
+      /* @__PURE__ */ (0,jsx_runtime.jsx)(Cy, { c: lerpC("#9aa0a8", "#ffffff", co), p: [0.45, 0.1, 0.085], r: 0.07, h: 0.01, rot: [Math.PI / 2, 0, 0] }),
+      /* @__PURE__ */ (0,jsx_runtime.jsx)(Q, { m: textCard("tfejar", [["PTFE", 1, "#241726"]], "#fbfbf8", 256, 128, null), p: [0.12, 0.08, 0.13], s: [0.15, 0.08] })
+    ] }),
+    /* @__PURE__ */ (0,jsx_runtime.jsx)(Cy, { c: "#7a4e2c", p: [-3.3, 1.2, -2.9], r: 0.015, h: 2.4, rot: [0, 0, 0.25] }),
+    /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { position: STOVE, children: [
+      /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#fbf3e0", p: [0, 0.45, 0], s: [1.2, 0.9, 0.7] }),
+      /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#241726", p: [0, 0.91, 0], s: [1.1, 0.02, 0.6] }),
+      /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#c9c4bd", p: [0, 0.45, 0.36], s: [0.8, 0.4, 0.02] })
+    ] }),
+    /* @__PURE__ */ (0,jsx_runtime.jsx)(Pan, { p: [STOVE[0] - 0.25, 0.95, STOVE[2]], coat: co, r: [0, 0.4, 0] }),
+    /* @__PURE__ */ (0,jsx_runtime.jsx)(Pan, { p: [STOVE[0] + 0.3, 0.95, STOVE[2]], coat: co, r: [0, -0.4, 0] }),
+    [[1.6, "pan1"], [2, "pan2"]].map(([x, k]) => /* @__PURE__ */ (0,jsx_runtime.jsx)("group", { position: [x, 2, -3.12], rotation: [Math.PI / 2, 0, 0], children: /* @__PURE__ */ (0,jsx_runtime.jsx)(Pan, { p: [0, 0, 0], coat: co }) }, k)),
+    /* @__PURE__ */ (0,jsx_runtime.jsx)(Pendant, { p: [0.2, 2.95, -1.2], c: "#c8432a" })
+  ] });
+};
+const Today = ({ fx }) => {
+  const wall = tm("twall", subway("twall", "#e6f2f0", [14, 16])), floor = tm("tfloor", planks("tfloor", "#c9a46a", "#b8915a", [10, 7], false)), e = fx.egg ?? 0;
+  const ex = PAN[0] + 0.02 + 0.55 * e, ey = PAN[1] + 0.035 - (e > 0.6 ? (e - 0.6) * 0.18 : 0);
+  return /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { children: [
+    /* @__PURE__ */ (0,jsx_runtime.jsx)(Room, { wall, floor }),
+    /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#3f8a86", p: [0.2, 0.45, -2.55], s: [5.2, 0.9, 0.9] }),
+    /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#efe0c0", p: [0.2, 0.91, -2.55], s: [5.3, 0.04, 0.95] }),
+    /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#241726", p: [PAN[0], 0.935, PAN[2]], s: [0.8, 0.01, 0.6] }),
+    [[-0.15, -0.1], [0.15, 0.12]].map(([x, z], i) => /* @__PURE__ */ (0,jsx_runtime.jsx)(Cy, { c: "#5a5560", p: [PAN[0] + x, 0.94, PAN[2] + z], r: 0.12, h: 5e-3 }, i)),
+    /* @__PURE__ */ (0,jsx_runtime.jsx)(Pan, { p: PAN, coat: 1 }),
+    /* @__PURE__ */ (0,jsx_runtime.jsx)(Cy, { c: "#fbfbf8", p: [PAN[0] + 0.62, 0.94, PAN[2]], r: 0.17, h: 0.015 }),
+    /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { position: [ex, ey, PAN[2]], children: [
+      /* @__PURE__ */ (0,jsx_runtime.jsx)("mesh", { geometry: SPH, material: cm("#fbfbf8"), scale: [0.13, 0.015, 0.1] }),
+      /* @__PURE__ */ (0,jsx_runtime.jsx)("mesh", { geometry: SPH, material: cm("#f2b234"), position: [0.01, 0.015, 0], scale: [0.045, 0.03, 0.045] })
+    ] }),
+    /* @__PURE__ */ (0,jsx_runtime.jsx)(Window, { p: [-1.6, 1.9, -3.18], w: 1.3, h: 1 }),
+    [-2.8, -0.2, 1.3, 2.8].map((x) => /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#fbf3e0", p: [x, 2.45, -2.95], s: [1, 0.7, 0.4] }, x)),
+    /* @__PURE__ */ (0,jsx_runtime.jsx)(Pendant, { p: [0.3, 2.95, -1], c: "#2a5f9a" })
+  ] });
+};
+const TeflonProps = ({ fx }) => {
   switch (fx.sc) {
-    case "garage":
-      return /* @__PURE__ */ (0,jsx_runtime.jsx)(Garage, { fx });
-    case "living":
-      return /* @__PURE__ */ (0,jsx_runtime.jsx)(Living, { fx });
-    case "green":
-      return /* @__PURE__ */ (0,jsx_runtime.jsx)(Greenhouse, { fx });
-    case "office":
-      return /* @__PURE__ */ (0,jsx_runtime.jsx)(Office, { fx });
-    case "ibm":
-      return /* @__PURE__ */ (0,jsx_runtime.jsx)(Ibm, { fx });
-    case "road":
-      return /* @__PURE__ */ (0,jsx_runtime.jsx)(Road, { fx });
-    case "ware":
-      return /* @__PURE__ */ (0,jsx_runtime.jsx)(Warehouse, { fx });
+    case "lab":
+    case "labtest":
+      return /* @__PURE__ */ (0,jsx_runtime.jsx)(Lab, { fx });
+    case "base":
+      return /* @__PURE__ */ (0,jsx_runtime.jsx)(Basement, { fx });
+    case "secret":
+      return /* @__PURE__ */ (0,jsx_runtime.jsx)(Secret, { fx });
+    case "france":
+      return /* @__PURE__ */ (0,jsx_runtime.jsx)(France, { fx });
     case "today":
-      return /* @__PURE__ */ (0,jsx_runtime.jsx)(Living, { fx, today: true });
+      return /* @__PURE__ */ (0,jsx_runtime.jsx)(Today, { fx });
   }
-  return /* @__PURE__ */ (0,jsx_runtime.jsx)(Person0, {});
+  return null;
 };
 
-;// ./src/videos/bubble/stage.ts
-/* unused harmony import specifier */ var stage_R;
+;// ./src/videos/teflon/stage.ts
 
 
 
@@ -105857,186 +105766,157 @@ const w = (shot, word, n = 1) => F(clock_T(shot, word, n));
 const k01 = (f, a, b) => Math.min(1, Math.max(0, (f - a) / Math.max(1, b - a)));
 const stage_ease = (t) => t * t * (3 - 2 * t);
 const BEAT_SET = {
-  hook: "garage",
-  twice: "garage",
-  garage: "garage",
-  curtains: "garage",
-  bubbles: "garage",
-  decor: "living",
-  nobody: "living",
-  padded: "living",
-  green: "green",
-  cold: "green",
-  flop: "green",
-  pile: "garage",
-  company: "garage",
-  bowers: "office",
-  ibm: "ibm",
-  delicate: "ibm",
-  road: "road",
-  roll: "ibm",
-  yes: "ibm",
-  follow: "ware",
-  boxes: "ware",
-  end: "today",
-  pop: "today"
+  hook: "lab",
+  nothing: "lab",
+  date: "lab",
+  roy: "lab",
+  filled: "lab",
+  valve: "lab",
+  nogas: "lab",
+  weigh: "lab",
+  inside: "lab",
+  danger: "base",
+  cut: "base",
+  powder: "base",
+  slip: "labtest",
+  new: "labtest",
+  military: "secret",
+  secret: "secret",
+  name: "secret",
+  france: "france",
+  wife: "france",
+  egg: "today",
+  thank: "today"
 };
 const beatOf = (f) => shotAt(f).name;
-const setOf = (f) => BEAT_SET[beatOf(f)];
-const COLD = (f) => {
-  const b = beatOf(f);
-  return b === "cold" ? 0.45 * stage_ease(k01(f, F(stage_R.cold), F(stage_R.cold) + 25)) : b === "flop" ? 0.45 : 0;
-};
-const FIELD = "mechanic", CHAV = "banker", BOW = "youngman", BUYER = "grandma", GROW = "rancher", IBMM = "preacher", KID = "kid";
-const SHEET_MID = [SHEET0 + 0.7, 0.95, BENCH[2]];
-const HOLD = (kid) => [kid[0] + 0.05, 0.42, kid[2] + 0.3];
+const PLUNK = "goldman", REBOK = "youngman", GUARD = "cop", MARC = "man", WIFE = "youngwoman", COOK = "woman";
+const P_LAB = [0.5, 0, -0.85], R_LAB = [2.15, 0, -0.8];
+const VALVE = [SCALE[0], 0.12 + CYLH + 0.17, SCALE[2]];
 function stage(f) {
   const P = [], t = f / 30, b = beatOf(f), fx = { t, sc: BEAT_SET[b] }, extra = [];
   const push = (who, p, list, o = {}) => P.push({ who, p, ...seq(f, list), ...o });
   const look = (q, y = 1) => [q[0], y, q[2]];
   switch (b) {
     case "hook": {
-      fx.rolls = 9;
-      fx.sheet = 1;
-      fx.bubbles = 1;
-      fx.curtains = 1;
-      push(FIELD, [0.95, 0, -0.75], [[0, "present", "happy"], [w("hook", "nobody") - 2, "shrug", "worried"]], { gaze: t < 1 ? look(PILE, 0.6) : "cam" });
-      push(CHAV, [1.95, 0, -0.45], [[0, "proud", "happy"], [w("hook", "nobody"), "slump", "sad"]], { gaze: t < 1 ? look(PILE, 0.6) : "cam" });
+      fx.valve = stage_ease(k01(f, w("hook", "opened") - 3, w("hook", "opened") + 12));
+      push(PLUNK, P_LAB, [[0, "idle", "neutral"], [w("hook", "opened") - 2, "pull", "neutral"], [w("hook", "full"), "idle", "worried"]], { gaze: look(VALVE, 1.2) });
+      push(REBOK, R_LAB, [[0, "idle", "neutral"], [w("hook", "full"), "lookSide", "worried"]], { gaze: look(VALVE, 1.2) });
       break;
     }
-    case "twice": {
-      fx.rolls = 9;
-      fx.sheet = 1;
-      fx.bubbles = 1;
-      fx.curtains = 1;
-      fx.xs = k01(f, F(SHOT_REAL.twice) - 1, F(SHOT_REAL.twice) + 5) + k01(f, F(SHOT_REAL.twice) + 12, F(SHOT_REAL.twice) + 18);
+    case "nothing": {
+      fx.valve = 1;
+      fx.quiz = k01(f, w("nothing", "came") - 2, w("nothing", "came") + 5);
+      push(PLUNK, P_LAB, [[F(SHOT_REAL.nothing), "shrug", "surprised"]], { gaze: t < SHOT_REAL.nothing + 0.6 ? look(VALVE, 1.2) : "cam" });
+      push(REBOK, R_LAB, [[F(SHOT_REAL.nothing), "idle", "shock"]], { gaze: look(VALVE, 1.2) });
       break;
     }
-    case "garage": {
-      push(FIELD, [-1.1, 0, -1.4], [[F(SHOT_REAL.garage), "push", "neutral"], [w("garage", "Hawthorne"), "idle", "happy"]], { gaze: look(ROLLER, 1) });
-      push(CHAV, [1.55, 0, -1.4], [[F(SHOT_REAL.garage), "think", "neutral"], [w("garage", "Jersey"), "idle", "happy"]], { gaze: look(ROLLER, 1) });
+    case "date": {
+      push(PLUNK, P_LAB, [[F(SHOT_REAL.date), "idle", "neutral"], [w("date", "lab"), "think", "neutral"]], { gaze: look(SCALE, 1) });
+      push(REBOK, R_LAB, [[F(SHOT_REAL.date), "push", "neutral"]], { gaze: look(SCALE, 0.6) });
       break;
     }
-    case "curtains": {
-      fx.curtains = stage_ease(k01(f, w("curtains", "sealed"), w("curtains", "together") + 6));
-      fx.sheet = 0.55 * stage_ease(k01(f, w("curtains", "sealed") + 4, w("curtains", "together") + 8));
-      push(FIELD, [-1.1, 0, -1.4], [[F(SHOT_REAL.curtains), "wave", "happy"], [w("curtains", "Swiss") - 2, "idle", "happy"], [w("curtains", "sealed") - 2, "push", "happy"]], { gaze: t < clock_T("curtains", "Swiss") ? "cam" : look(ROLLER, 1) });
-      push(CHAV, [1.55, 0, -1.4], [[F(SHOT_REAL.curtains), "idle", "neutral"], [w("curtains", "Swiss") - 2, "wave", "happy"], [w("curtains", "sealed") - 2, "pull", "happy"]], { gaze: t >= clock_T("curtains", "Swiss") && t < clock_T("curtains", "sealed") ? "cam" : look(ROLLER, 1) });
+    case "roy": {
+      push(PLUNK, P_LAB, [[F(SHOT_REAL.roy), "wave", "happy"], [w("roy", "hunting") - 2, "think", "happy"], [w("roy", "refrigerators") - 2, "present", "happy"]], { gaze: t < clock_T("roy", "hunting") ? "cam" : look(SCALE, 1) });
       break;
     }
-    case "bubbles": {
-      fx.curtains = 1;
-      fx.sheet = 0.55 + 0.45 * stage_ease(k01(f, F(SHOT_REAL.bubbles), w("bubbles", "bubbles") + 6));
-      fx.bubbles = stage_ease(k01(f, w("bubbles", "trapped") - 2, w("bubbles", "bubbles") + 8));
-      push(CHAV, [2.85, 0, -1.3], [[F(SHOT_REAL.bubbles), "idle", "surprised"], [w("bubbles", "bubbles"), "eureka", "grin"]], { gaze: look(SHEET_MID, 0.95) });
+    case "filled": {
+      push(REBOK, R_LAB, [[F(SHOT_REAL.filled), "wave", "happy"], [w("filled", "filled") - 2, "present", "proud"]], { gaze: t < clock_T("filled", "filled") ? "cam" : [3.1, 0.9, -2.8] });
+      push(PLUNK, P_LAB, [[F(SHOT_REAL.filled), "idle", "happy"]], { gaze: [2.15, 1.4, -0.8] });
       break;
     }
-    case "decor": {
-      push(FIELD, [-0.55, 0, -0.55], [[F(SHOT_REAL.decor), "present", "happy"], [w("decor", "textured") - 2, "proud", "grin"]], { gaze: t < clock_T("decor", "textured") ? "cam" : look(WP_SIGN, 1.2) });
-      push(CHAV, [0.75, 0, -0.85], [[F(SHOT_REAL.decor), "proud", "proud"], [w("decor", "wallpaper") - 2, "present", "grin"]], { gaze: look(WP_SIGN, 1.2) });
+    case "valve": {
+      fx.valve = stage_ease(k01(f, w("valve", "valve") - 4, w("valve", "one") + 8));
+      push(PLUNK, [0.85, 0, -0.95], [[F(SHOT_REAL.valve), "pull", "neutral"]], { gaze: look(VALVE, 1.2) });
+      push(REBOK, R_LAB, [[F(SHOT_REAL.valve), "idle", "neutral"]], { gaze: look(VALVE, 1.2) });
       break;
     }
-    case "nobody": {
-      fx.sold = k01(f, w("nobody", "bought") - 2, w("nobody", "bought") + 5);
-      push(BUYER, [0.25, 0, -0.35], [[F(SHOT_REAL.nobody), "cross", "angry"]], { gaze: look(WP_SIGN, 1.2) });
-      push(FIELD, [-1.45, 0, -0.95], [[F(SHOT_REAL.nobody), "idle", "worried"]], { gaze: [0.25, 1.2, -0.35] });
+    case "nogas": {
+      fx.valve = 1;
+      fx.quiz = k01(f, w("nogas", "gas") - 2, w("nogas", "gas") + 5);
+      push(PLUNK, [0.85, 0, -0.95], [[F(SHOT_REAL.nogas), "shrug", "surprised"]], { gaze: "cam" });
+      push(REBOK, R_LAB, [[F(SHOT_REAL.nogas), "lookSide", "worried"]], { gaze: look(VALVE, 1.2) });
       break;
     }
-    case "padded": {
-      fx.sold = 1;
-      fx.bulge = stage_ease(k01(f, w("padded", "live") - 2, w("padded", "padded") + 8));
-      push(BUYER, [0.25, 0, -0.35], [[F(SHOT_REAL.padded), "shrug", "smug"], [w("padded", "padded") - 2, "idle", "shock"]], { gaze: t < clock_T("padded", "padded") ? "cam" : [0, 1.6, -3] });
+    case "weigh": {
+      fx.valve = 1;
+      fx.needle = stage_ease(k01(f, w("weigh", "weighed") - 2, w("weigh", "full") + 6));
+      push(PLUNK, P_LAB, [[F(SHOT_REAL.weigh), "idle", "neutral"], [w("weigh", "full"), "eureka", "surprised"]], { gaze: look(DIAL, 1.25) });
+      push(REBOK, [2.95, 0, -0.95], [[F(SHOT_REAL.weigh), "idle", "surprised"]], { gaze: look(DIAL, 1.25) });
       break;
     }
-    case "green": {
-      push(FIELD, [1.05, 0, -1], [[F(SHOT_REAL.green), "present", "happy"], [w("green", "plants") - 2, "proud", "grin"]], { gaze: t < clock_T("green", "greenhouse") ? "cam" : [0, 1.6, -3.1] });
-      push(GROW, [-1.2, 0, -1.15], [[F(SHOT_REAL.green), "idle", "neutral"], [w("green", "warm") - 2, "cheer", "happy"]], { gaze: look(POT, 1) });
+    case "inside": {
+      fx.valve = 1;
+      fx.needle = 1;
+      push(PLUNK, P_LAB, [[F(SHOT_REAL.inside), "think", "worried"]], { gaze: look(SCALE, 0.7) });
+      push(REBOK, R_LAB, [[F(SHOT_REAL.inside), "lookSide", "shock"]], { gaze: look(SCALE, 0.7) });
       break;
     }
-    case "cold": {
-      fx.cold = stage_ease(k01(f, F(SHOT_REAL.cold), w("cold", "warm") + 6));
-      push(GROW, [-1.2, 0, -1.15], [[F(SHOT_REAL.cold), "tired", "worried"], [w("cold", "warm") - 2, "cross", "tired"]], { gaze: t < clock_T("cold", "warm") ? look(POT, 1) : "cam" });
-      push(FIELD, [1.05, 0, -1], [[F(SHOT_REAL.cold), "idle", "worried"], [w("cold", "anything"), "slump", "sad"]], { gaze: look(POT, 1) });
+    case "danger": {
+      push(PLUNK, [-0.95, 0, -1.25], [[F(SHOT_REAL.danger), "idle", "worried"], [w("danger", "killed") - 2, "slump", "worried"]], { gaze: t < clock_T("danger", "killed") ? look(VISE, 1.1) : "cam" });
+      push(REBOK, [1.45, 0, -1.25], [[F(SHOT_REAL.danger), "tired", "worried"]], { gaze: look(VISE, 1.1) });
       break;
     }
-    case "flop": {
-      fx.cold = 1;
-      fx.flop = stage_ease(k01(f, w("flop", "flop") - 3, w("flop", "flop") + 6));
-      push(GROW, [-1.2, 0, -1.15], [[F(SHOT_REAL.flop), "shrug", "sad"]], { gaze: look(POT, 1) });
+    case "cut": {
+      fx.saw = t;
+      fx.sparks = 1;
+      push(PLUNK, [-0.95, 0, -1.25], [[F(SHOT_REAL.cut), "push", "angry"]], { gaze: look(VISE, 1.1) });
+      push(REBOK, [1.45, 0, -1.25], [[F(SHOT_REAL.cut), "cross", "worried"]], { gaze: look(VISE, 1.1) });
       break;
     }
-    case "pile": {
-      fx.curtains = 1;
-      fx.xs = 2;
-      fx.rolls = 2 + 7 * stage_ease(k01(f, w("pile", "rolls") - 6, w("pile", "up") + 6));
-      push(FIELD, [1.2, 0, -0.9], [[F(SHOT_REAL.pile), "slump", "sad"], [w("pile", "rolls"), "tired", "tired"]], { gaze: look(PILE, 0.6) });
-      push(CHAV, [0, 0, -1.25], [[F(SHOT_REAL.pile), "idle", "worried"], [w("pile", "garage") - 2, "slump", "sad"]], { gaze: t < clock_T("pile", "rolls") ? "cam" : look(PILE, 0.6) });
+    case "powder": {
+      fx.split = stage_ease(k01(f, F(SHOT_REAL.powder), F(SHOT_REAL.powder) + 12));
+      fx.powder = stage_ease(k01(f, w("powder", "slippery") - 4, w("powder", "powder") + 6));
+      push(PLUNK, [-0.95, 0, -1.25], [[F(SHOT_REAL.powder), "idle", "surprised"], [w("powder", "powder"), "eureka", "grin"]], { gaze: look(VISE, 0.95) });
+      push(REBOK, [1.45, 0, -1.25], [[F(SHOT_REAL.powder), "idle", "shock"]], { gaze: look(VISE, 0.95) });
       break;
     }
-    case "company": {
-      fx.curtains = 1;
-      fx.xs = 2;
-      fx.rolls = 9;
-      fx.sign = k01(f, w("company", "Sealed") - 3, w("company", "Sealed") + 5);
-      push(FIELD, [-0.5, 0, -1.2], [[F(SHOT_REAL.company), "idle", "neutral"], [w("company", "company") - 2, "present", "happy"], [w("company", "Sealed"), "cheer", "grin"]], { gaze: t < clock_T("company", "Sealed") ? "cam" : [0.4, 2.55, -3.1] });
-      push(CHAV, [0.9, 0, -1.2], [[F(SHOT_REAL.company), "idle", "neutral"], [w("company", "Sealed") + 2, "cheer", "grin"]], { gaze: t < clock_T("company", "Sealed") ? [-0.5, 1.3, -1.2] : [0.4, 2.55, -3.1] });
+    case "slip": {
+      fx.slide = stage_ease(k01(f, w("slip", "nothing") - 2, w("slip", "it") + 4));
+      fx.acid = stage_ease(k01(f, w("slip", "chemical") - 4, w("slip", "hurt") + 6));
+      push(PLUNK, [-1.75, 0, -1.45], [[F(SHOT_REAL.slip), "point", "surprised"], [w("slip", "chemical") - 2, "idle", "surprised"]], { gaze: look(PLATE, 0.95) });
+      push(REBOK, [-0.15, 0, -1.45], [[F(SHOT_REAL.slip), "idle", "surprised"], [w("slip", "hurt"), "eureka", "grin"]], { gaze: look(PLATE, 0.95) });
       break;
     }
-    case "bowers": {
-      fx.ring = Math.max(0, 1 - Math.abs(t - clock_T("bowers", "heard")) * 1.6);
-      fx.news = k01(f, w("bowers", "news") - 3, w("bowers", "news") + 5);
-      push(BOW, [-0.75, 0, -1.05], [[F(SHOT_REAL.bowers), "wave", "happy"], [w("bowers", "heard") - 2, "lookSide", "surprised"], [w("bowers", "news") - 1, "eureka", "grin"]], { gaze: t < clock_T("bowers", "heard") ? "cam" : look(NEWS, 0.95) });
+    case "new": {
+      fx.slide = 1;
+      fx.glow = stage_ease(k01(f, F(SHOT_REAL.new), w("new", "new") + 4));
+      push(PLUNK, [-1.75, 0, -1.45], [[F(SHOT_REAL.new), "idle", "happy"], [w("new", "new") - 2, "cheer", "grin"]], { gaze: t < clock_T("new", "new") ? look(PLATE, 0.95) : "cam" });
+      push(REBOK, [-0.15, 0, -1.45], [[F(SHOT_REAL.new), "idle", "happy"], [w("new", "new"), "cheer", "grin"]], { gaze: look(PLATE, 0.95) });
       break;
     }
-    case "ibm": {
-      push(IBMM, [1.75, 0, -1.05], [[F(SHOT_REAL.ibm), "present", "proud"], [w("ibm", "computer") - 2, "proud", "smug"]], { gaze: t < clock_T("ibm", "computer") ? look(CPU, 1) : "cam" });
+    case "military": {
+      push(GUARD, [1.1, 0, -1.6], [[F(SHOT_REAL.military), "proud", "proud"], [w("military", "first") - 2, "cross", "smug"]], { gaze: "cam" });
       break;
     }
-    case "delicate": {
-      fx.tag = k01(f, w("delicate", "expensive") - 3, w("delicate", "expensive") + 5);
-      push(IBMM, [1.75, 0, -1.05], [[F(SHOT_REAL.delicate), "idle", "worried"], [w("delicate", "expensive"), "cross", "worried"]], { gaze: look(CPU, 1) });
+    case "secret": {
+      fx.secret = k01(f, w("secret", "top-secret") - 3, w("secret", "top-secret") + 6);
+      push(GUARD, [1.1, 0, -1.6], [[F(SHOT_REAL.secret), "cross", "smug"], [w("secret", "Manhattan") - 2, "point", "neutral"]], { gaze: t < clock_T("secret", "Manhattan") ? [0.6, PIPE_Y, -3] : [-3, 1.5, -3.1] });
       break;
     }
-    case "road": {
-      fx.truck = (t - SHOT_REAL.road) / (SHOT_REAL.roll - SHOT_REAL.road);
+    case "name": {
+      fx.crate = k01(f, w("name", "Teflon") - 3, w("name", "Teflon") + 5);
+      push(GUARD, [-0.55, 0, -1.35], [[F(SHOT_REAL.name), "idle", "neutral"], [w("name", "Teflon") - 2, "present", "proud"]], { gaze: look(CRATE, 0.6) });
       break;
     }
-    case "roll": {
-      fx.roll = k01(f, w("roll", "roll") - 3, w("roll", "roll") + 5);
-      push(BOW, [-0.95, 0, -0.15], [[F(SHOT_REAL.roll), "idle", "happy"], [w("roll", "roll") - 2, "present", "grin"]], { gaze: t < clock_T("roll", "failed") ? look(CART, 0.7) : [1.5, 1.4, -0.85] });
-      push(IBMM, [1.5, 0, -0.85], [[F(SHOT_REAL.roll), "cross", "smirk"]], { gaze: look(CART, 0.7) });
+    case "france": {
+      push(MARC, [-0.95, 0, -1], [[F(SHOT_REAL.france), "idle", "happy"], [w("france", "coating") - 2, "present", "proud"]], { gaze: t < clock_T("france", "coating") ? "cam" : [TABLE[0] + 0.1, 0.85, TABLE[2] + 0.1] });
+      push(WIFE, [1.65, 0, -1.55], [[F(SHOT_REAL.france), "cross", "smirk"]], { gaze: [-0.95, 1.4, -1] });
       break;
     }
-    case "yes": {
-      fx.roll = 1;
-      fx.wrap = stage_ease(k01(f, F(SHOT_REAL.yes), w("yes", "yes") + 2));
-      fx.ok = k01(f, w("yes", "yes") + 2, w("yes", "yes") + 8);
-      push(IBMM, [1.5, 0, -0.85], [[F(SHOT_REAL.yes), "idle", "surprised"], [w("yes", "yes"), "cheer", "grin"]], { gaze: t < clock_T("yes", "yes") ? look(CPU, 1) : "cam" });
-      push(BOW, [-0.95, 0, -0.15], [[F(SHOT_REAL.yes), "proud", "grin"]], { gaze: look(CPU, 1) });
+    case "wife": {
+      fx.coat = stage_ease(k01(f, w("wife", "pans") - 4, w("wife", "pans") + 10));
+      push(WIFE, [1.65, 0, -1.55], [[F(SHOT_REAL.wife), "eureka", "happy"], [w("wife", "try") - 2, "point", "grin"]], { gaze: t < clock_T("wife", "try") ? "cam" : [STOVE[0], 1, STOVE[2]] });
+      push(MARC, [-0.95, 0, -1], [[F(SHOT_REAL.wife), "idle", "surprised"], [w("wife", "pans") + 4, "cheer", "grin"]], { gaze: [1.65, 1.4, -1.55] });
       break;
     }
-    case "follow": {
-      push("man", [-1.7, 0, -1.8], [[F(SHOT_REAL.follow), "push", "happy"]], { gaze: [-1.7, 0.9, -1.2] });
-      push("woman", [0.05, 0, -1.8], [[F(SHOT_REAL.follow), "push", "happy"], [w("follow", "followed"), "present", "grin"]], { gaze: t < clock_T("follow", "followed") ? [0, 0.9, -1.2] : "cam" });
-      push("shopper2", [1.75, 0, -1.8], [[F(SHOT_REAL.follow), "push", "happy"]], { gaze: [1.75, 0.9, -1.2] });
+    case "egg": {
+      fx.egg = stage_ease(k01(f, w("egg", "slides") - 4, w("egg", "pan") + 6));
+      push(COOK, [-0.45, 0, -1.65], [[F(SHOT_REAL.egg), "present", "happy"]], { gaze: look(PAN, 0.95) });
       break;
     }
-    case "boxes": {
-      fx.stack = stage_ease(k01(f, w("boxes", "ended") - 4, w("boxes", "boxes") + 4));
-      fx.count = k01(f, w("boxes", "inside") - 2, w("boxes", "boxes") + 6);
-      push("woman", [0.05, 0, -1.8], [[F(SHOT_REAL.boxes), "cheer", "grin"]], { gaze: "cam" });
-      break;
-    }
-    case "end": {
-      fx.open = stage_ease(k01(f, w("end", "right") - 4, w("end", "now") + 6));
-      push(KID, [-0.35, 0, -0.45], [[F(SHOT_REAL.end), "idle", "happy"], [w("end", "right"), "bounce", "grin"]], { gaze: look(KIDBOX, 0.6) });
-      break;
-    }
-    case "pop": {
-      fx.open = 1;
-      fx.hold = HOLD([-0.35, 0, -0.45]);
-      fx.burst = k01(f, w("pop", "popped") - 1, w("pop", "popped") + 9);
-      push(KID, [-0.35, 0, -0.45], [[F(SHOT_REAL.pop), "present", "happy"], [w("pop", "popped") - 1, "cheer", "grin"], [w("pop", "bubble") + 6, "wink", "wink"]], { gaze: t < clock_T("pop", "popped") ? HOLD([-0.35, 0, -0.45]) : "cam" });
+    case "thank": {
+      fx.egg = 1;
+      push(COOK, [-0.45, 0, -1.65], [[F(SHOT_REAL.thank), "idle", "happy"], [w("thank", "empty") - 3, "wink", "wink"]], { gaze: "cam" });
       break;
     }
   }
@@ -106116,122 +105996,104 @@ const U = (at, sub, size, az, el, fov, o = {}) => ({ at, sub: Array.isArray(sub)
 const K = U;
 
 
-;// ./src/videos/bubble/takes.ts
+;// ./src/videos/teflon/takes.ts
 
 
 
 
 const PROPS = {
-  sheet: [[SHEET0 + 0.7, 0.98, -2.2], [0.7, 0.06, 0.25]],
-  rollers: [[ROLLER[0], ROLLER[1], ROLLER[2]], [0.3, 0.25, 0.3]],
-  board: [[BOARD[0], BOARD[1], BOARD[2]], [0.75, 0.5, 0.05]],
-  pile: [[PILE[0], 0.6, PILE[2]], [0.5, 0.6, 0.5]],
-  sign: [[SIGN[0], SIGN[1], SIGN[2]], [1.15, 0.25, 0.05]],
-  cal: [[2, 1.85, -3.15], [0.21, 0.25, 0.03]],
-  wpsign: [[WP_SIGN[0], 1.2, WP_SIGN[2]], [0.4, 0.35, 0.05]],
-  wall: [[0, 1.6, -3.1], [2.4, 1.1, 0.2]],
-  curtains: [[-0.95, 1.55, -2.25], [0.75, 0.5, 0.05]],
-  pot: [[POT[0], 1.25, POT[2]], [0.3, 0.45, 0.2]],
-  plants: [[0, 1.1, -2.3], [2.8, 0.4, 0.3]],
-  news: [[NEWS[0], NEWS[1], NEWS[2]], [0.25, 0.2, 0.05]],
-  cpu: [[CPU[0], 0.75, CPU[2]], [0.9, 0.75, 0.4]],
-  lights: [[CPU[0] - 0.35, 1.05, CPU[2] + 0.43], [0.42, 0.24, 0.03]],
-  tag: [[TAG[0], TAG[1] - 0.08, TAG[2]], [0.22, 0.12, 0.03]],
-  cart: [[CART[0], 0.6, CART[2]], [0.35, 0.3, 0.25]],
-  road: [[0, 1.2, -1.3], [2.2, 1, 0.8]],
-  belt: [[BELT[0], 0.7, BELT[2]], [3.2, 0.2, 0.4]],
-  stack: [[0, 1.2, 0.6], [2.9, 1.2, 0.4]],
-  count: [[COUNT[0], COUNT[1], COUNT[2]], [1, 0.3, 0.05]],
-  kidbox: [[KIDBOX[0], 0.35, KIDBOX[2]], [0.35, 0.35, 0.3]],
-  hold: [[-0.3, 0.42, -0.15], [0.2, 0.14, 0.05]]
+  cyl: [[SCALE[0], 0.75, SCALE[2]], [0.2, 0.65, 0.2]],
+  valve: [[SCALE[0], 0.12 + CYLH + 0.17, SCALE[2]], [0.15, 0.1, 0.15]],
+  dial: [[DIAL[0], DIAL[1], DIAL[2]], [0.24, 0.24, 0.05]],
+  cal: [[LABCAL[0], LABCAL[1], LABCAL[2]], [0.21, 0.25, 0.03]],
+  sign: [[0.6, 2.75, -3.18], [0.9, 0.3, 0.05]],
+  rack: [[3.1, 0.65, -2.75], [0.75, 0.65, 0.2]],
+  vise: [[VISE[0] + 0.05, VISE[1] + 0.1, VISE[2]], [0.6, 0.2, 0.2]],
+  danger: [[-2.3, 2.1, -3.18], [0.55, 0.28, 0.05]],
+  plate: [[PLATE[0], PLATE[1] + 0.08, PLATE[2]], [0.3, 0.12, 0.25]],
+  pipes: [[0.4, PIPE_Y + 0.38, -3], [1.1, 0.5, 0.2]],
+  door: [[-3, 1.4, -3.18], [0.55, 0.8, 0.05]],
+  crate: [[CRATE[0], 0.42, CRATE[2]], [0.45, 0.42, 0.35]],
+  table: [[TABLE[0] - 0.1, 0.9, TABLE[2] + 0.1], [0.5, 0.15, 0.25]],
+  stove: [[STOVE[0], 1, STOVE[2]], [0.6, 0.15, 0.35]],
+  pan: [[PAN[0] + 0.3, PAN[1] + 0.03, PAN[2]], [0.55, 0.08, 0.25]]
 };
 const t = clock_T;
 const TAKES = [
-  { name: "hook", why: "the two inventors and a pile of rolls nobody wanted", keys: [
-    K(SHOT_REAL.hook, ["mechanic", "banker", "prop:pile"], "MS", 8, 6, 50, { push: 1.04 }),
-    K(t("hook", "nobody") - 0.1, ["mechanic", "banker"], "MS", 8, 4, 44, { move: "dolly", lead: 0.12, dur: 0.5, push: 1.03 })
+  { name: "hook", why: "two chemists and a tank that should be full", keys: [
+    K(SHOT_REAL.hook, ["goldman", "youngman", "prop:cyl"], "MS", 6, 6, 54, { push: 1.04 }),
+    K(t("hook", "full") - 0.15, "prop:valve", "MCU", 10, 18, 40, { move: "dolly", lead: 0.12, dur: 0.5, push: 1.03 })
   ] },
-  { name: "twice", why: "the chalkboard: two ideas, two Xs", keys: [
-    K(SHOT_REAL.twice, "prop:board", "MCU", 18, 4, 44, { push: 1.05 })
+  { name: "nothing", why: "nothing came out: a question mark", keys: [
+    K(SHOT_REAL.nothing, ["goldman", "prop:cyl"], "MS", -8, 5, 50, { push: 1.04 })
   ] },
-  { name: "garage", why: "cut: 1957, the garage in Hawthorne", keys: [
-    K(SHOT_REAL.garage, ["mechanic", "banker", "prop:rollers"], "FS", 0, 10, 60, { push: 1.03 }),
-    K(t("garage", "Hawthorne") - 0.1, ["prop:cal", "banker"], "MS", -14, 5, 50, { move: "pan", lead: 0.15, dur: 0.6 })
+  { name: "date", why: "cut wide: April 6, 1938, the DuPont lab", keys: [
+    K(SHOT_REAL.date, "prop:cal", "MCU", 12, 3, 40, { push: 1.04 }),
+    K(t("date", "lab") - 0.15, ["goldman", "youngman", "prop:sign"], "FS", 0, 6, 62, { move: "pullpush", bump: 0.1, lead: 0.15, dur: 0.6 })
   ] },
-  { name: "curtains", why: "meet the two of them; the shower curtains go through the rollers", keys: [
-    K(SHOT_REAL.curtains, "mechanic", "MCU", -10, 3, 38, { push: 1.03 }),
-    K(t("curtains", "Swiss") - 0.1, "banker", "MCU", 12, 3, 38, { move: "arc", lead: 0.15, dur: 0.5, push: 1.03 }),
-    K(t("curtains", "sealed") - 0.15, ["prop:curtains", "prop:rollers"], "MS", 4, 14, 52, { move: "pullpush", bump: 0.1, lead: 0.15, dur: 0.6 })
+  { name: "roy", why: "meet Roy Plunkett, 27", keys: [
+    K(SHOT_REAL.roy, "goldman", "MCU", -10, 3, 38, { push: 1.03 }),
+    K(t("roy", "hunting") - 0.1, ["goldman", "prop:cyl"], "MS", -14, 6, 48, { move: "arc", lead: 0.15, dur: 0.6 })
   ] },
-  { name: "bubbles", why: "close on the sheet: the bubbles pop up", keys: [
-    K(SHOT_REAL.bubbles, "prop:sheet", "MCU", 8, 40, 40, { push: 1.06 }),
-    K(t("bubbles", "bubbles") - 0.1, ["banker", "prop:sheet"], "MS", -14, 10, 48, { move: "dolly", lead: 0.12, dur: 0.5, push: 1.03 })
+  { name: "filled", why: "meet Jack Rebok; the rack of cylinders", keys: [
+    K(SHOT_REAL.filled, "youngman", "MCU", 12, 3, 38, { push: 1.03 }),
+    K(t("filled", "filled") - 0.1, ["youngman", "prop:rack"], "MS", 16, 6, 50, { move: "pan", lead: 0.15, dur: 0.6 })
   ] },
-  { name: "decor", why: "cut: a living room papered in bubbles", keys: [
-    K(SHOT_REAL.decor, ["mechanic", "banker"], "FS", 0, 8, 62, { push: 1.03 }),
-    K(t("decor", "textured") - 0.15, ["prop:wpsign", "banker"], "MS", -18, 5, 48, { move: "pan", lead: 0.15, dur: 0.6 })
+  { name: "valve", why: "close on the valve turning", keys: [
+    K(SHOT_REAL.valve, "prop:valve", "MCU", -6, 14, 40, { push: 1.05 })
   ] },
-  { name: "nobody", why: "the customer is not buying it", keys: [
-    K(SHOT_REAL.nobody, ["grandma", "prop:wpsign"], "MS", -12, 5, 50, { push: 1.04 })
+  { name: "nogas", why: "no gas at all: shrug", keys: [
+    K(SHOT_REAL.nogas, ["goldman", "prop:cyl"], "MS", 0, 5, 48, { push: 1.04 })
   ] },
-  { name: "padded", why: "who wants to live in a padded room: the walls puff out", keys: [
-    K(SHOT_REAL.padded, "grandma", "MCU", 0, 3, 38, { push: 1.03 }),
-    K(t("padded", "padded") - 0.1, ["grandma", "prop:wall"], "FS", 0, 8, 64, { move: "pullpush", bump: 0.12, lead: 0.15, dur: 0.6 })
+  { name: "weigh", why: "the scale needle swings to FULL", keys: [
+    K(SHOT_REAL.weigh, "prop:dial", "MCU", 8, 4, 40, { push: 1.05 }),
+    K(t("weigh", "full") + 0.1, ["goldman", "youngman", "prop:cyl"], "MS", 4, 6, 50, { move: "pullpush", bump: 0.1, lead: 0.15, dur: 0.5 })
   ] },
-  { name: "green", why: "cut: the greenhouse lined with bubble sheets", keys: [
-    K(SHOT_REAL.green, ["rancher", "mechanic", "prop:plants"], "FS", 0, 8, 62, { push: 1.03 }),
-    K(t("green", "plants") - 0.1, ["mechanic", "prop:pot"], "MS", 20, 6, 48, { move: "arc", lead: 0.15, dur: 0.6 })
+  { name: "inside", why: "something was inside", keys: [
+    K(SHOT_REAL.inside, "prop:cyl", "MS", 0, 10, 44, { push: 1.06 })
   ] },
-  { name: "cold", why: "the frost gets in; the plants droop", keys: [
-    K(SHOT_REAL.cold, ["rancher", "prop:pot"], "MS", 14, 6, 50, { push: 1.04 })
+  { name: "danger", why: "cut: the basement, sandbags, DANGER", keys: [
+    K(SHOT_REAL.danger, ["goldman", "youngman", "prop:vise"], "FS", 0, 8, 60, { push: 1.03 }),
+    K(t("danger", "killed") - 0.1, "goldman", "MCU", -10, 3, 38, { move: "dolly", lead: 0.12, dur: 0.45, push: 1.03 })
   ] },
-  { name: "flop", why: "another flop: the big plant keels over", keys: [
-    K(SHOT_REAL.flop, ["rancher", "prop:pot"], "MS", -8, 6, 46, { push: 1.05 })
+  { name: "cut", why: "they did it anyway: saw and sparks", keys: [
+    K(SHOT_REAL.cut, "prop:vise", "MCU", 10, 14, 40, { push: 1.05 })
   ] },
-  { name: "pile", why: "cut back to the garage: rolls piling up", keys: [
-    K(SHOT_REAL.pile, ["mechanic", "banker", "prop:pile"], "MS", -18, 6, 56, { push: 1.03 }),
-    K(t("pile", "rolls") - 0.1, "prop:pile", "MS", -10, 12, 48, { move: "dolly", lead: 0.15, dur: 0.6, push: 1.03 })
+  { name: "powder", why: "the tank splits: white powder", keys: [
+    K(SHOT_REAL.powder, ["prop:vise", "goldman"], "MS", -6, 10, 48, { push: 1.03 }),
+    K(t("powder", "powder") - 0.1, "prop:vise", "MCU", 0, 24, 40, { move: "dolly", lead: 0.12, dur: 0.5, push: 1.03 })
   ] },
-  { name: "company", why: "they start a company anyway: SEALED AIR goes up", keys: [
-    K(SHOT_REAL.company, ["mechanic", "banker"], "MS", 0, 5, 50, { push: 1.03 }),
-    K(t("company", "Sealed") - 0.15, ["prop:sign", "mechanic", "banker"], "FS", 0, 2, 58, { move: "pullpush", bump: 0.1, lead: 0.15, dur: 0.6 })
+  { name: "slip", why: "cut: the slippery test on the lab bench", keys: [
+    K(SHOT_REAL.slip, "prop:plate", "MCU", 6, 24, 40, { push: 1.04 }),
+    K(t("slip", "chemical") - 0.15, ["prop:plate", "youngman"], "MS", 14, 10, 46, { move: "arc", lead: 0.15, dur: 0.6 })
   ] },
-  { name: "bowers", why: "cut: the Sealed Air office; Bowers hears the news", keys: [
-    K(SHOT_REAL.bowers, "youngman", "MS", -10, 5, 48, { push: 1.04 }),
-    K(t("bowers", "news") - 0.15, ["prop:news", "youngman"], "MS", -4, 14, 46, { move: "dolly", lead: 0.12, dur: 0.5, push: 1.03 })
+  { name: "new", why: "something new: the powder sparkles; they cheer", keys: [
+    K(SHOT_REAL.new, ["goldman", "youngman", "prop:plate"], "MS", 0, 6, 54, { push: 1.04 })
   ] },
-  { name: "ibm", why: "cut: the IBM 1401", keys: [
-    K(SHOT_REAL.ibm, ["prop:cpu", "preacher"], "FS", -8, 6, 60, { push: 1.03 })
+  { name: "military", why: "cut: the military got it first", keys: [
+    K(SHOT_REAL.military, "cop", "MS", -10, 4, 46, { push: 1.04 })
   ] },
-  { name: "delicate", why: "delicate (blinking lights), expensive (price tag)", keys: [
-    K(SHOT_REAL.delicate, "prop:lights", "MCU", -6, 4, 40, { push: 1.05 }),
-    K(t("delicate", "expensive") - 0.1, ["prop:tag", "preacher"], "MS", 18, 4, 46, { move: "arc", lead: 0.15, dur: 0.5 })
+  { name: "secret", why: "the gaskets in the pipes; TOP SECRET", keys: [
+    K(SHOT_REAL.secret, "prop:pipes", "MS", 8, 4, 50, { push: 1.04 }),
+    K(t("secret", "Manhattan") - 0.15, ["prop:door", "cop"], "MS", -16, 4, 52, { move: "pan", lead: 0.15, dur: 0.6 })
   ] },
-  { name: "road", why: "cut outside: the crate rattles down the road", keys: [
-    K(SHOT_REAL.road, "prop:road", "FS", 0, 5, 50, { push: 1.03 })
+  { name: "name", why: "1945: TEFLON crate", keys: [
+    K(SHOT_REAL.name, ["prop:crate", "cop"], "MS", -6, 6, 48, { push: 1.04 })
   ] },
-  { name: "roll", why: "cut: Bowers wheels in a roll of failed wallpaper", keys: [
-    K(SHOT_REAL.roll, ["youngman", "prop:cart", "preacher"], "FS", -6, 6, 60, { push: 1.03 }),
-    K(t("roll", "failed") - 0.1, "preacher", "MCU", 12, 3, 38, { move: "dolly", lead: 0.12, dur: 0.5, push: 1.03 })
+  { name: "france", why: "cut: 1954 France, fishing gear on the kitchen table", keys: [
+    K(SHOT_REAL.france, ["man", "youngwoman"], "FS", 0, 7, 60, { push: 1.03 }),
+    K(t("france", "coating") - 0.15, ["man", "prop:table"], "MS", -14, 10, 48, { move: "arc", lead: 0.15, dur: 0.6 })
   ] },
-  { name: "yes", why: "IBM says yes: the 1401 goes into bubbles", keys: [
-    K(SHOT_REAL.yes, ["prop:cpu", "preacher"], "FS", 6, 6, 60, { push: 1.03 }),
-    K(t("yes", "yes") + 0.2, "preacher", "MCU", 14, 3, 38, { move: "pullpush", bump: 0.1, lead: 0.15, dur: 0.5 })
+  { name: "wife", why: "his wife: try it on her pans", keys: [
+    K(SHOT_REAL.wife, "youngwoman", "MCU", 12, 3, 38, { push: 1.03 }),
+    K(t("wife", "pans") - 0.1, ["youngwoman", "prop:stove"], "MS", 18, 8, 50, { move: "pullpush", bump: 0.1, lead: 0.15, dur: 0.6 })
   ] },
-  { name: "follow", why: "cut: packers everywhere wrap with it", keys: [
-    K(SHOT_REAL.follow, ["man", "woman", "shopper2"], "MS", 0, 8, 56, { push: 1.03 })
+  { name: "egg", why: "cut: today, an egg slides off the pan", keys: [
+    K(SHOT_REAL.egg, "prop:pan", "MCU", 4, 26, 42, { push: 1.04 })
   ] },
-  { name: "boxes", why: "boxes rise into a wall; the counter runs to millions", keys: [
-    K(SHOT_REAL.boxes, "prop:stack", "FS", 0, 6, 62, { push: 1.02 }),
-    K(t("boxes", "millions") - 0.1, ["prop:count", "prop:stack"], "FS", 0, 4, 62, { move: "pullpush", bump: 0.08, lead: 0.15, dur: 0.6 })
-  ] },
-  { name: "end", why: "cut: today, a delivery box opens", keys: [
-    K(SHOT_REAL.end, ["kid", "prop:kidbox"], "MS", -10, 8, 50, { push: 1.04 })
-  ] },
-  { name: "pop", why: "somebody just popped a bubble", keys: [
-    K(SHOT_REAL.pop, ["kid", "prop:hold"], "MCU", -6, 4, 42, { push: 1.03 }),
-    K(t("pop", "popped") - 0.1, "prop:hold", "CU", -4, 4, 38, { move: "dolly", lead: 0.1, dur: 0.35, push: 1.03 }),
-    K(t("pop", "bubble") + 0.15, "kid", "MCU", -6, 3, 40, { move: "pullpush", bump: 0.08, lead: 0.15, dur: 0.5 })
+  { name: "thank", why: "thank a tank that looked empty", keys: [
+    K(SHOT_REAL.thank, ["woman", "prop:pan"], "MS", -6, 5, 48, { push: 1.03 }),
+    K(t("thank", "empty") - 0.3, "woman", "MCU", -6, 3, 38, { move: "dolly", lead: 0.1, dur: 0.4, push: 1.03 })
   ] }
 ];
 const KICKS = [];
@@ -108579,13 +108441,13 @@ const Extras = ({ m, f, x }) => {
 };
 
 
-;// ./src/videos/bubble/set.tsx
+;// ./src/videos/teflon/set.tsx
 
 
 
-const AUDIO = { voice: "bubble/voice.wav", bed: null };
+const AUDIO = { voice: "teflon/voice.wav", bed: null };
 const useSetData = () => useMats();
-const SetBefore = ({ st }) => /* @__PURE__ */ (0,jsx_runtime.jsx)(BubbleProps, { fx: st.fx });
+const SetBefore = ({ st }) => /* @__PURE__ */ (0,jsx_runtime.jsx)(TeflonProps, { fx: st.fx });
 const SetAfter = () => null;
 
 ;// ./src/engine/audio/sfx_api.ts
@@ -108611,47 +108473,36 @@ function cameraSfx(o = {}) {
 }
 const sfxPath = (s) => s.includes("/") ? s : `sfx/${s}.wav`;
 
-;// ./src/videos/bubble/sfx.ts
+;// ./src/videos/teflon/sfx.ts
 
 
 
 const fr = (n) => n / 30;
 const SFX = [
-  cue(clock_T("hook", "nobody") - fr(2), "pop_soft", "the two of them shrug at the pile", 0.2),
-  cue(SHOT_REAL.twice - fr(1), "stamp", "first X on the chalkboard", 0.24),
-  cue(SHOT_REAL.twice + fr(12), "stamp", "second X on the chalkboard", 0.24),
-  cue(SHOT_REAL.garage - WHOOSH_LEAD, "whoosh_soft", "cut back to 1957", 0.2),
-  cue(clock_T("curtains", "sealed"), "slide", "the curtains feed through the rollers", 0.22),
-  cue(clock_T("bubbles", "trapped"), "pop", "bubbles start popping up on the sheet", 0.22),
-  cue(clock_T("bubbles", "bubbles"), "pop_soft", "the last row of bubbles", 0.2),
-  cue(SHOT_REAL.decor - WHOOSH_LEAD, "whoosh", "cut to the bubble-papered living room", 0.24),
-  cue(clock_T("decor", "wallpaper") - fr(2), "ding", "the wallpaper sign", 0.2),
-  cue(clock_T("nobody", "bought") - fr(2), "stamp", "0 SOLD stamps the sign", 0.26),
-  cue(clock_T("padded", "padded") - fr(2), "boing", "the walls puff out", 0.22),
-  cue(SHOT_REAL.green - WHOOSH_LEAD, "whoosh", "cut to the greenhouse", 0.24),
-  cue(clock_T("green", "warm") - fr(2), "chime_up", "the grower cheers", 0.2),
-  cue(SHOT_REAL.cold, "chime_down", "the frost creeps in", 0.22),
-  cue(clock_T("flop", "flop") - fr(2), "buzz_wrong", "the big plant flops over", 0.22),
-  cue(SHOT_REAL.pile - WHOOSH_LEAD, "whoosh_soft", "back to the garage", 0.2),
-  cue(clock_T("pile", "rolls"), "thud", "rolls start piling up", 0.24),
-  cue(clock_T("company", "Sealed") - fr(3), "stamp", "SEALED AIR sign goes up", 0.26),
-  cue(SHOT_REAL.bowers - WHOOSH_LEAD, "whoosh", "cut to the office", 0.22),
-  cue(clock_T("bowers", "heard") - fr(4), "shop_bell", "the phone rings", 0.24),
-  cue(clock_T("bowers", "news") - fr(3), "paper", "the IBM headline", 0.24),
-  cue(SHOT_REAL.ibm - WHOOSH_LEAD, "whoosh", "cut to the IBM room", 0.24),
-  cue(SHOT_REAL.delicate + fr(3), "type", "the console lights blink", 0.2),
-  cue(clock_T("delicate", "expensive") - fr(3), "cash", "the price tag", 0.24),
-  cue(SHOT_REAL.road - WHOOSH_LEAD, "whoosh_soft", "cut outside to the road", 0.2),
-  cue(SHOT_REAL.road + 0.6, "impact", "the crate rattles on a bump", 0.2),
-  cue(SHOT_REAL.roll - WHOOSH_LEAD, "whoosh_soft", "back in the IBM room", 0.2),
-  cue(clock_T("roll", "roll") - fr(3), "pop", "the roll pops onto the trolley", 0.22),
-  cue(clock_T("yes", "yes") + fr(2), "stamp", "APPROVED", 0.26),
-  cue(SHOT_REAL.follow - WHOOSH_LEAD, "whoosh", "cut to the warehouse", 0.24),
-  cue(clock_T("boxes", "ended") - fr(4), "riser", "boxes rise into a wall", 0.22),
-  cue(clock_T("boxes", "boxes") + fr(4), "ding", "MILLIONS!", 0.24),
-  cue(SHOT_REAL.end - WHOOSH_LEAD, "whoosh_soft", "cut to today", 0.2),
-  cue(clock_T("end", "right") - fr(4), "slide", "the delivery box flaps open", 0.22),
-  cue(clock_T("pop", "popped") - fr(1), "pop", "somebody pops a bubble", 0.3)
+  cue(clock_T("hook", "opened") - fr(3), "click", "the valve turns", 0.22),
+  cue(clock_T("nothing", "came") - fr(2), "pop_soft", "question mark pops", 0.22),
+  cue(SHOT_REAL.date - WHOOSH_LEAD, "whoosh_soft", "cut wide to the lab", 0.2),
+  cue(clock_T("filled", "filled") - fr(2), "ding", "the rack of cylinders", 0.2),
+  cue(clock_T("valve", "valve") - fr(4), "click", "valve wheel turns", 0.22),
+  cue(clock_T("nogas", "gas") - fr(2), "buzz_wrong", "no gas: question mark", 0.22),
+  cue(clock_T("weigh", "weighed") - fr(2), "tick", "the scale needle swings", 0.22),
+  cue(clock_T("weigh", "full"), "ding", "needle hits FULL", 0.22),
+  cue(SHOT_REAL.danger - WHOOSH_LEAD, "whoosh", "cut to the basement", 0.24),
+  cue(SHOT_REAL.cut, "type", "hacksaw rasping", 0.24),
+  cue(SHOT_REAL.cut + 0.7, "impact", "sparks fly", 0.22),
+  cue(SHOT_REAL.powder + fr(1), "thud", "the tank splits open", 0.26),
+  cue(clock_T("powder", "powder") - fr(3), "chime_up", "white powder spills out", 0.22),
+  cue(SHOT_REAL.slip - WHOOSH_LEAD, "whoosh_soft", "back to the lab bench", 0.2),
+  cue(clock_T("slip", "nothing"), "slide", "the drop slides off the plate", 0.24),
+  cue(clock_T("new", "new") - fr(2), "chime_up", "the powder sparkles", 0.22),
+  cue(SHOT_REAL.military - WHOOSH_LEAD, "whoosh", "cut to the wartime plant", 0.24),
+  cue(clock_T("secret", "top-secret") - fr(3), "stamp", "TOP SECRET", 0.26),
+  cue(clock_T("name", "Teflon") - fr(3), "stamp", "TEFLON 1945 crate", 0.26),
+  cue(SHOT_REAL.france - WHOOSH_LEAD, "whoosh", "cut to France, 1954", 0.24),
+  cue(clock_T("wife", "pans") - fr(2), "chime_up", "the pans turn nonstick", 0.24),
+  cue(SHOT_REAL.egg - WHOOSH_LEAD, "whoosh_soft", "cut to today", 0.2),
+  cue(clock_T("egg", "slides"), "slide", "the egg glides off the pan", 0.26),
+  cue(clock_T("thank", "empty") - fr(3), "pop_soft", "wink", 0.2)
 ];
 
 ;// ./src/engine/audio/SfxTrack.tsx
@@ -132550,7 +132401,7 @@ addSequenceStackTraces(Folder);
 /******/ 	
 /******/ 	/* webpack/runtime/getFullHash */
 /******/ 	(() => {
-/******/ 		__webpack_require__.h = () => ("35c644ac14d45435")
+/******/ 		__webpack_require__.h = () => ("82ec2060e235ae38")
 /******/ 	})();
 /******/ 	
 /******/ 	/* webpack/runtime/global */
@@ -132751,7 +132602,7 @@ addSequenceStackTraces(Folder);
 /******/ 	// This entry module is referenced by other modules so it can't be inlined
 /******/ 	__webpack_require__(6507);
 /******/ 	__webpack_require__(3999);
-/******/ 	__webpack_require__(3102);
+/******/ 	__webpack_require__(8685);
 /******/ 	__webpack_require__(3610);
 /******/ 	var __webpack_exports__ = __webpack_require__(3482);
 /******/ 	

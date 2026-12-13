@@ -34,6 +34,30 @@ while True:
     for n in os.listdir(work):
         m = re.fullmatch(r'element-0*(\d+)\.jpe?g', n)
         if m: shutil.copyfile(os.path.join(work, n), os.path.join(fdir, f'f{int(m.group(1)):05d}.jpg'))
+# ---- glitch check: rendering several frames at once can return a frame tiled with copies of a corner of the picture
+# (seen on Colab GPU and on CPU at --concurrency>1). Find them (a strip of the image repeats itself vertically) and redo each
+# one alone at --concurrency=1, up to 3 tries.
+def tiled(path):
+    try:
+        import numpy as np
+        from PIL import Image
+        g = np.asarray(Image.open(path).convert('L').resize((90, 160)), np.float32)
+        return min(float(np.abs(g[:-k] - g[k:]).mean()) for k in range(18, 60)) < 12
+    except ImportError: return False
+for attempt in range(3):
+    bad = [f for f in range(a, b + 1) if tiled(os.path.join(fdir, f'f{f:05d}.jpg'))]
+    print(f'glitch check {attempt + 1}: {len(bad)} tiled frames', bad[:20], flush=True)
+    if not bad: break
+    for f in bad:
+        f0 = max(a, f - 1) if f > 0 else f
+        shutil.rmtree(work, ignore_errors=True); os.makedirs(work)
+        subprocess.run(['npx', 'remotion', 'render', bundle, 'Video', work, '--sequence', '--image-format=jpeg', '--jpeg-quality=95', f'--gl={cfg["gl"]}',
+                        *([f'--chrome-mode={cfg["mode"]}'] if cfg.get('mode') else []), '--concurrency=1', f'--frames={min(f0, f)}-{f}', '--timeout=600000', '--log=error'], cwd=here, capture_output=True, text=True)
+        src = os.path.join(work, f'element-{f}.jpeg')
+        if not os.path.exists(src):
+            c = [n for n in os.listdir(work) if re.fullmatch(rf'element-0*{f}\.jpe?g', n)]
+            src = os.path.join(work, c[0]) if c else None
+        if src: shutil.copyfile(src, os.path.join(fdir, f'f{f:05d}.jpg'))
 # ---- encode: exactly frames a..b, 60 fps, H.264 high quality (all 5 parts use identical settings so they join without re-encoding)
 vid = os.path.basename(here).replace('_render', ''); mp4 = os.path.join(out, f'{vid}_part{part}.mp4'); tmp = f'{TMP}/{vid}_part{part}.mp4'
 # image2 at -framerate 60 keeps every frame. (v4.0 used the concat demuxer with per-file durations: it read the JPEGs at 25 fps and
