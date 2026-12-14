@@ -1,7 +1,7 @@
 /******/ (() => { // webpackBootstrap
 /******/ 	var __webpack_modules__ = ({
 
-/***/ 3260
+/***/ 6440
 (__unused_webpack_module, __unused_webpack___webpack_exports__, __webpack_require__) {
 
 "use strict";
@@ -102537,17 +102537,17 @@ class ColourEffect extends Effect {
   }
 }
 
-;// ./src/videos/microwave/timeline.ts
+;// ./src/videos/popsicle/timeline.ts
 const FPS = 30;
-const OLD_TOTAL = 1803;
-const WORDS = [["A", 0, 0.27], ["radar", 0.27, 0.57], ["engineer", 0.57, 1.06], ["reached", 1.06, 1.462], ["into", 1.462, 1.827], ["his", 1.827, 1.92], ["pocket", 1.92, 2.34], ["and", 2.34, 2.47], ["found", 2.47, 2.81], ["his", 2.81, 2.924], ["candy", 2.924, 3.36], ["bar", 3.36, 3.54], ["had", 3.54, 3.655], ["melted.", 3.655, 4.02], ["1945.", 4.25, 5.59], ["Raytheon,", 5.75, 6.36], ["Massachusetts.", 6.36, 7.43], ["Percy", 7.6, 7.97], ["Spencer", 7.97, 8.51], ["spent", 8.51, 8.67], ["his", 8.67, 8.99], ["days", 8.99, 9.16], ["building", 9.16, 9.66], ["magnetrons,", 9.66, 10.42], ["the", 10.5, 10.67], ["tubes", 10.67, 11.11], ["that", 11.11, 11.44], ["power", 11.44, 11.835], ["radar.", 11.835, 12.28], ["Standing", 12.44, 12.85], ["beside", 12.85, 13.332], ["one", 13.332, 13.73], ["that", 13.73, 13.93], ["was", 13.93, 14.13], ["switched", 14.13, 14.402], ["on,", 14.402, 14.58], ["he", 14.66, 14.96], ["felt", 14.96, 15.23], ["something", 15.23, 15.968], ["warm.", 15.968, 16.23], ["The", 16.39, 16.64], ["chocolate", 16.64, 17.25], ["in", 17.25, 17.41], ["his", 17.41, 17.61], ["pocket", 17.61, 17.888], ["had", 17.888, 18.01], ["turned", 18.01, 18.42], ["to", 18.42, 18.554], ["goo.", 18.554, 18.72], ["Most", 18.95, 19.18], ["people", 19.18, 19.569], ["would", 19.569, 19.7], ["have", 19.7, 20.188], ["shrugged.", 20.188, 20.6], ["Percy", 20.76, 21.32], ["sent", 21.32, 21.49], ["out", 21.49, 21.789], ["for", 21.789, 22.12], ["popcorn.", 22.12, 22.56], ["He", 22.79, 23.04], ["held", 23.04, 23.14], ["the", 23.14, 23.426], ["kernels", 23.426, 23.76], ["near", 23.76, 24], ["the", 24, 24.2], ["magnetron.", 24.2, 24.91], ["They", 25.08, 25.33], ["popped", 25.33, 25.75], ["all", 25.75, 25.865], ["over", 25.865, 26.28], ["the", 26.28, 26.454], ["lab.", 26.454, 26.65], ["Next", 26.88, 27.123], ["morning", 27.123, 27.56], ["he", 27.56, 27.8], ["tried", 27.8, 28.18], ["an", 28.18, 28.337], ["egg,", 28.337, 28.58], ["in", 28.66, 28.79], ["a", 28.79, 28.96], ["kettle", 28.96, 29.309], ["with", 29.309, 29.52], ["a", 29.52, 29.634], ["hole", 29.634, 29.958], ["cut", 29.958, 30.05], ["in", 30.05, 30.32], ["the", 30.32, 30.445], ["side.", 30.445, 30.77], ["A", 30.94, 31.2], ["doubtful", 31.2, 31.39], ["colleague", 31.39, 32.1], ["leaned", 32.1, 32.43], ["in", 32.43, 32.547], ["for", 32.547, 32.69], ["a", 32.69, 32.904], ["closer", 32.904, 33.261], ["look.", 33.261, 33.44], ["The", 33.61, 33.86], ["egg", 33.86, 33.96], ["exploded", 33.96, 34.73], ["in", 34.73, 34.93], ["his", 34.93, 35.08], ["face.", 35.08, 35.5], ["Raytheon", 35.73, 36.166], ["filed", 36.166, 36.5], ["a", 36.5, 36.91], ["patent", 36.91, 37.257], ["that", 37.257, 37.475], ["October.", 37.475, 38.13], ["The", 38.29, 38.42], ["first", 38.42, 38.725], ["microwave", 38.725, 39.65], ["oven,", 39.65, 40.03], ["the", 40.12, 40.24], ["Radarange,", 40.24, 41.12], ["arrived", 41.2, 42.364], ["in", 42.364, 42.752], ["1947.", 42.752, 43.14], ["It", 43.3, 43.46], ["stood", 43.46, 43.88], ["almost", 43.88, 44.33], ["six", 44.33, 44.7], ["feet", 44.7, 44.95], ["tall,", 44.95, 45.18], ["weighed", 45.26, 46.12], ["about", 46.12, 46.7], ["750", 46.7, 47.185], ["pounds,", 47.185, 47.57], ["cost", 47.66, 48.17], ["around", 48.17, 49.28], ["$5,000,", 49.28, 49.7], ["and", 49.78, 50.03], ["needed", 50.03, 50.45], ["water", 50.45, 50.71], ["pipes", 50.71, 51.233], ["just", 51.233, 51.44], ["to", 51.44, 51.54], ["keep", 51.54, 51.855], ["it", 51.855, 52.062], ["cool.", 52.062, 52.27], ["Nobody", 52.51, 53.09], ["had", 53.09, 53.31], ["one", 53.31, 53.64], ["at", 53.64, 53.754], ["home.", 53.754, 54.11], ["Today,", 54.34, 54.91], ["most", 54.99, 55.35], ["kitchens", 55.35, 55.97], ["do.", 55.97, 56.34], ["So", 56.5, 56.63], ["the", 56.63, 56.83], ["next", 56.83, 56.98], ["time", 56.98, 57.45], ["you", 57.45, 57.58], ["heat", 57.58, 57.875], ["up", 57.875, 58.02], ["leftovers,", 58.02, 58.66], ["check", 58.74, 58.93], ["your", 58.93, 59.4], ["pockets.", 59.4, 59.88]];
-const CAPS = [[0, 2], [3, 5], [6, 8], [9, 11], [12, 13], [14, 14], [15, 15], [16, 16], [17, 19], [20, 22], [23, 23], [24, 26], [27, 28], [29, 31], [32, 34], [35, 35], [36, 38], [39, 39], [40, 42], [43, 45], [46, 48], [49, 51], [52, 53], [54, 56], [57, 58], [59, 61], [62, 64], [65, 65], [66, 68], [69, 71], [72, 74], [75, 77], [78, 80], [81, 83], [84, 86], [87, 87], [88, 90], [91, 93], [94, 96], [97, 99], [100, 102], [103, 105], [106, 108], [109, 111], [112, 112], [113, 114], [115, 117], [118, 120], [121, 123], [124, 126], [127, 127], [128, 130], [131, 133], [134, 136], [137, 139], [140, 142], [143, 144], [145, 145], [146, 148], [149, 151], [152, 154], [155, 156], [157, 159]];
-const SHOT_START = { "hook": 0, "melted": 70, "lab": 128, "percy": 228, "warm": 373, "goo": 492, "shrug": 568, "popcorn": 623, "kernels": 684, "popped": 752, "morning": 806, "lean": 928, "boom": 1008, "patent": 1072, "radarange": 1149, "tall": 1299, "heavy": 1358, "cost": 1430, "pipes": 1493, "nobody": 1575, "today": 1630, "pockets": 1695 };
-const SHOT_REAL = { "hook": 0, "melted": 2.34, "lab": 4.25, "percy": 7.6, "warm": 12.44, "goo": 16.39, "shrug": 18.95, "popcorn": 20.76, "kernels": 22.79, "popped": 25.08, "morning": 26.88, "lean": 30.94, "boom": 33.61, "patent": 35.73, "radarange": 38.29, "tall": 43.3, "heavy": 45.26, "cost": 47.66, "pipes": 49.78, "nobody": 52.51, "today": 54.34, "pockets": 56.5 };
-const WORDS_REAL = [["A", 0, 0.27], ["radar", 0.27, 0.57], ["engineer", 0.57, 1.06], ["reached", 1.06, 1.462], ["into", 1.462, 1.827], ["his", 1.827, 1.92], ["pocket", 1.92, 2.34], ["and", 2.34, 2.47], ["found", 2.47, 2.81], ["his", 2.81, 2.924], ["candy", 2.924, 3.36], ["bar", 3.36, 3.54], ["had", 3.54, 3.655], ["melted.", 3.655, 4.02], ["1945.", 4.25, 5.59], ["Raytheon,", 5.75, 6.36], ["Massachusetts.", 6.36, 7.43], ["Percy", 7.6, 7.97], ["Spencer", 7.97, 8.51], ["spent", 8.51, 8.67], ["his", 8.67, 8.99], ["days", 8.99, 9.16], ["building", 9.16, 9.66], ["magnetrons,", 9.66, 10.42], ["the", 10.5, 10.67], ["tubes", 10.67, 11.11], ["that", 11.11, 11.44], ["power", 11.44, 11.835], ["radar.", 11.835, 12.28], ["Standing", 12.44, 12.85], ["beside", 12.85, 13.332], ["one", 13.332, 13.73], ["that", 13.73, 13.93], ["was", 13.93, 14.13], ["switched", 14.13, 14.402], ["on,", 14.402, 14.58], ["he", 14.66, 14.96], ["felt", 14.96, 15.23], ["something", 15.23, 15.968], ["warm.", 15.968, 16.23], ["The", 16.39, 16.64], ["chocolate", 16.64, 17.25], ["in", 17.25, 17.41], ["his", 17.41, 17.61], ["pocket", 17.61, 17.888], ["had", 17.888, 18.01], ["turned", 18.01, 18.42], ["to", 18.42, 18.554], ["goo.", 18.554, 18.72], ["Most", 18.95, 19.18], ["people", 19.18, 19.569], ["would", 19.569, 19.7], ["have", 19.7, 20.188], ["shrugged.", 20.188, 20.6], ["Percy", 20.76, 21.32], ["sent", 21.32, 21.49], ["out", 21.49, 21.789], ["for", 21.789, 22.12], ["popcorn.", 22.12, 22.56], ["He", 22.79, 23.04], ["held", 23.04, 23.14], ["the", 23.14, 23.426], ["kernels", 23.426, 23.76], ["near", 23.76, 24], ["the", 24, 24.2], ["magnetron.", 24.2, 24.91], ["They", 25.08, 25.33], ["popped", 25.33, 25.75], ["all", 25.75, 25.865], ["over", 25.865, 26.28], ["the", 26.28, 26.454], ["lab.", 26.454, 26.65], ["Next", 26.88, 27.123], ["morning", 27.123, 27.56], ["he", 27.56, 27.8], ["tried", 27.8, 28.18], ["an", 28.18, 28.337], ["egg,", 28.337, 28.58], ["in", 28.66, 28.79], ["a", 28.79, 28.96], ["kettle", 28.96, 29.309], ["with", 29.309, 29.52], ["a", 29.52, 29.634], ["hole", 29.634, 29.958], ["cut", 29.958, 30.05], ["in", 30.05, 30.32], ["the", 30.32, 30.445], ["side.", 30.445, 30.77], ["A", 30.94, 31.2], ["doubtful", 31.2, 31.39], ["colleague", 31.39, 32.1], ["leaned", 32.1, 32.43], ["in", 32.43, 32.547], ["for", 32.547, 32.69], ["a", 32.69, 32.904], ["closer", 32.904, 33.261], ["look.", 33.261, 33.44], ["The", 33.61, 33.86], ["egg", 33.86, 33.96], ["exploded", 33.96, 34.73], ["in", 34.73, 34.93], ["his", 34.93, 35.08], ["face.", 35.08, 35.5], ["Raytheon", 35.73, 36.166], ["filed", 36.166, 36.5], ["a", 36.5, 36.91], ["patent", 36.91, 37.257], ["that", 37.257, 37.475], ["October.", 37.475, 38.13], ["The", 38.29, 38.42], ["first", 38.42, 38.725], ["microwave", 38.725, 39.65], ["oven,", 39.65, 40.03], ["the", 40.12, 40.24], ["Radarange,", 40.24, 41.12], ["arrived", 41.2, 42.364], ["in", 42.364, 42.752], ["1947.", 42.752, 43.14], ["It", 43.3, 43.46], ["stood", 43.46, 43.88], ["almost", 43.88, 44.33], ["six", 44.33, 44.7], ["feet", 44.7, 44.95], ["tall,", 44.95, 45.18], ["weighed", 45.26, 46.12], ["about", 46.12, 46.7], ["750", 46.7, 47.185], ["pounds,", 47.185, 47.57], ["cost", 47.66, 48.17], ["around", 48.17, 49.28], ["$5,000,", 49.28, 49.7], ["and", 49.78, 50.03], ["needed", 50.03, 50.45], ["water", 50.45, 50.71], ["pipes", 50.71, 51.233], ["just", 51.233, 51.44], ["to", 51.44, 51.54], ["keep", 51.54, 51.855], ["it", 51.855, 52.062], ["cool.", 52.062, 52.27], ["Nobody", 52.51, 53.09], ["had", 53.09, 53.31], ["one", 53.31, 53.64], ["at", 53.64, 53.754], ["home.", 53.754, 54.11], ["Today,", 54.34, 54.91], ["most", 54.99, 55.35], ["kitchens", 55.35, 55.97], ["do.", 55.97, 56.34], ["So", 56.5, 56.63], ["the", 56.63, 56.83], ["next", 56.83, 56.98], ["time", 56.98, 57.45], ["you", 57.45, 57.58], ["heat", 57.58, 57.875], ["up", 57.875, 58.02], ["leftovers,", 58.02, 58.66], ["check", 58.74, 58.93], ["your", 58.93, 59.4], ["pockets.", 59.4, 59.88]];
-const END_REAL = 60.11;
-const VOICE_END = 60.107;
-const WARP = (/* unused pure expression or super */ null && ([[0, 0], [60.107, 60.107]]));
+const OLD_TOTAL = 1310;
+const WORDS = [["An", 0, 0.3], ["eleven-year-old", 0.3, 1.21], ["forgot", 1.21, 1.698], ["his", 1.698, 1.911], ["drink", 1.911, 2.14], ["on", 2.14, 2.42], ["the", 2.42, 2.548], ["porch,", 2.548, 2.76], ["and", 2.84, 2.99], ["it", 2.99, 3.12], ["went", 3.12, 3.38], ["on", 3.38, 3.64], ["to", 3.64, 3.801], ["make", 3.801, 4.27], ["millions.", 4.27, 4.57], ["Just", 4.73, 4.97], ["not", 4.97, 5.27], ["for", 5.27, 5.697], ["him.", 5.697, 6.02], ["Soda", 6.25, 6.62], ["powder,", 6.62, 7.19], ["water,", 7.27, 7.69], ["stirring", 7.69, 8.18], ["stick", 8.18, 8.36], ["still", 8.36, 8.67], ["in", 8.67, 8.86], ["the", 8.86, 9.2], ["cup.", 9.2, 9.42], ["That", 9.58, 9.94], ["night", 9.94, 10.04], ["turned", 10.04, 10.79], ["freezing.", 10.79, 11.26], ["By", 11.42, 11.52], ["morning", 11.52, 11.93], ["it", 11.93, 12.158], ["was", 12.158, 12.37], ["solid", 12.37, 12.8], ["ice,", 12.8, 13.08], ["so", 13.16, 13.353], ["Frank", 13.353, 13.547], ["Epperson", 13.547, 14.127], ["pulled", 14.127, 14.47], ["it", 14.47, 14.78], ["out", 14.78, 14.92], ["by", 14.92, 15.15], ["the", 15.15, 15.26], ["stick.", 15.26, 15.48], ["Years", 15.71, 16.003], ["later,", 16.003, 16.59], ["he", 16.67, 16.82], ["started", 16.82, 17.13], ["selling", 17.13, 17.66], ["them", 17.66, 17.87], ["at", 17.87, 18.02], ["a", 18.02, 18.12], ["beach", 18.12, 18.361], ["amusement", 18.361, 19.09], ["park,", 19.09, 19.3], ["thousands", 19.39, 19.879], ["in", 19.879, 20.123], ["a", 20.123, 20.367], ["single", 20.367, 20.87], ["day.", 20.87, 21.1], ["Then", 21.34, 21.59], ["Frank", 21.59, 21.85], ["went", 21.85, 22.29], ["broke.", 22.29, 22.78], ["He", 22.94, 23.133], ["had", 23.133, 23.327], ["to", 23.327, 23.47], ["sell", 23.47, 23.75], ["the", 23.75, 23.907], ["rights", 23.907, 24.1], ["to", 24.1, 24.293], ["his", 24.293, 24.46], ["own", 24.46, 24.7], ["invention.", 24.7, 25.26], ["I", 25.42, 25.617], ["haven't", 25.617, 26.03], ["been", 26.03, 26.25], ["the", 26.25, 26.49], ["same", 26.49, 26.75], ["since,", 26.75, 27.13], ["he", 27.13, 27.393], ["said.", 27.393, 27.59], ["The", 27.82, 28.03], ["new", 28.03, 28.174], ["owners", 28.174, 28.43], ["took", 28.43, 28.67], ["it", 28.67, 28.93], ["all", 28.93, 29.09], ["across", 29.09, 29.47], ["America.", 29.47, 30.12], ["They", 30.28, 30.461], ["even", 30.461, 30.78], ["kept", 30.78, 30.9], ["the", 30.9, 31.24], ["name", 31.24, 31.48], ["his", 31.48, 31.79], ["kids", 31.79, 31.95], ["had", 31.95, 32.14], ["given", 32.14, 32.37], ["it:", 32.37, 32.63], ["Pop's", 32.71, 32.89], ["'sicle.", 32.89, 33.55], ["In", 33.71, 33.92], ["the", 33.92, 34.04], ["Depression,", 34.04, 34.69], ["they", 34.77, 34.98], ["added", 34.98, 35.336], ["a", 35.336, 35.58], ["second", 35.58, 35.8], ["stick", 35.8, 36.05], ["so", 36.05, 36.279], ["two", 36.279, 36.48], ["kids", 36.48, 36.61], ["could", 36.61, 36.93], ["share", 36.93, 37.223], ["one.", 37.223, 37.6], ["Today,", 37.76, 38.15], ["billions", 38.15, 38.65], ["are", 38.65, 38.94], ["sold", 38.94, 39.14], ["every", 39.14, 39.805], ["year.", 39.805, 40.01], ["So", 40.25, 40.434], ["if", 40.434, 40.59], ["you", 40.59, 40.88], ["forget", 40.88, 41.14], ["a", 41.14, 41.31], ["drink", 41.31, 41.62], ["outside,", 41.62, 42.09], ["leave", 42.17, 42.71], ["the", 42.71, 43], ["stick", 43, 43.14], ["in.", 43.14, 43.43]];
+const CAPS = [[0, 2], [3, 5], [6, 7], [8, 10], [11, 13], [14, 14], [15, 17], [18, 18], [19, 20], [21, 21], [22, 24], [25, 27], [28, 30], [31, 31], [32, 34], [35, 37], [38, 40], [41, 43], [44, 46], [47, 48], [49, 51], [52, 54], [55, 57], [58, 60], [61, 62], [63, 65], [66, 66], [67, 69], [70, 72], [73, 75], [76, 76], [77, 79], [80, 82], [83, 84], [85, 87], [88, 90], [91, 92], [93, 95], [96, 98], [99, 101], [102, 102], [103, 104], [105, 107], [108, 110], [111, 113], [114, 116], [117, 118], [119, 119], [120, 122], [123, 124], [125, 127], [128, 130], [131, 131], [132, 134], [135, 135]];
+const SHOT_START = { "hook": 0, "millions": 85, "cup": 188, "cold": 287, "frozen": 343, "lick": 395, "years": 471, "beach": 536, "twist": 640, "sold": 688, "regret": 763, "after": 835, "payoff": 908, "twin": 1011, "today": 1133, "callback": 1208 };
+const SHOT_REAL = { "hook": 0, "millions": 2.84, "cup": 6.25, "cold": 9.58, "frozen": 11.42, "lick": 13.16, "years": 15.71, "beach": 17.87, "twist": 21.34, "sold": 22.94, "regret": 25.42, "after": 27.82, "payoff": 30.28, "twin": 33.71, "today": 37.76, "callback": 40.25 };
+const WORDS_REAL = [["An", 0, 0.3], ["eleven-year-old", 0.3, 1.21], ["forgot", 1.21, 1.698], ["his", 1.698, 1.911], ["drink", 1.911, 2.14], ["on", 2.14, 2.42], ["the", 2.42, 2.548], ["porch,", 2.548, 2.76], ["and", 2.84, 2.99], ["it", 2.99, 3.12], ["went", 3.12, 3.38], ["on", 3.38, 3.64], ["to", 3.64, 3.801], ["make", 3.801, 4.27], ["millions.", 4.27, 4.57], ["Just", 4.73, 4.97], ["not", 4.97, 5.27], ["for", 5.27, 5.697], ["him.", 5.697, 6.02], ["Soda", 6.25, 6.62], ["powder,", 6.62, 7.19], ["water,", 7.27, 7.69], ["stirring", 7.69, 8.18], ["stick", 8.18, 8.36], ["still", 8.36, 8.67], ["in", 8.67, 8.86], ["the", 8.86, 9.2], ["cup.", 9.2, 9.42], ["That", 9.58, 9.94], ["night", 9.94, 10.04], ["turned", 10.04, 10.79], ["freezing.", 10.79, 11.26], ["By", 11.42, 11.52], ["morning", 11.52, 11.93], ["it", 11.93, 12.158], ["was", 12.158, 12.37], ["solid", 12.37, 12.8], ["ice,", 12.8, 13.08], ["so", 13.16, 13.353], ["Frank", 13.353, 13.547], ["Epperson", 13.547, 14.127], ["pulled", 14.127, 14.47], ["it", 14.47, 14.78], ["out", 14.78, 14.92], ["by", 14.92, 15.15], ["the", 15.15, 15.26], ["stick.", 15.26, 15.48], ["Years", 15.71, 16.003], ["later,", 16.003, 16.59], ["he", 16.67, 16.82], ["started", 16.82, 17.13], ["selling", 17.13, 17.66], ["them", 17.66, 17.87], ["at", 17.87, 18.02], ["a", 18.02, 18.12], ["beach", 18.12, 18.361], ["amusement", 18.361, 19.09], ["park,", 19.09, 19.3], ["thousands", 19.39, 19.879], ["in", 19.879, 20.123], ["a", 20.123, 20.367], ["single", 20.367, 20.87], ["day.", 20.87, 21.1], ["Then", 21.34, 21.59], ["Frank", 21.59, 21.85], ["went", 21.85, 22.29], ["broke.", 22.29, 22.78], ["He", 22.94, 23.133], ["had", 23.133, 23.327], ["to", 23.327, 23.47], ["sell", 23.47, 23.75], ["the", 23.75, 23.907], ["rights", 23.907, 24.1], ["to", 24.1, 24.293], ["his", 24.293, 24.46], ["own", 24.46, 24.7], ["invention.", 24.7, 25.26], ["I", 25.42, 25.617], ["haven't", 25.617, 26.03], ["been", 26.03, 26.25], ["the", 26.25, 26.49], ["same", 26.49, 26.75], ["since,", 26.75, 27.13], ["he", 27.13, 27.393], ["said.", 27.393, 27.59], ["The", 27.82, 28.03], ["new", 28.03, 28.174], ["owners", 28.174, 28.43], ["took", 28.43, 28.67], ["it", 28.67, 28.93], ["all", 28.93, 29.09], ["across", 29.09, 29.47], ["America.", 29.47, 30.12], ["They", 30.28, 30.461], ["even", 30.461, 30.78], ["kept", 30.78, 30.9], ["the", 30.9, 31.24], ["name", 31.24, 31.48], ["his", 31.48, 31.79], ["kids", 31.79, 31.95], ["had", 31.95, 32.14], ["given", 32.14, 32.37], ["it:", 32.37, 32.63], ["Pop's", 32.71, 32.89], ["'sicle.", 32.89, 33.55], ["In", 33.71, 33.92], ["the", 33.92, 34.04], ["Depression,", 34.04, 34.69], ["they", 34.77, 34.98], ["added", 34.98, 35.336], ["a", 35.336, 35.58], ["second", 35.58, 35.8], ["stick", 35.8, 36.05], ["so", 36.05, 36.279], ["two", 36.279, 36.48], ["kids", 36.48, 36.61], ["could", 36.61, 36.93], ["share", 36.93, 37.223], ["one.", 37.223, 37.6], ["Today,", 37.76, 38.15], ["billions", 38.15, 38.65], ["are", 38.65, 38.94], ["sold", 38.94, 39.14], ["every", 39.14, 39.805], ["year.", 39.805, 40.01], ["So", 40.25, 40.434], ["if", 40.434, 40.59], ["you", 40.59, 40.88], ["forget", 40.88, 41.14], ["a", 41.14, 41.31], ["drink", 41.31, 41.62], ["outside,", 41.62, 42.09], ["leave", 42.17, 42.71], ["the", 42.71, 43], ["stick", 43, 43.14], ["in.", 43.14, 43.43]];
+const END_REAL = 43.65;
+const VOICE_END = 43.65;
+const WARP = (/* unused pure expression or super */ null && ([[0, 0], [43.65, 43.65]]));
 const warp = (t) => t;
 
 ;// ./src/engine/core/clock.ts
@@ -102624,36 +102624,13 @@ const clock_T = (shot, word, n = 1) => {
 };
 
 
-;// ./src/videos/microwave/look.ts
+;// ./src/videos/popsicle/look.ts
 
 
 const TOD = [[0, "day"]];
 const STORE_FX = false;
 const INTERIOR = {
-  shots: [
-    "hook",
-    "melted",
-    "lab",
-    "percy",
-    "warm",
-    "goo",
-    "shrug",
-    "popcorn",
-    "kernels",
-    "popped",
-    "morning",
-    "lean",
-    "boom",
-    "patent",
-    "radarange",
-    "tall",
-    "heavy",
-    "cost",
-    "pipes",
-    "nobody",
-    "today",
-    "pockets"
-  ],
+  shots: ["hook", "millions", "cup", "cold", "frozen", "lick", "years", "beach", "twist", "sold", "regret", "after", "payoff", "twin", "today", "callback"],
   centre: [0, -1],
   pool: [0, 0, -0.8],
   lamp: [0, 2.9, 0.6],
@@ -102661,15 +102638,13 @@ const INTERIOR = {
   cool: [3, 2.2, 1.5],
   warm: [-2.4, 2.6, 0.8]
 };
-const RADAR = ["hook", "melted", "lab", "percy", "warm", "goo"];
-const MOOD = (f) => RADAR.includes(shotAt(f).name) ? 0.22 : 0;
+const M = { hook: 0.8, millions: 0.8, cup: 0.85, cold: 0.95, twist: 0.45, sold: 0.4, regret: 0.5, twin: 0.2 };
+const MOOD = (f) => M[shotAt(f).name] ?? 0;
 const TITLES = [
-  [SHOT_REAL.lab + 0.05, SHOT_REAL.lab + 2.9, "WALTHAM, MASSACHUSETTS", "1945"],
-  [SHOT_REAL.morning + 0.05, SHOT_REAL.morning + 2.2, "NEXT MORNING", ""],
-  [SHOT_REAL.patent + 0.05, SHOT_REAL.patent + 2.3, "U.S. PATENT OFFICE", "OCT 1945"],
-  [SHOT_REAL.radarange + 0.05, SHOT_REAL.radarange + 2.6, "BOSTON", "1947"],
-  [SHOT_REAL.nobody + 0.05, SHOT_REAL.nobody + 1.8, "AMERICA", "1950"],
-  [SHOT_REAL.today + 0.05, SHOT_REAL.today + 1.9, "TODAY", ""]
+  [SHOT_REAL.cup + 0.05, SHOT_REAL.cup + 2.4, "CALIFORNIA", "1905"],
+  [SHOT_REAL.years + 0.05, SHOT_REAL.years + 2.1, "NEPTUNE BEACH", "1923"],
+  [SHOT_REAL.twin + 0.05, SHOT_REAL.twin + 2.2, "THE GREAT DEPRESSION", "1930s"],
+  [SHOT_REAL.today + 0.05, SHOT_REAL.today + 1.7, "TODAY", ""]
 ];
 
 ;// ./src/engine/look/look.ts
@@ -105108,6 +105083,282 @@ const ACTS = {
     p.hR = "open";
     p.hd = 0.05;
     return p;
+  },
+  // ---------- v2 gesture set ----------
+  run: (c) => {
+    const pace = c.pace * 1.9, p = walk(c, 1.35, pace), ph = TAU * pace * c.t + c.s * 2;
+    if (c.view === "side") {
+      p.lean = 0.2;
+      p.aR = [-0.95 * Math.sin(ph - 0.3), 1.35, 0];
+      p.aL = [0.95 * Math.sin(ph - 0.3), 1.35, 0];
+    } else {
+      p.aR = [0.55 + 0.45 * Math.sin(ph), 2 + 0.35 * Math.sin(ph + 0.4), 0];
+      p.aL = [0.55 - 0.45 * Math.sin(ph), 2 - 0.35 * Math.sin(ph + 0.4), 0];
+      p.tilt *= 1.6;
+    }
+    p.y = 0.05 * pos(Math.cos(2 * ph));
+    p.sq = 1 + 0.04 * Math.cos(2 * ph);
+    p.hat = 0.03 * Math.sin(2 * ph - 1.5);
+    p.brow = 0.01;
+    return p;
+  },
+  sneak: (c) => {
+    const pace = c.pace * 0.55, p = walk(c, 0.8, pace), ph = TAU * pace * c.t + c.s * 2;
+    p.aL = [0.55, 1.75, 0.4];
+    p.aR = [0.55, 1.75, 0.4];
+    p.hL = p.hR = "open";
+    p.tsy = 0.95;
+    p.hy = -0.02;
+    p.lookY = -0.01;
+    p.y = 0.03 * pos(Math.sin(2 * ph));
+    p.look = 0.6 * Math.sin(c.t * 1.4 + c.s);
+    p.lean = c.view === "side" ? 0.14 : 0;
+    return p;
+  },
+  jump: (c) => {
+    const p = idle(c), u = c.lf;
+    const ant = u < 7 ? sm(u / 7) : 0, air = u >= 7 && u < 25 ? Math.sin(Math.PI * (u - 7) / 18) : 0, land = u >= 25 && u < 33 ? Math.sin(Math.PI * (u - 25) / 8) : 0;
+    p.y = 0.32 * air - 0.05 * ant;
+    p.sq = 1 - 0.14 * ant + 0.1 * air - 0.16 * land;
+    const up = u >= 7 && u < 27 ? sm((u - 7) / 5) : 0;
+    p.aL = blendArm([0.1 - 0.3 * ant, 0.3, 0], [2.6, 0.2, 0], up);
+    p.aR = blendArm([0.1 - 0.3 * ant, 0.3, 0], [2.6, 0.2, 0], up);
+    p.hL = p.hR = up > 0.5 ? "open" : "fist";
+    p.lL = [0.06, 0, 0, 0.35 * air + 0.3 * ant];
+    p.lR = [0.06, 0, 0, 0.35 * air + 0.3 * ant];
+    p.hat = 0.05 * land - 0.03 * air;
+    p.brow = 0.015 * air;
+    return p;
+  },
+  crouch: (c) => {
+    const p = idle(c), e = sm(c.lf / 9);
+    p.lL = [0.24 * e + 0.035, 0, 0, 0.55 * e];
+    p.lR = [0.24 * e + 0.035, 0, 0, 0.55 * e];
+    p.aL = blendArm(p.aL, armIK(0.15, -0.02, 1), e);
+    p.aR = blendArm(p.aR, armIK(0.15, -0.02, 1), e);
+    p.lookY = -0.02 * e;
+    p.hd = 0.06 * e;
+    p.tsy = 1 - 0.04 * e;
+    p.hL = p.hR = "open";
+    if (c.view === "side") {
+      p.lean = 0.22 * e;
+      p.lL = [-0.9 * e, 1.6 * e, -0.5 * e, 0];
+      p.lR = [-0.8 * e, 1.5 * e, -0.5 * e, 0];
+    }
+    return p;
+  },
+  reach: (c) => {
+    const p = idle(c), e = backOut(c.lf / 10), grab = c.lf > 18;
+    p.aR = blendArm(p.aR, [1.75 + 0.06 * Math.sin(c.f * 0.4), 0.05, 0], e);
+    p.hR = grab ? "fist" : "open";
+    p.aL = blendArm(p.aL, [0.5, 0.4, 0], e);
+    p.hL = "open";
+    p.tilt = -0.09 * e;
+    p.x = 0.03 * e;
+    p.y = 0.025 * e;
+    p.turn = 0.2 * e;
+    p.look = 0.7 * e;
+    p.lookY = 0.01 * e;
+    p.lR = [0.03, 0, 0, 0.12 * e];
+    p.lean = c.view === "side" ? 0.12 * e : 0;
+    return p;
+  },
+  carry: (c) => {
+    const p = idle(c), e = sm(c.lf / 7);
+    p.aL = blendArm(p.aL, armIK(0.1, 0.2, 1), e);
+    p.aR = blendArm(p.aR, armIK(0.1, 0.2, 1), e);
+    p.hL = p.hR = "open";
+    p.tsy = 1 - 0.015 * e;
+    p.hd = 0.03;
+    p.tilt = 0.015 * Math.sin(c.t * 2);
+    if (c.view === "side") p.lean = -0.06 * e;
+    return p;
+  },
+  carryWalk: (c) => {
+    const p = walk(c, 0.85);
+    p.aL = armIK(0.1, 0.2, 1);
+    p.aR = armIK(0.1, 0.2, 1);
+    p.hL = p.hR = "open";
+    if (c.view === "side") {
+      p.aR = armIK(0.16, 0.2, -1, "side");
+      p.aL = armIK(0.15, 0.21, -1, "side");
+      p.lean = -0.04;
+    }
+    return p;
+  },
+  lookUp: (c) => {
+    const p = idle(c), e = sm(c.lf / 10);
+    p.lookY = 0.035 * e;
+    p.hy = 0.01 * e;
+    p.brow = 0.02 * e;
+    p.aL = blendArm(p.aL, [0.3, 0.15, 0], e);
+    p.aR = blendArm(p.aR, [0.3, 0.15, 0], e);
+    p.hL = p.hR = "open";
+    p.tsy = 1 + 0.02 * e;
+    p.y = -0.01 * e;
+    p.lean = c.view === "side" ? -0.07 * e : 0;
+    p.hd = 0.04 * Math.sin(c.t * 0.9);
+    return p;
+  },
+  doubleTake: (c) => {
+    const p = idle(c), u = c.lf, d = c.dir || 1;
+    const away = u < 10 ? sm(u / 5) : u < 16 ? 1 - sm((u - 10) / 3) * 0.3 : 0, snap = u >= 16 ? backOut((u - 16) / 5) : 0;
+    p.look = 0.9 * d * away - 0.15 * d * snap;
+    p.turn = 0.35 * d * away;
+    p.hd = -0.08 * d * away + 0.06 * snap;
+    p.y = u >= 16 && u < 24 ? 0.06 * Math.sin(Math.PI * (u - 16) / 8) : 0;
+    p.brow = 0.025 * snap;
+    p.sq = 1 + 0.06 * (u >= 16 && u < 24 ? Math.sin(Math.PI * (u - 16) / 8) : 0);
+    p.aL = blendArm(p.aL, [0.5, 0.9, 0.3], snap);
+    p.aR = blendArm(p.aR, [0.5, 0.9, 0.3], snap);
+    p.hL = p.hR = snap > 0.5 ? "open" : "fist";
+    p.hat = 0.03 * snap * (u < 22 ? 1 : 0);
+    return p;
+  },
+  laugh: (c) => {
+    const p = idle(c), q = Math.abs(Math.sin(c.f * 0.6 + c.s)), slap = Math.pow(pos(Math.sin(c.f * 0.22 + c.s)), 4);
+    p.sh = 0.018 * q;
+    p.y = 0.012 * q;
+    p.tsy = 1 + 0.02 * q;
+    p.lookY = 0.012;
+    p.hd = 0.08 + 0.03 * Math.sin(c.f * 0.3);
+    p.aL = armIK(0.04, 0.12, 1);
+    p.hL = "open";
+    p.aR = [0.2 + 0.5 * slap, 0.4 + 0.5 * slap, 0];
+    p.hR = "open";
+    p.tilt = 0.04 * Math.sin(c.f * 0.2);
+    return p;
+  },
+  facepalm: (c) => {
+    const p = idle(c), e = sm(c.lf / 7);
+    p.aR = blendArm(p.aR, [1.05, 2.6, 0.35], e);
+    p.hR = "open";
+    p.aL = blendArm(p.aL, [0.05, 0.03, 0], e);
+    p.lookY = -0.02 * e;
+    p.hy = -0.015 * e;
+    p.hd = 0.04 * Math.sin(c.t * 2.2) * e;
+    p.tsy = 1 - 0.03 * e;
+    p.sh = -0.015 * e;
+    return p;
+  },
+  scratch: (c) => {
+    const p = idle(c), e = sm(c.lf / 8), w = Math.sin(c.f * 0.9);
+    p.aR = blendArm(p.aR, [2.05 + 0.05 * w, 2 + 0.08 * w, 0.2], e);
+    p.hR = "open";
+    p.hd = 0.14 * e;
+    p.brow = -6e-3;
+    p.look = 0.5;
+    p.lookY = 0.01;
+    p.aL = HIP_HAND;
+    return p;
+  },
+  flinch: (c) => {
+    const p = idle(c), e = backOut(c.lf / 5), tr = 6e-3 * Math.sin(c.f * 2.3) * (c.lf < 45 ? 1 : 0.3);
+    p.aL = blendArm(p.aL, [1.2, 2.45, 0.3], e);
+    p.aR = blendArm(p.aR, [1.45, 2.35, 0.3], e);
+    p.hL = p.hR = "open";
+    p.tilt = 0.1 * e;
+    p.x = -0.04 * e + tr;
+    p.y = -0.02 * e;
+    p.sq = 1 - 0.05 * e;
+    p.hd = 0.1 * e;
+    p.brow = 0.02;
+    p.lean = c.view === "side" ? -0.15 * e : 0;
+    return p;
+  },
+  nod: (c) => {
+    const p = idle(c), n = Math.sin(c.f * 0.45 + c.s) * (c.lf < 50 ? 1 : 0.3);
+    p.lookY = -0.012 * n;
+    p.hy = -8e-3 * pos(n);
+    p.aL = HIP_HAND;
+    return p;
+  },
+  headShake: (c) => {
+    const p = idle(c), n = Math.sin(c.f * 0.5 + c.s) * (c.lf < 50 ? 1 : 0.3);
+    p.turn = 0.2 * n;
+    p.look = 0.3 * n;
+    p.hd = 0.04 * n;
+    p.brow = -5e-3;
+    p.aL = [0.05, 0.03, 0];
+    p.aR = [0.05, 0.03, 0];
+    return p;
+  },
+  clap: (c) => {
+    const p = idle(c), q = (Math.sin(c.f * 0.7 + c.s) + 1) / 2;
+    p.aL = armIK(0.015 + 0.12 * q, 0.27, 1);
+    p.aR = armIK(0.015 + 0.12 * q, 0.27, 1);
+    p.hL = p.hR = "open";
+    p.y = 0.01 * (1 - q);
+    p.hd = 0.04 * Math.sin(c.t * 2);
+    return p;
+  },
+  work: (c) => {
+    const p = idle(c), a = Math.sin(c.f * 0.5 + c.s), b = Math.sin(c.f * 0.43 + c.s + 2);
+    p.aL = armIK(0.08 + 0.025 * a, 0.12 + 0.02 * b, 1);
+    p.aR = armIK(0.09 + 0.025 * b, 0.13 + 0.02 * a, 1);
+    p.hL = "open";
+    p.hR = "point";
+    p.lookY = -0.022;
+    p.hd = 0.05 + 0.02 * Math.sin(c.t);
+    p.tsy = 0.98;
+    p.look = 0.1 * a;
+    if (c.view === "side") p.lean = 0.12;
+    return p;
+  },
+  stumble: (c) => {
+    const p = idle(c), u = c.lf, w = Math.sin(c.f * 0.8), k = u < 30 ? 1 : 1 - sm((u - 30) / 12);
+    p.tilt = 0.22 * Math.sin(u * 0.25) * k;
+    p.lean = c.view === "side" ? 0.25 * k : 0;
+    p.x = 0.05 * Math.sin(u * 0.25) * k;
+    p.aL = blendArm(p.aL, [2.2 + 0.6 * w, 0.4, 0], k);
+    p.aR = blendArm(p.aR, [2.2 - 0.6 * w, 0.4, 0], k);
+    p.hL = p.hR = "open";
+    p.lR = [0.1, 0, 0, 0.3 * k * pos(w)];
+    p.brow = 0.02 * k;
+    p.sweat = k;
+    return p;
+  },
+  peek: (c) => {
+    const p = idle(c), e = sm(c.lf / 10), d = c.dir || 1;
+    p.tilt = -0.28 * d * e;
+    p.x = 0.08 * d * e;
+    p.look = 0.8 * d * e;
+    p.turn = 0.3 * d * e;
+    p.aR = blendArm(p.aR, [0.6, 1.3, 0], e);
+    p.hR = "open";
+    p.lL = [0.03, 0, 0, 0.12 * e];
+    return p;
+  },
+  beckon: (c) => {
+    const p = idle(c), e = backOut(c.lf / 8), cu = Math.pow(pos(Math.sin(c.f * 0.5)), 2);
+    p.aR = blendArm(p.aR, [1.2, 0.6 + 0.9 * cu, 0.3], e);
+    p.hR = cu > 0.5 ? "fist" : "open";
+    p.aL = HIP_HAND;
+    p.hd = 0.08 * e;
+    p.turn = 0.1;
+    return p;
+  },
+  count: (c) => {
+    const p = idle(c), tick = Math.pow(pos(Math.sin(c.f * 0.32 + c.s)), 3);
+    p.aL = armIK(0.06, 0.25, 1);
+    p.hL = "point";
+    p.aR = armIK(0.03 + 0.03 * tick, 0.26 + 0.02 * tick, 1);
+    p.hR = "point";
+    p.lookY = -0.012;
+    p.hd = 0.05 * Math.sin(c.t * 1.5);
+    return p;
+  },
+  sniff: (c) => {
+    const p = idle(c), s2 = Math.pow(pos(Math.sin(c.f * 0.9)), 6), e = sm(c.lf / 8);
+    p.tilt = -0.06 * e;
+    p.y = 0.015 * s2;
+    p.hy = 0.01 * s2;
+    p.lookY = 0.01 * e;
+    p.brow = 0.012 * s2;
+    p.aL = HIP_HAND;
+    p.aR = HIP_HAND;
+    if (c.view === "side") p.lean = 0.16 * e;
+    return p;
   }
 };
 function blendArm(a, b, k) {
@@ -105334,7 +105585,7 @@ const Character = ({ c, f, cam, vel }) => {
   ] });
 };
 
-;// ./src/videos/microwave/props.tsx
+;// ./src/videos/popsicle/props.tsx
 
 
 
@@ -105433,26 +105684,6 @@ const textCard = (key, lines, bg, w = 768, h = 256, border = props_INK) => tm(ke
   }
 }), bg === "none");
 const lerpC = (a, b, k) => "#" + new Color(a).lerp(new Color(b), props_cl(k)).getHexString();
-const bubbleTex = (key, bg, dot, hi, rep) => card(key, 256, 256, (g, W) => {
-  g.fillStyle = bg;
-  g.fillRect(0, 0, W, W);
-  for (let y = 0; y < 4; y++) for (let x = 0; x < 4; x++) {
-    const cx = x * 64 + 32 + y % 2 * 32, cy = y * 64 + 32;
-    for (const ox of [0, -W]) {
-      g.fillStyle = dot;
-      g.beginPath();
-      g.arc(cx + ox, cy, 24, 0, 7);
-      g.fill();
-      g.strokeStyle = "rgba(36,23,38,0.35)";
-      g.lineWidth = 3;
-      g.stroke();
-      g.fillStyle = hi;
-      g.beginPath();
-      g.arc(cx + ox - 8, cy - 9, 7, 0, 7);
-      g.fill();
-    }
-  }
-}, rep);
 const planks = (key, a, b, rep, vertical = true) => card(key, 256, 256, (g, W) => {
   for (let i = 0; i < 4; i++) {
     g.fillStyle = i % 2 ? a : b;
@@ -105473,290 +105704,300 @@ const planks = (key, a, b, rep, vertical = true) => card(key, 256, 256, (g, W) =
     g.stroke();
   }
 }, rep);
-const tiles = (key, a, b, rep) => card(key, 128, 128, (g) => {
-  g.fillStyle = a;
-  g.fillRect(0, 0, 128, 128);
-  g.fillStyle = b;
-  g.fillRect(0, 0, 64, 64);
-  g.fillRect(64, 64, 64, 64);
-  g.strokeStyle = "rgba(36,23,38,0.25)";
-  g.lineWidth = 2;
-  g.strokeRect(0, 0, 64, 64);
-  g.strokeRect(64, 64, 64, 64);
-}, rep);
 const stripes = (key, a, b, rep) => card(key, 128, 128, (g) => {
   g.fillStyle = a;
   g.fillRect(0, 0, 128, 128);
   g.fillStyle = b;
-  for (let i = 0; i < 4; i++) g.fillRect(i * 32, 0, 12, 128);
+  for (let i = 0; i < 4; i++) g.fillRect(i * 32, 0, 14, 128);
 }, rep);
-const speckle = (key, a, b, rep) => card(key, 128, 128, (g) => {
-  g.fillStyle = a;
-  g.fillRect(0, 0, 128, 128);
-  g.fillStyle = b;
-  let s = 7;
-  for (let i = 0; i < 140; i++) {
-    s = (s * 9301 + 49297) % 233280;
-    const x = s / 233280 * 128;
-    s = (s * 9301 + 49297) % 233280;
-    const y = s / 233280 * 128;
-    g.fillRect(x, y, 3, 3);
-  }
-}, rep);
-const brick = (key, rep) => card(key, 256, 128, (g) => {
-  g.fillStyle = "#e8d8b0";
-  g.fillRect(0, 0, 256, 128);
-  for (let r = 0; r < 4; r++) for (let c = -1; c < 5; c++) {
-    g.fillStyle = (r + c) % 3 ? "#b98a6a" : "#c49a76";
-    g.fillRect(c * 64 + r % 2 * 32 + 3, r * 32 + 3, 58, 26);
-  }
-}, rep);
-const Room = ({ wall, floor, side, h = 3.65 }) => /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { children: [
-  /* @__PURE__ */ (0,jsx_runtime.jsx)("mesh", { geometry: BOX, material: cm("#efe0c0"), position: [0, h + 0.05, 2.6], scale: [9.2, 0.1, 12] }),
-  /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#6b5240", p: [0, h - 0.06, -3.17], s: [9, 0.12, 0.06] }),
+const props_rnd = (i) => {
+  const x = Math.sin(i * 127.1 + 311.7) * 43758.5453;
+  return x - Math.floor(x);
+};
+const CUP = [0.9, 0.78, -1.75];
+const DOOR = [-1.7, 0, -3.1];
+const STAND = [0.7, 0, -2.35];
+const DESK = [0.3, 0, -2.2];
+const MAP = [0.2, 1.85, -3.18];
+const SIGN = [0.2, 3.05, -3.1];
+const Room = ({ wall, floor, side, ceil, h = 3.65, trim = "#6b5240" }) => /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { children: [
+  /* @__PURE__ */ (0,jsx_runtime.jsx)("mesh", { geometry: BOX, material: ceil ?? cm("#efe0c0"), position: [0, h + 0.05, 2.6], scale: [9.2, 0.1, 12] }),
   /* @__PURE__ */ (0,jsx_runtime.jsx)("mesh", { geometry: BOX, material: floor, position: [0, -0.05, 2.6], scale: [9.2, 0.1, 12], receiveShadow: true }),
   /* @__PURE__ */ (0,jsx_runtime.jsx)("mesh", { geometry: BOX, material: wall, position: [0, h / 2, -3.25], scale: [9.2, h, 0.1], receiveShadow: true }),
   /* @__PURE__ */ (0,jsx_runtime.jsx)("mesh", { geometry: BOX, material: side ?? wall, position: [-4.55, h / 2, 2.6], scale: [0.1, h, 11.8], receiveShadow: true }),
   /* @__PURE__ */ (0,jsx_runtime.jsx)("mesh", { geometry: BOX, material: side ?? wall, position: [4.55, h / 2, 2.6], scale: [0.1, h, 11.8], receiveShadow: true }),
-  /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#6b5240", p: [0, 0.06, -3.17], s: [9, 0.12, 0.06] })
+  /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: trim, p: [0, 0.06, -3.17], s: [9, 0.12, 0.06] })
 ] });
+const Popsicle = ({ p, c = "#f07a3a", s = 1, twin = false, split = 0, r = 0 }) => {
+  const half = (dx, k) => /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { position: [dx * (1 + 2.2 * split), 0, 0], rotation: [0, 0, -Math.sign(dx) * 0.25 * split], children: [
+    /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c, p: [0, 0.09, 0], s: [0.07 * k, 0.17, 0.035] }),
+    /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#fff2d8", p: [-0.012 * k, 0.13, 0.019], s: [0.012, 0.07, 4e-3] }),
+    /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#e7c58c", p: [0, -0.045, 0], s: [0.018, 0.1, 0.01] })
+  ] }, dx);
+  return /* @__PURE__ */ (0,jsx_runtime.jsx)("group", { position: p, scale: s, rotation: [0, 0, r], children: twin ? [half(-0.036, 0.97), half(0.036, 0.97)] : half(0, 1) });
+};
+const Cup = ({ freeze, frost, gone, pull, liquid = "#f07a3a" }) => {
+  const lc = lerpC(liquid, "#ffb48a", freeze);
+  return /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { position: [CUP[0], CUP[1] - 0.16, CUP[2]], children: [
+    /* @__PURE__ */ (0,jsx_runtime.jsx)("mesh", { geometry: CYL, material: glass("#dff4ff", 0.35 + 0.35 * frost), position: [0, 0.08, 0], scale: [0.065, 0.16, 0.065] }),
+    !gone && pull < 0.02 && /* @__PURE__ */ (0,jsx_runtime.jsxs)(jsx_runtime.Fragment, { children: [
+      /* @__PURE__ */ (0,jsx_runtime.jsx)(Cy, { c: lc, p: [0, 0.065, 0], r: 0.058, h: 0.12, m: freeze > 0.5 ? cm(lc) : glass(lc, 0.8) }),
+      /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#e7c58c", p: [0.012, 0.17, 0], s: [0.016, 0.16, 0.01], r: [0, 0, -0.15] })
+    ] }),
+    !gone && pull >= 0.02 && /* @__PURE__ */ (0,jsx_runtime.jsx)(Popsicle, { p: [0, 0.01 + 0.32 * pull, 0], c: lc, s: 1 }),
+    frost > 0 && /* @__PURE__ */ (0,jsx_runtime.jsx)(Q, { m: glass("#ffffff", 0.5 * frost), p: [0, 0.17, 0], s: [0.15, 0.15], r: [-Math.PI / 2, 0, 0] })
+  ] });
+};
+const Coins = ({ k }) => /* @__PURE__ */ (0,jsx_runtime.jsx)("group", { children: Array.from({ length: 26 }, (_, i) => {
+  const x = CUP[0] + (props_rnd(i) - 0.5) * 3.2, z = CUP[2] + (props_rnd(i + 40) - 0.5) * 1.4, d = props_rnd(i + 80) * 0.5, u = props_cl((k - d) / 0.5);
+  if (u <= 0) return null;
+  const y = 3.2 - u * 3.1;
+  return /* @__PURE__ */ (0,jsx_runtime.jsx)(Cy, { c: "#f2b234", p: [x, Math.max(0.03, y), z], r: 0.06, h: 0.015, rot: [1.2 + i, 0.3 * i, 0.5 * u * i] }, i);
+}) });
+const Snow = ({ k, t }) => k <= 0 ? null : /* @__PURE__ */ (0,jsx_runtime.jsx)("group", { children: Array.from({ length: 70 }, (_, i) => {
+  const x = (props_rnd(i) - 0.5) * 8, z = -2.9 + props_rnd(i + 9) * 4.5, y = 3.5 - (t * (0.35 + 0.2 * props_rnd(i + 3)) + props_rnd(i + 5) * 3.5) % 3.5;
+  return /* @__PURE__ */ (0,jsx_runtime.jsx)("mesh", { geometry: SPH, material: bm("#ffffff", 0.9 * k), position: [x + 0.1 * Math.sin(t + i), y, z], scale: 0.022 }, i);
+}) });
+const Porch = ({ fx }) => {
+  const night = !fx.morning && !fx.modern, modern = !!fx.modern;
+  const sk = modern ? "m" : night ? "n" : "d";
+  const siding = tm("psiding" + sk, planks("psiding" + sk, modern ? "#cfe4ea" : night ? "#56628e" : "#e9d3a6", modern ? "#bfd6de" : night ? "#4b5683" : "#dcc292", [6, 10], false));
+  const floor = tm("pfloor" + (night ? "n" : ""), planks("pfloor" + (night ? "n" : ""), night ? "#4e4a6a" : "#9a6a44", night ? "#45415f" : "#8a5c3a", [9, 7], true));
+  const sky = bm(night ? "#1b2350" : modern ? "#ffcf9a" : "#bfe3f2");
+  const d = fx.door ?? 0;
+  return /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { children: [
+    /* @__PURE__ */ (0,jsx_runtime.jsx)(Room, { wall: siding, floor, side: sky, ceil: sky, trim: "#5a3d2a" }),
+    /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#5a3d2a", p: [0, 2.75, -3], s: [9, 0.16, 0.5] }),
+    night && /* @__PURE__ */ (0,jsx_runtime.jsxs)(jsx_runtime.Fragment, { children: [
+      /* @__PURE__ */ (0,jsx_runtime.jsx)("mesh", { geometry: SPH, material: bm("#fff4c8"), position: [3.3, 3.1, -2.9], scale: 0.22 }),
+      Array.from({ length: 18 }, (_, i) => /* @__PURE__ */ (0,jsx_runtime.jsx)("mesh", { geometry: SPH, material: bm("#fff8e0"), position: [-4.45, 1.4 + props_rnd(i) * 2.1, -2.6 + props_rnd(i + 30) * 7], scale: 0.02 }, i))
+    ] }),
+    /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { position: DOOR, children: [
+      /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#5a3d2a", p: [0, 1.08, 0.02], s: [1, 2.2, 0.08] }),
+      /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: night ? "#ffd27a" : "#3a2a20", p: [0, 1.05, 0.03], s: [0.84, 2.05, 0.05], m: night ? bm("#ffd27a") : void 0 }),
+      /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { position: [-0.42, 0, 0.08], rotation: [0, -1.25 * d, 0], children: [
+        /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: modern ? "#2f6f9a" : "#8a3a2a", p: [0.42, 1.03, 0], s: [0.84, 2.04, 0.05] }),
+        /* @__PURE__ */ (0,jsx_runtime.jsx)(Cy, { c: "#f2b234", p: [0.74, 1, 0.04], r: 0.03, h: 0.03, rot: [Math.PI / 2, 0, 0] })
+      ] })
+    ] }),
+    /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { position: [1.6, 1.55, -3.17], children: [
+      /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#fbf3e0", p: [0, 0, 0], s: [1.3, 1.1, 0.05] }),
+      /* @__PURE__ */ (0,jsx_runtime.jsx)(Q, { m: bm(night ? "#ffcf6e" : "#bfe3f2"), p: [0, 0, 0.03], s: [1.14, 0.94] }),
+      /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#fbf3e0", p: [0, 0, 0.05], s: [0.05, 0.94, 0.03] }),
+      /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#fbf3e0", p: [0, 0, 0.05], s: [1.14, 0.05, 0.03] })
+    ] }),
+    [-4.1, -3.3, 3.3, 4.1].map((x) => /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#f4ead6", p: [x, 0.5, -0.6], s: [0.09, 1, 0.09] }, x)),
+    /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#f4ead6", p: [-3.7, 0.98, -0.6], s: [0.95, 0.07, 0.1] }),
+    /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#f4ead6", p: [3.7, 0.98, -0.6], s: [0.95, 0.07, 0.1] }),
+    /* @__PURE__ */ (0,jsx_runtime.jsx)(Cy, { c: "#7a5236", p: [CUP[0], 0.3, CUP[2]], r: 0.04, h: 0.6 }),
+    /* @__PURE__ */ (0,jsx_runtime.jsx)(Cy, { c: "#8a5c3a", p: [CUP[0], 0.61, CUP[2]], r: 0.25, h: 0.04 }),
+    /* @__PURE__ */ (0,jsx_runtime.jsx)(Cup, { freeze: fx.freeze ?? 0, frost: fx.frost ?? 0, gone: fx.cupGone, pull: fx.pull ?? 0, liquid: modern ? "#e2405a" : "#f07a3a" }),
+    !modern && /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { position: [-3.2, 0, -2.4], children: [
+      /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#6b4a30", p: [0, 0.45, 0], s: [0.55, 0.06, 0.5] }),
+      /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#6b4a30", p: [0, 0.85, -0.23], s: [0.55, 0.8, 0.05] }),
+      [-0.24, 0.24].map((x) => /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#6b4a30", p: [x, 0.22, 0], s: [0.05, 0.44, 0.05] }, x))
+    ] }),
+    modern && /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { position: [-3, 0, -2.5], children: [
+      /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#2f6f9a", p: [0, 0.4, 0], s: [1.1, 0.08, 0.5] }),
+      /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#2f6f9a", p: [0, 0.7, -0.22], s: [1.1, 0.55, 0.06] })
+    ] }),
+    /* @__PURE__ */ (0,jsx_runtime.jsx)(Snow, { k: fx.snow ?? 0, t: fx.t }),
+    fx.coins !== void 0 && fx.coins > 0 && /* @__PURE__ */ (0,jsx_runtime.jsx)(Coins, { k: fx.coins }),
+    fx.held && /* @__PURE__ */ (0,jsx_runtime.jsx)(Popsicle, { p: fx.held, c: "#ffb48a" })
+  ] });
+};
+const Beach = ({ fx }) => {
+  const sky = tm("bsky", card("bsky", 512, 512, (g, W, H) => {
+    const v = g.createLinearGradient(0, 0, 0, H);
+    v.addColorStop(0, "#7cc6ec");
+    v.addColorStop(0.62, "#cdeefa");
+    v.addColorStop(0.62, "#2f8fb5");
+    v.addColorStop(0.78, "#5ab3cf");
+    v.addColorStop(0.78, "#f1d9a2");
+    v.addColorStop(1, "#e8cc8e");
+    g.fillStyle = v;
+    g.fillRect(0, 0, W, H);
+    g.strokeStyle = "#ffffff";
+    g.lineWidth = 5;
+    g.beginPath();
+    for (let x = 0; x <= 230; x += 4) {
+      const y = 250 - 90 * Math.abs(Math.sin(x / 40));
+      x ? g.lineTo(x, y) : g.moveTo(x, y);
+    }
+    g.stroke();
+    for (let x = 0; x <= 230; x += 18) {
+      g.beginPath();
+      g.moveTo(x, 318);
+      g.lineTo(x, 250 - 90 * Math.abs(Math.sin(x / 40)));
+      g.lineWidth = 2;
+      g.stroke();
+    }
+    g.fillStyle = "rgba(255,255,255,0.9)";
+    for (const [x, y, r] of [[340, 80, 34], [380, 70, 40], [420, 84, 30], [120, 60, 26], [150, 52, 30]]) {
+      g.beginPath();
+      g.arc(x, y, r, 0, 7);
+      g.fill();
+    }
+  }), false);
+  const floor = tm("bfloor", planks("bfloor", "#d6b27a", "#c9a46a", [10, 8], true));
+  const tally = Math.round(1e3 + 7e3 * props_cl(fx.tally ?? 0));
+  return /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { children: [
+    /* @__PURE__ */ (0,jsx_runtime.jsx)(Room, { wall: sky, floor, side: bm("#a8dcf2"), ceil: bm("#7cc6ec"), trim: "#a8854f" }),
+    /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { position: STAND, children: [
+      /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#ffffff", p: [0, 0.55, 0.3], s: [1.9, 1.1, 0.35], m: tm("bstr", stripes("bstr", "#ffffff", "#e2405a", [3, 1])) }),
+      /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#f4ead6", p: [0, 1.13, 0.3], s: [2, 0.06, 0.45] }),
+      [-0.95, 0.95].map((x) => /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#f4ead6", p: [x, 1.6, 0.42], s: [0.07, 1, 0.07] }, x)),
+      /* @__PURE__ */ (0,jsx_runtime.jsx)("mesh", { geometry: BOX, material: tm("bstr2", stripes("bstr2", "#ffffff", "#e2405a", [4, 1])), position: [0, 2.15, 0.55], scale: [2.3, 0.08, 0.9], rotation: [0.35, 0, 0] }),
+      /* @__PURE__ */ (0,jsx_runtime.jsx)(Q, { m: textCard("epsign", [["EPSICLE", 1.3, "#e2405a"], ["FROZEN DRINK ON A STICK \xB7 5\xA2", 0.7, props_INK]], "#fff6dc"), p: [0, 2.45, 0.2], s: [1.6, 0.55] }),
+      /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#5ab3cf", p: [-0.55, 1.28, 0.25], s: [0.5, 0.26, 0.32] }),
+      [0, 1, 2, 3, 4].map((i) => /* @__PURE__ */ (0,jsx_runtime.jsx)(Popsicle, { p: [-0.75 + i * 0.1, 1.42, 0.3], c: ["#f07a3a", "#e2405a", "#8a4fd0", "#f2b234", "#3fb37a"][i], s: 0.8 }, i))
+    ] }),
+    /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { position: [-2.6, 0, -2.9], children: [
+      [-0.4, 0.4].map((x) => /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#a8854f", p: [x, 0.75, 0], s: [0.06, 1.5, 0.06] }, x)),
+      /* @__PURE__ */ (0,jsx_runtime.jsx)(Q, { m: textCard("tally" + tally, [["SOLD TODAY", 0.6, props_INK], [tally.toLocaleString("en-US"), 1.4, "#e2405a"]], "#fff6dc", 512, 320), p: [0, 1.75, 0.05], s: [1.05, 0.66] })
+    ] }),
+    /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { position: [3.4, 0, -2.6], children: [
+      /* @__PURE__ */ (0,jsx_runtime.jsx)(Cy, { c: "#f4ead6", p: [0, 1.1, 0], r: 0.03, h: 2.2 }),
+      /* @__PURE__ */ (0,jsx_runtime.jsx)("mesh", { geometry: CONE, material: tm("bumb", stripes("bumb", "#f2b234", "#ffffff", [6, 1])), position: [0, 2.25, 0], scale: [0.95, 0.35, 0.95] })
+    ] }),
+    fx.icebox && /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#5ab3cf", p: fx.icebox, s: [0.5, 0.3, 0.32] }),
+    fx.held && /* @__PURE__ */ (0,jsx_runtime.jsx)(Popsicle, { p: fx.held, c: "#e2405a" })
+  ] });
+};
+const Shop = ({ fx }) => {
+  const wall = tm("swall", planks("swall", "#8d8a80", "#7e7b72", [12, 6], true)), floor = tm("sfloor", planks("sfloor", "#6e5a48", "#634f3f", [9, 7], false));
+  const em = fx.empty ?? 0, sg = fx.signGone ?? 0;
+  return /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { children: [
+    /* @__PURE__ */ (0,jsx_runtime.jsx)(Room, { wall, floor, trim: "#3a2a20" }),
+    /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { position: DESK, children: [
+      /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#5a3d2a", p: [0, 0.72, 0], s: [1.8, 0.07, 0.8] }),
+      [[-0.8, -0.32], [0.8, -0.32], [-0.8, 0.32], [0.8, 0.32]].map(([x, z]) => /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#4a3020", p: [x, 0.36, z], s: [0.07, 0.72, 0.07] }, x + "" + z)),
+      /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#3a5a4a", p: [-0.5, 0.82, 0.05], s: [0.36, 0.14, 0.26] }),
+      /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#2f4a3c", p: [-0.5, 0.92 + 0.08 * em, -0.08 - 0.05 * em], s: [0.36, 0.02, 0.26], r: [-1.1 * em, 0, 0] }),
+      em < 0.5 && [0, 1, 2].map((i) => /* @__PURE__ */ (0,jsx_runtime.jsx)(Cy, { c: "#f2b234", p: [-0.58 + i * 0.08, 0.9, 0.05], r: 0.04, h: 0.015 }, i)),
+      fx.contract && /* @__PURE__ */ (0,jsx_runtime.jsx)(Q, { m: textCard("contract", [["AGREEMENT", 0.6, props_INK], ["ALL RIGHTS TO THE EPSICLE", 0.5, props_INK], ["_______  _______", 0.5, props_INK]], "#fbf6e8", 512, 400, null), p: fx.contract, s: [0.4, 0.31], r: [-1.2, 0, 0] }),
+      (fx.stamp ?? 0) > 0 && /* @__PURE__ */ (0,jsx_runtime.jsx)(Q, { m: textCard("soldstamp", [["SOLD", 1, "#c8302a"]], "none", 384, 160, "#c8302a"), p: [0.15, 0.78, 0.12], s: [0.36 * props_pop(fx.stamp ?? 0), 0.15 * props_pop(fx.stamp ?? 0)], r: [-Math.PI / 2, 0, 0.2] })
+    ] }),
+    !fx.signAt && sg < 1 && /* @__PURE__ */ (0,jsx_runtime.jsx)(Q, { m: textCard("epsign", [["EPSICLE", 1.3, "#e2405a"], ["FROZEN DRINK ON A STICK \xB7 5\xA2", 0.7, props_INK]], "#fff6dc"), p: [2.6, 1, -3], s: [1.3, 0.45], r: [-0.12, 0, 0] }),
+    fx.signAt && /* @__PURE__ */ (0,jsx_runtime.jsx)(Q, { m: textCard("epsign", [["EPSICLE", 1.3, "#e2405a"], ["FROZEN DRINK ON A STICK \xB7 5\xA2", 0.7, props_INK]], "#fff6dc"), p: fx.signAt, s: [0.95, 0.33] }),
+    /* @__PURE__ */ (0,jsx_runtime.jsx)(Q, { m: textCard("closed", [["CLOSED", 1, "#ffffff"]], "#c8302a", 512, 200, "#ffffff"), p: [-2.2, 2 - 0.15 * (1 - (fx.closed ?? 1)), -3.18], s: [0.9 * props_pop(fx.closed ?? 1), 0.35 * props_pop(fx.closed ?? 1)], r: [0, 0, 0.08] }),
+    /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { position: [-2.2, 2.6, -3.18], children: [
+      /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#fbf3e0", p: [0, 0, 0], s: [1, 0.7, 0.05] }),
+      /* @__PURE__ */ (0,jsx_runtime.jsx)(Q, { m: bm("#7d8fa6"), p: [0, 0, 0.03], s: [0.88, 0.58] })
+    ] }),
+    /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#9a7a52", p: [-1.2, 0.22, -1.7], s: [0.55, 0.44, 0.45] }),
+    /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#8a6a45", p: [-1.9, 0.2, -2.3], s: [0.5, 0.4, 0.45] }),
+    /* @__PURE__ */ (0,jsx_runtime.jsx)(Pendant, { p: [0.3, 3.2, -1.4], c: "#3a3a3a" })
+  ] });
+};
 const Pendant = ({ p, c = "#2f6f73" }) => /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { position: p, children: [
   /* @__PURE__ */ (0,jsx_runtime.jsx)(Cy, { c: props_INK, p: [0, 0.4, 0], r: 8e-3, h: 0.8 }),
   /* @__PURE__ */ (0,jsx_runtime.jsx)("mesh", { geometry: CONE, material: cm(c), position: [0, 0, 0], scale: [0.32, 0.22, 0.32] }),
   /* @__PURE__ */ (0,jsx_runtime.jsx)("mesh", { geometry: SPH, material: bm("#fff1c8"), position: [0, -0.1, 0], scale: 0.07 })
 ] });
-const Window = ({ p, w = 1.3, h = 1.2, sky = "#bfe3f2" }) => /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { position: p, children: [
-  /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#fbf3e0", p: [0, 0, 0], s: [w + 0.14, h + 0.14, 0.05] }),
-  /* @__PURE__ */ (0,jsx_runtime.jsx)(Q, { m: bm(sky), p: [0, 0, 0.03], s: [w, h] }),
-  /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#fbf3e0", p: [0, 0, 0.05], s: [0.05, h, 0.03] }),
-  /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#fbf3e0", p: [0, 0, 0.05], s: [w, 0.05, 0.03] })
-] });
-const subway = (key, a, rep) => card(key, 128, 64, (g) => {
-  g.fillStyle = "rgba(36,23,38,0.35)";
-  g.fillRect(0, 0, 128, 64);
-  g.fillStyle = a;
-  g.fillRect(2, 2, 60, 28);
-  g.fillRect(66, 2, 60, 28);
-  g.fillRect(-30, 34, 60, 28);
-  g.fillRect(34, 34, 60, 28);
-  g.fillRect(98, 34, 60, 28);
-}, rep);
-const concrete = (key, rep) => speckle(key, "#a7a49c", "#96938b", rep);
-const MAG = [0.6, 0.9, -2];
-const DISH = [-2.4, 0, -2.4];
-const CONSOLE = [2.6, 0, -2.6];
-const BAG = [0.05, 0.96, -1.95];
-const KETTLE = [0.05, 0.92, -1.95];
-const DESKP = [0.4, 0, -1.7];
-const PATENT = [0.25, 0.98, -1.55];
-const RANGE = [-1.4, 0, -2.5];
-const TAG = [-0.55, 1.45, -1.95];
-const MICRO = [0.6, 0.92, -2.55];
-const Magnetron = ({ p, on, t }) => /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { position: p, children: [
-  /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#b86a3a", p: [0, 0, 0], s: [0.36, 0.3, 0.3] }),
-  Array.from({ length: 6 }, (_, i) => /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#d08a52", p: [-0.15 + i * 0.06, 0.2, 0], s: [0.02, 0.12, 0.34] }, i)),
-  /* @__PURE__ */ (0,jsx_runtime.jsx)(Cy, { c: "#7a3b22", p: [0, -0.02, 0.17], r: 0.08, h: 0.04, rot: [Math.PI / 2, 0, 0] }),
-  /* @__PURE__ */ (0,jsx_runtime.jsx)("mesh", { geometry: SPH, material: bm(lerpC("#6a3a22", "#ffb04a", on)), position: [0, -0.02, 0.19], scale: 0.05 }),
-  /* @__PURE__ */ (0,jsx_runtime.jsx)(Cy, { c: "#241726", p: [0.3, -0.05, 0], r: 0.02, h: 0.5, rot: [0, 0, Math.PI / 2] }),
-  on > 0.01 && Array.from({ length: 3 }, (_, i) => {
-    const u = (t * 0.9 + i / 3) % 1;
-    return /* @__PURE__ */ (0,jsx_runtime.jsx)("mesh", { geometry: CYL, material: glass("#ffd38a", 0.16 * on * (1 - u)), position: [0, -0.02, 0.2 + u * 0.35], rotation: [Math.PI / 2, 0, 0], scale: [0.08 + u * 0.28, 6e-3, 0.08 + u * 0.28] }, "w" + i);
-  })
-] });
-const CandyBar = ({ p, melt }) => /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { position: p, rotation: [0, 0, -0.15 - 0.4 * melt], children: [
-  /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#c8432a", p: [0, 0, 0], s: [0.26, 0.09, 0.03] }),
-  /* @__PURE__ */ (0,jsx_runtime.jsx)(Q, { m: textCard("candy", [["CHOCOLATE", 1, "#fbf3e0"]], "#c8432a", 384, 128, null), p: [0, 0, 0.017], s: [0.22, 0.07] }),
-  /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#5a3320", p: [0.15 + 0.04 * melt, -0.01 - 0.03 * melt, 0], s: [0.06 + 0.06 * melt, 0.07, 0.025] }),
-  melt > 0.1 && Array.from({ length: 3 }, (_, i) => /* @__PURE__ */ (0,jsx_runtime.jsx)("mesh", { geometry: SPH, material: cm("#5a3320"), position: [0.12 + i * 0.04, -0.05 - melt * (0.06 + 0.05 * i), 0], scale: [0.018, 0.03 + 0.05 * melt, 0.018] }, i))
-] });
-const Splat = ({ p, k }) => k <= 0 ? null : /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { position: p, scale: props_pop(k), children: [
-  /* @__PURE__ */ (0,jsx_runtime.jsx)("mesh", { geometry: SPH, material: cm("#fbfbf8"), scale: [0.16, 0.12, 0.02] }),
-  /* @__PURE__ */ (0,jsx_runtime.jsx)("mesh", { geometry: SPH, material: cm("#f2b234"), position: [0.02, 0.01, 0.015], scale: [0.07, 0.06, 0.02] }),
-  [[-0.15, 0.1], [0.16, -0.07], [-0.1, -0.13], [0.12, 0.13]].map(([x, y], i) => /* @__PURE__ */ (0,jsx_runtime.jsx)("mesh", { geometry: SPH, material: cm("#fbfbf8"), position: [x, y, 0], scale: 0.03 }, i))
-] });
-const Kernels = ({ p, k }) => k <= 0 ? null : /* @__PURE__ */ (0,jsx_runtime.jsx)("group", { position: p, children: Array.from({ length: 22 }, (_, i) => {
-  const a = i * 2.39996, r = 0.15 + 0.9 * k * (0.4 + 0.6 * (i * 37 % 10) / 10), up = 0.2 + 0.9 * Math.sin(Math.min(1, k * 1.3) * Math.PI) * (0.3 + 0.7 * (i * 53 % 10) / 10);
-  return /* @__PURE__ */ (0,jsx_runtime.jsx)("mesh", { geometry: SPH, material: cm(i % 4 ? "#fbf6e8" : "#f2d27a"), position: [Math.cos(a) * r, up, Math.sin(a) * r * 0.6 + 0.2], scale: 0.035, castShadow: true }, i);
-}) });
-const Bench = ({ c = "#7a4e2c" }) => /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { children: [
-  /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c, p: [0, 0.72, -2], s: [4.4, 0.06, 0.8] }),
-  [-2.1, 2.1].map((x) => /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#5a3a22", p: [x, 0.36, -2], s: [0.08, 0.72, 0.7] }, x))
-] });
-const RadarRoom = ({ fx }) => {
-  const wall = tm("rrwall", planks("rrwall", "#5b6e66", "#54665e", [12, 1])), floor = tm("rrfloor", concrete("rrfloor", [6, 6])), t = fx.t, on = fx.waves ?? 0.7;
+const US = [[30, 60], [120, 52], [250, 58], [330, 70], [372, 60], [400, 40], [440, 46], [470, 30], [490, 50], [470, 80], [452, 110], [440, 140], [420, 170], [410, 200], [420, 250], [400, 262], [380, 220], [350, 210], [300, 215], [270, 240], [240, 268], [215, 250], [195, 215], [150, 205], [110, 210], [80, 190], [55, 160], [35, 120]];
+const PINS = [[60, 120], [100, 170], [170, 120], [220, 90], [250, 180], [300, 110], [330, 160], [370, 100], [400, 150], [430, 80], [460, 60], [390, 230], [280, 70], [140, 80], [200, 150], [320, 200]];
+const America = ({ fx }) => {
+  const wall = tm("awall", planks("awall", "#2f5a8a", "#2a5280", [12, 6], true)), floor = tm("afloor", planks("afloor", "#c9a46a", "#b8915a", [9, 7], false));
+  const n = Math.round(PINS.length * props_cl(fx.pins ?? 0)), fl = fx.flip ?? 0;
+  const map = tm("usmap", card("usmap", 512, 300, (g, W, H) => {
+    g.fillStyle = "#fbf3e0";
+    g.fillRect(0, 0, W, H);
+    g.fillStyle = "#9ed0a0";
+    g.strokeStyle = props_INK;
+    g.lineWidth = 5;
+    g.beginPath();
+    US.forEach(([x, y], i) => i ? g.lineTo(x, y + 10) : g.moveTo(x, y + 10));
+    g.closePath();
+    g.fill();
+    g.stroke();
+    g.fillStyle = props_INK;
+    g.font = `900 22px ${FONT}`;
+    g.fillText("U.S.A.", W / 2, H - 22);
+  }));
   return /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { children: [
-    /* @__PURE__ */ (0,jsx_runtime.jsx)(Room, { wall, floor }),
-    /* @__PURE__ */ (0,jsx_runtime.jsx)(Q, { m: textCard("raytheon", [["RAYTHEON", 1, "#fbf3e0"]], "#2a5f9a", 768, 192), p: [0.6, 2.95, -3.18], s: [1.7, 0.42] }),
-    /* @__PURE__ */ (0,jsx_runtime.jsx)(Q, { m: textCard("hv", [["DANGER", 1, "#fbf3e0"], ["HIGH VOLTAGE", 0.6, "#fbf3e0"]], "#c8432a", 512, 256), p: [2.9, 2, -3.18], s: [0.8, 0.4] }),
-    /* @__PURE__ */ (0,jsx_runtime.jsx)(Bench, { c: "#5b6270" }),
-    /* @__PURE__ */ (0,jsx_runtime.jsx)(Magnetron, { p: MAG, on, t }),
-    /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#3d4a66", p: [1.5, 0.95, -2.15], s: [0.4, 0.4, 0.4] }),
-    [0, 1, 2].map((i) => /* @__PURE__ */ (0,jsx_runtime.jsx)(Cy, { c: "#241726", p: [1.05, 0.78 + i * 0.05, -2.2 - i * 0.05], r: 0.015, h: 0.6, rot: [0, 0, Math.PI / 2] }, i)),
-    /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { position: DISH, children: [
-      /* @__PURE__ */ (0,jsx_runtime.jsx)(Cy, { c: "#5b6270", p: [0, 0.7, 0], r: 0.05, h: 1.4 }),
-      /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { position: [0, 1.6, 0], rotation: [0.25, 0.4 + Math.sin(t * 0.6) * 0.25, 0], children: [
-        /* @__PURE__ */ (0,jsx_runtime.jsx)("mesh", { geometry: SPH, material: cm("#c9d3de"), scale: [0.75, 0.75, 0.22] }),
-        /* @__PURE__ */ (0,jsx_runtime.jsx)(Cy, { c: "#5b6270", p: [0, 0, 0.35], r: 0.02, h: 0.5, rot: [Math.PI / 2, 0, 0] })
-      ] })
-    ] }),
-    /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { position: CONSOLE, children: [
-      /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#4a5530", p: [0, 0.55, 0], s: [1.3, 1.1, 0.6] }),
-      /* @__PURE__ */ (0,jsx_runtime.jsx)(Q, { m: tm("scope", card("scope", 256, 192, (g) => {
-        g.fillStyle = "#0d2a1a";
-        g.fillRect(0, 0, 256, 192);
-        g.strokeStyle = "#6dff9a";
-        g.lineWidth = 5;
-        g.beginPath();
-        for (let x = 0; x <= 256; x += 4) g.lineTo(x, 96 + Math.sin(x / 14) * 40);
-        g.stroke();
-      })), p: [-0.25, 0.85, 0.31], s: [0.42, 0.32] }),
-      Array.from({ length: 6 }, (_, i) => /* @__PURE__ */ (0,jsx_runtime.jsx)("mesh", { geometry: SPH, material: bm(Math.sin(t * 5 + i * 1.7) > 0 ? "#ffcf4a" : "#7a3b22"), position: [0.25 + i % 3 * 0.12, 0.95 - Math.floor(i / 3) * 0.15, 0.31], scale: 0.03 }, i)),
-      [0.2, 0.4].map((x, i) => /* @__PURE__ */ (0,jsx_runtime.jsx)(Cy, { c: "#fbf3e0", p: [x, 0.55, 0.31], r: 0.07, h: 0.02, rot: [Math.PI / 2, 0, 0] }, i))
-    ] }),
-    fx.bar && /* @__PURE__ */ (0,jsx_runtime.jsx)(CandyBar, { p: fx.bar, melt: fx.melt ?? 0 }),
-    /* @__PURE__ */ (0,jsx_runtime.jsx)(Pendant, { p: [0.4, 3.25, -1], c: "#3d4a66" })
-  ] });
-};
-const Workshop = ({ fx }) => {
-  const wall = tm("wkwall", subway("wkwall", "#efe6d0", [14, 16])), floor = tm("wkfloor", planks("wkfloor", "#9a6a3c", "#8a5a32", [10, 7], false)), t = fx.t;
-  return /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { children: [
-    /* @__PURE__ */ (0,jsx_runtime.jsx)(Room, { wall, floor }),
-    /* @__PURE__ */ (0,jsx_runtime.jsx)(Window, { p: [-2.2, 1.95, -3.18], w: 1.4, h: 1.1, sky: fx.sunny ? "#ffe9b8" : "#bfe3f2" }),
-    fx.sunny && [0, 1, 2].map((i) => /* @__PURE__ */ (0,jsx_runtime.jsx)("mesh", { geometry: PLANE, material: bm("#fff2c8", 0.12), position: [-1.9 + i * 0.3, 1.2, -1.8], rotation: [0, 0.3, -0.5], scale: [0.25, 3.4, 1] }, i)),
-    /* @__PURE__ */ (0,jsx_runtime.jsx)(Bench, {}),
-    /* @__PURE__ */ (0,jsx_runtime.jsx)(Magnetron, { p: MAG, on: fx.waves ?? 0.8, t }),
-    /* @__PURE__ */ (0,jsx_runtime.jsx)(Q, { m: textCard("pegs", [["TEST BENCH 4", 1, "#241726"]], "#f2b234", 512, 128), p: [1.6, 2.3, -3.18], s: [0.9, 0.22] }),
-    /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#5b7fb5", p: [2.6, 1.6, -3.17], s: [0.08, 0.5, 0.03] }),
-    /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#6c7480", p: [3.1, 1.5, -3.17], s: [0.45, 0.14, 0.02] }),
-    (fx.bag ?? 0) > 0 && /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { position: BAG, scale: props_pop(fx.bag), children: [
-      /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#fbf3e0", p: [0, 0.14, 0], s: [0.2, 0.28, 0.12] }),
-      /* @__PURE__ */ (0,jsx_runtime.jsx)(Q, { m: textCard("popbag", [["POP", 1, "#c8432a"], ["CORN", 1, "#c8432a"]], "#fbf3e0", 256, 256, null), p: [0, 0.14, 0.061], s: [0.17, 0.17] })
-    ] }),
-    /* @__PURE__ */ (0,jsx_runtime.jsx)(Kernels, { p: [BAG[0], BAG[1], BAG[2]], k: fx.pops ?? 0 }),
-    (fx.kettle ?? 0) > 0 && /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { position: KETTLE, scale: props_pop(fx.kettle), children: [
-      /* @__PURE__ */ (0,jsx_runtime.jsx)(Cy, { c: "#6c7480", p: [0, 0.12, 0], r: 0.14, h: 0.24 }),
-      /* @__PURE__ */ (0,jsx_runtime.jsx)("mesh", { geometry: SPH, material: cm("#6c7480"), position: [0, 0.24, 0], scale: [0.14, 0.06, 0.14] }),
-      /* @__PURE__ */ (0,jsx_runtime.jsx)(Cy, { c: "#241726", p: [0, 0.31, 0], r: 0.025, h: 0.04 }),
-      /* @__PURE__ */ (0,jsx_runtime.jsx)(Cy, { c: "#6c7480", p: [-0.17, 0.16, 0], r: 0.025, h: 0.16, rot: [0, 0, 0.9] }),
-      /* @__PURE__ */ (0,jsx_runtime.jsx)("mesh", { geometry: CYL, material: cm("#241726"), position: [0.141, 0.12, 0], rotation: [0, 0, Math.PI / 2], scale: [0.05, 5e-3, 0.05] }),
-      (fx.egg ?? 0) > 0 && fx.egg < 1 && Array.from({ length: 10 }, (_, i) => {
-        const a = i * 0.63, r = 0.05 + 0.6 * fx.egg;
-        return /* @__PURE__ */ (0,jsx_runtime.jsx)("mesh", { geometry: SPH, material: cm(i % 3 ? "#fbfbf8" : "#f2b234"), position: [0.2 + Math.cos(a) * r * 0.5, 0.15 + Math.sin(a) * r * 0.6, 0.1 + r * 0.6], scale: 0.03 }, i);
+    /* @__PURE__ */ (0,jsx_runtime.jsx)(Room, { wall, floor, trim: "#1e3a5a" }),
+    /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { position: MAP, children: [
+      /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#5a3d2a", p: [0, 0, -0.02], s: [3.3, 2, 0.04] }),
+      /* @__PURE__ */ (0,jsx_runtime.jsx)(Q, { m: map, p: [0, 0, 0.01], s: [3.1, 1.82] }),
+      PINS.slice(0, n).map(([x, y], i) => {
+        const age = props_cl(((fx.pins ?? 0) * PINS.length - i) / 1.5);
+        return /* @__PURE__ */ (0,jsx_runtime.jsx)(Popsicle, { p: [(x / 512 - 0.5) * 3.1, (0.5 - (y + 10) / 300) * 1.82 - 0.06, 0.04], c: ["#f07a3a", "#e2405a", "#8a4fd0", "#f2b234", "#3fb37a"][i % 5], s: 0.75 * props_pop(age) }, i);
       })
     ] }),
-    fx.splat && /* @__PURE__ */ (0,jsx_runtime.jsx)(Splat, { p: fx.splat, k: Math.min(1, (fx.egg ?? 0) * 2) }),
-    /* @__PURE__ */ (0,jsx_runtime.jsx)(Pendant, { p: [0.4, 3.25, -1], c: "#c8632a" })
+    /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { position: SIGN, rotation: [Math.PI * props_cl(fl), 0, 0], children: [
+      /* @__PURE__ */ (0,jsx_runtime.jsx)(Q, { m: textCard("nsign1", [["EPSICLE", 1, "#e2405a"]], "#fff6dc", 768, 200), p: [0, 0, 0.03], s: [2.4, 0.62] }),
+      /* @__PURE__ */ (0,jsx_runtime.jsx)(Q, { m: textCard("nsign2", [["POPSICLE", 1, "#ffffff"]], "#e2405a", 768, 200, "#ffffff"), p: [0, 0, -0.03], s: [2.4, 0.62], r: [Math.PI, 0, 0] })
+    ] })
   ] });
 };
-const PatentOffice = ({ fx }) => {
-  const wall = tm("powall", stripes("powall", "#e6dcc4", "#ddd1b4", [14, 1])), floor = tm("pofloor", tiles("pofloor", "#6b5240", "#7a5e4a", [16, 12]));
+const Street30 = ({ fx }) => {
+  const wall = tm("s30", card("s30", 512, 256, (g, W, H) => {
+    g.fillStyle = "#c9b48f";
+    g.fillRect(0, 0, W, H);
+    for (let r = 0; r < 8; r++) for (let c = -1; c < 9; c++) {
+      g.fillStyle = (r + c) % 3 ? "#a8805e" : "#b48c68";
+      g.fillRect(c * 64 + r % 2 * 32 + 3, r * 32 + 3, 58, 26);
+    }
+  }, [6, 5])), floor = tm("s30f", planks("s30f", "#8f8a80", "#868177", [8, 8], false));
   return /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { children: [
-    /* @__PURE__ */ (0,jsx_runtime.jsx)(Room, { wall, floor }),
-    /* @__PURE__ */ (0,jsx_runtime.jsx)(Q, { m: textCard("uspo", [["U.S. PATENT OFFICE", 1, "#fbf3e0"]], "#3d4a66", 1024, 192), p: [0.4, 2.9, -3.18], s: [2.2, 0.42] }),
-    [-3.2, -2.4, 2.6, 3.4].map((x) => /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { position: [x, 0, -2.85], children: [
-      /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#7a4e2c", p: [0, 1, 0], s: [0.75, 2, 0.6] }),
-      [0.35, 0.85, 1.35, 1.85].map((y) => /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#8a5a32", p: [0, y, 0.31], s: [0.6, 0.4, 0.02] }, y))
-    ] }, x)),
-    /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { position: DESKP, children: [
-      /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#6b4a2c", p: [0, 0.76, 0], s: [1.8, 0.06, 0.85] }),
-      [-0.82, 0.82].map((x) => /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#5a3a22", p: [x, 0.37, 0], s: [0.08, 0.74, 0.75] }, x)),
-      /* @__PURE__ */ (0,jsx_runtime.jsx)(Cy, { c: "#c9c4bd", p: [0.6, 0.83, -0.1], r: 0.05, h: 0.12 })
+    /* @__PURE__ */ (0,jsx_runtime.jsx)(Room, { wall, floor, trim: "#5a4a3a", ceil: bm("#c9d6dc"), side: bm("#c9d6dc") }),
+    /* @__PURE__ */ (0,jsx_runtime.jsx)(Q, { m: textCard("pops5", [["POPSICLE", 1.2, "#e2405a"], ["TWIN POP \xB7 5\xA2 \xB7 SHARE IT!", 0.8, props_INK]], "#fff6dc"), p: [0.3, 2.4, -3.18], s: [2.2, 0.75] }),
+    /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { position: [2.7, 0, -2.7], children: [
+      /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#e8e2d0", p: [0, 0.55, 0], s: [1.1, 1.1, 0.7] }),
+      /* @__PURE__ */ (0,jsx_runtime.jsx)(Q, { m: textCard("cart", [["ICE CREAM", 1, "#2f6f9a"]], "#fff6dc", 512, 160), p: [0, 0.7, 0.36], s: [0.95, 0.3] }),
+      [-0.45, 0.45].map((x) => /* @__PURE__ */ (0,jsx_runtime.jsx)(Cy, { c: props_INK, p: [x, 0.12, 0.38], r: 0.12, h: 0.05, rot: [Math.PI / 2, 0, Math.PI / 2] }, x))
     ] }),
-    /* @__PURE__ */ (0,jsx_runtime.jsx)(Q, { m: textCard("patentdoc", [["PATENT", 0.9, "#241726"], ["METHOD OF", 0.55, "#241726"], ["TREATING FOODSTUFFS", 0.55, "#241726"], ["P. L. SPENCER  \xB7  1945", 0.5, "#3d4a66"]], "#fbf3e0", 512, 640), p: PATENT, s: [0.5, 0.62], r: [-1.35, 0, 0.1] }),
-    (fx.stamp ?? 0) > 0 && /* @__PURE__ */ (0,jsx_runtime.jsx)(Q, { m: textCard("filed", [["FILED OCT 1945", 1, "#c8432a"]], "none", 640, 160, "#c8432a"), p: [PATENT[0] + 0.02, PATENT[1] + 0.03, PATENT[2] + 0.05], s: [0.42, 0.11], r: [-1.35, 0, 0.3], sc: props_pop(fx.stamp) }),
-    /* @__PURE__ */ (0,jsx_runtime.jsx)(Pendant, { p: [0.4, 3.25, -1.2], c: "#2f6f73" })
-  ] });
-};
-const Restaurant = ({ fx }) => {
-  const wall = tm("rswall", subway("rswall", "#fbfbf8", [14, 16])), floor = tm("rsfloor", tiles("rsfloor", "#241726", "#fbf3e0", [16, 22])), w = fx.water ?? 0, t = fx.t;
-  return /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { children: [
-    /* @__PURE__ */ (0,jsx_runtime.jsx)(Room, { wall, floor }),
-    /* @__PURE__ */ (0,jsx_runtime.jsx)(Q, { m: textCard("diner", [["BOSTON GRILL", 1, "#fbf3e0"]], "#c8432a", 768, 192), p: [1.6, 2.95, -3.18], s: [1.6, 0.4] }),
-    /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#c9d3de", p: [2.4, 0.45, -2.6], s: [3.2, 0.9, 0.8] }),
-    /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#9aa6b0", p: [2.4, 0.92, -2.6], s: [3.3, 0.04, 0.85] }),
-    [1.6, 2.4, 3.2].map((x) => /* @__PURE__ */ (0,jsx_runtime.jsx)(Cy, { c: "#3d3a40", p: [x, 1, -2.6], r: 0.18, h: 0.12 }, x)),
-    /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { position: RANGE, children: [
-      /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#c9d3de", p: [0, 0.93, 0], s: [1.05, 1.85, 0.85] }),
-      /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#9aa6b0", p: [0, 1.15, 0.43], s: [0.75, 0.55, 0.02] }),
-      /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#2a3140", p: [0, 1.15, 0.445], s: [0.6, 0.42, 0.01] }),
-      /* @__PURE__ */ (0,jsx_runtime.jsx)(Q, { m: textCard("radarange", [["RADARANGE", 1, "#2a5f9a"]], "#e6eef2", 512, 128, null), p: [0, 1.6, 0.44], s: [0.7, 0.17] }),
-      Array.from({ length: 4 }, (_, i) => /* @__PURE__ */ (0,jsx_runtime.jsx)("mesh", { geometry: SPH, material: bm(Math.sin(t * 4 + i) > 0 ? "#ffcf4a" : "#7a3b22"), position: [-0.25 + i * 0.17, 0.72, 0.44], scale: 0.03 }, i)),
-      /* @__PURE__ */ (0,jsx_runtime.jsx)(Cy, { c: "#7a8a94", p: [0.62, 1.4, -0.2], r: 0.05, h: 1, rot: [0, 0, Math.PI / 2] }),
-      /* @__PURE__ */ (0,jsx_runtime.jsx)(Cy, { c: "#7a8a94", p: [1.1, 2.4, -0.2], r: 0.05, h: 2 }),
-      /* @__PURE__ */ (0,jsx_runtime.jsx)(Cy, { c: "#2a6fb5", p: [0.62, 1.4, -0.2], r: 0.035, h: 1.01 * w, rot: [0, 0, Math.PI / 2], m: bm("#4aa3ff") })
-    ] }),
-    (fx.tall ?? 0) > 0 && /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { position: [RANGE[0] - 0.75, 0, RANGE[2] + 0.2], children: [
-      /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#c8432a", p: [0, 0.93 * fx.tall, 0], s: [0.03, 1.85 * fx.tall, 0.03] }),
-      /* @__PURE__ */ (0,jsx_runtime.jsx)(Q, { m: textCard("sixft", [["6 FT", 1, "#fbf3e0"]], "#c8432a", 256, 128, null), p: [-0.2, 1.85 * fx.tall, 0], s: [0.3, 0.15] })
-    ] }),
-    (fx.scale ?? 0) > 0 && /* @__PURE__ */ (0,jsx_runtime.jsx)(Q, { m: textCard("lbs750", [["750 LB", 1, "#241726"]], "#f2b234", 384, 160), p: [RANGE[0], 0.35, RANGE[2] + 0.45], s: [0.5, 0.2], sc: props_pop(fx.scale) }),
-    (fx.tag ?? 0) > 0 && /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { position: TAG, children: [
-      /* @__PURE__ */ (0,jsx_runtime.jsx)(Cy, { c: props_INK, p: [0, 0.1, 0], r: 4e-3, h: 0.2 }),
-      /* @__PURE__ */ (0,jsx_runtime.jsx)(Q, { m: textCard("tag5000", [["$5,000", 1, "#241726"]], "#f2b234", 384, 192), p: [0, -0.08, 0.02], s: [0.42, 0.21], r: [0, 0, 0.12], sc: props_pop(fx.tag) })
-    ] }),
-    /* @__PURE__ */ (0,jsx_runtime.jsx)(Pendant, { p: [0.4, 3.25, -1.2], c: "#c8432a" })
-  ] });
-};
-const Home50 = ({ fx }) => {
-  const wall = tm("h5wall", stripes("h5wall", "#f6d8d8", "#f0c8c8", [14, 1])), floor = tm("h5floor", tiles("h5floor", "#fbf3e0", "#2f6f73", [16, 22]));
-  return /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { children: [
-    /* @__PURE__ */ (0,jsx_runtime.jsx)(Room, { wall, floor }),
-    /* @__PURE__ */ (0,jsx_runtime.jsx)(Window, { p: [-1.8, 1.95, -3.18], w: 1.2, h: 1 }),
-    /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#f2b234", p: [0.6, 0.45, -2.6], s: [4.4, 0.9, 0.8] }),
-    /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#fbf3e0", p: [0.6, 0.92, -2.6], s: [4.5, 0.04, 0.85] }),
-    /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#c9d3de", p: [-1, 1.02, -2.6], s: [0.3, 0.2, 0.2] }),
-    /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#c8432a", p: [2.4, 1.05, -2.6], s: [0.5, 0.26, 0.3] }),
-    /* @__PURE__ */ (0,jsx_runtime.jsx)(Q, { m: textCard("dotted", [["", 1, "#241726"]], "none", 256, 256, "#241726"), p: [MICRO[0], 1.15, -2.36], s: [0.55, 0.42] }),
-    (fx.empty ?? 0) > 0 && /* @__PURE__ */ (0,jsx_runtime.jsx)(Q, { m: textCard("emptyq", [["?", 1, "#c8432a"]], "none", 256, 256, null), p: [MICRO[0], 1.62, -2.36], s: [0.4, 0.4], sc: props_pop(fx.empty) }),
-    /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { position: [3.6, 0, -2.6], children: [
-      /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#e6eef2", p: [0, 0.9, 0], s: [0.8, 1.8, 0.75] }),
-      /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#9aa6b0", p: [-0.3, 1.1, 0.38], s: [0.04, 0.3, 0.04] })
-    ] }),
-    /* @__PURE__ */ (0,jsx_runtime.jsx)(Pendant, { p: [0.4, 3.25, -1.2], c: "#2f6f73" })
+    /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#4a3a2e", p: [-2.6, 1.4, -3.15], s: [1.1, 2.4, 0.08] }),
+    fx.twinA && /* @__PURE__ */ (0,jsx_runtime.jsx)(Popsicle, { p: fx.twinA, c: "#f07a3a", twin: (fx.split ?? 0) < 0.02, split: 0 }),
+    fx.twinA && (fx.split ?? 0) >= 0.02 && /* @__PURE__ */ (0,jsx_runtime.jsx)(Popsicle, { p: fx.twinB ?? fx.twinA, c: "#f07a3a" })
   ] });
 };
 const Today = ({ fx }) => {
-  const wall = tm("tdwall", subway("tdwall", "#e6f2f0", [14, 16])), floor = tm("tdfloor", planks("tdfloor", "#c9a46a", "#b8915a", [10, 7], false)), sp = fx.spin, op = fx.beep ?? 0;
+  const wall = tm("twall", card("twall", 256, 256, (g, W) => {
+    g.fillStyle = "#e8f4f6";
+    g.fillRect(0, 0, W, W);
+    g.fillStyle = "#d6eaee";
+    for (let i = 0; i < 8; i++) g.fillRect(0, i * 32, W, 16);
+  }, [6, 6]));
+  const floor = tm("tfloor", planks("tfloor", "#dfe6ea", "#d3dce0", [9, 9], false)), r = fx.rain ?? 0;
   return /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { children: [
-    /* @__PURE__ */ (0,jsx_runtime.jsx)(Room, { wall, floor }),
-    /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#3f8a86", p: [0.2, 0.45, -2.6], s: [5.2, 0.9, 0.8] }),
-    /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#efe0c0", p: [0.2, 0.91, -2.6], s: [5.3, 0.04, 0.85] }),
-    [-2.8, -0.6, 2.4].map((x) => /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#fbf3e0", p: [x, 2.45, -2.95], s: [1, 0.7, 0.4] }, x)),
-    /* @__PURE__ */ (0,jsx_runtime.jsx)(Window, { p: [-1.9, 1.95, -3.18], w: 1.2, h: 1 }),
-    /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { position: MICRO, children: [
-      /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#2a3140", p: [0, 0.17, 0], s: [0.62, 0.34, 0.42] }),
-      /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: sp !== void 0 ? "#ffd88a" : "#3d4a66", p: [-0.07, 0.17, 0.205], s: [0.4, 0.26, 0.01], m: sp !== void 0 ? bm("#ffd88a") : void 0 }),
-      sp !== void 0 && /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { position: [-0.07, 0.07, 0], rotation: [0, sp * 2, 0], children: [
-        /* @__PURE__ */ (0,jsx_runtime.jsx)(Cy, { c: "#fbfbf8", p: [0, 0, 0], r: 0.13, h: 0.02 }),
-        /* @__PURE__ */ (0,jsx_runtime.jsx)(Cy, { c: "#c8632a", p: [0, 0.05, 0], r: 0.09, h: 0.08 })
-      ] }),
-      /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#1a1f2a", p: [0.24, 0.17, 0.21], s: [0.1, 0.26, 0.01] }),
-      /* @__PURE__ */ (0,jsx_runtime.jsx)(Q, { m: textCard("mwclock", [["0:30", 1, "#6dff9a"]], "#0d1a12", 256, 96, null), p: [0.24, 0.26, 0.218], s: [0.08, 0.03] }),
-      op > 0 && /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#2a3140", p: [-0.27 - 0.1 * op, 0.17, 0.21 + 0.2 * op], s: [0.02, 0.3, 0.42 * Math.cos(op * 1.2) + 0.01], r: [0, -1.2 * op, 0] })
-    ] }),
-    fx.bar && /* @__PURE__ */ (0,jsx_runtime.jsx)(CandyBar, { p: fx.bar, melt: fx.melt ?? 0 }),
-    /* @__PURE__ */ (0,jsx_runtime.jsx)(Pendant, { p: [0.4, 3.25, -1.2], c: "#2a5f9a" })
+    /* @__PURE__ */ (0,jsx_runtime.jsx)(Room, { wall, floor, trim: "#9ab0b8" }),
+    [-2.4, -0.8, 0.8, 2.4].map((x, i) => /* @__PURE__ */ (0,jsx_runtime.jsxs)("group", { position: [x, 0, -2.75], children: [
+      /* @__PURE__ */ (0,jsx_runtime.jsx)(Bx, { c: "#f4f8fa", p: [0, 0.5, 0], s: [1.45, 1, 0.8] }),
+      /* @__PURE__ */ (0,jsx_runtime.jsx)(Q, { m: glass("#bfe8ff", 0.55), p: [0, 1.01, 0], s: [1.3, 0.65], r: [-Math.PI / 2, 0, 0] }),
+      Array.from({ length: 7 }, (_, j) => /* @__PURE__ */ (0,jsx_runtime.jsx)(Popsicle, { p: [-0.5 + j * 0.16, 0.86, -0.1 + j % 2 * 0.12], c: ["#f07a3a", "#e2405a", "#8a4fd0", "#f2b234", "#3fb37a"][(i + j) % 5], s: 0.8, r: 1.4 }, j)),
+      /* @__PURE__ */ (0,jsx_runtime.jsx)(Q, { m: textCard("fz" + i, [["POPSICLE", 1, "#e2405a"]], "#ffffff", 512, 128), p: [0, 1.65, -0.3], s: [1, 0.25] })
+    ] }, x)),
+    r > 0 && Array.from({ length: 46 }, (_, i) => {
+      const d = props_rnd(i + 3) * 0.6, u = props_cl((r - d) / 0.4);
+      if (u <= 0) return null;
+      const x = (props_rnd(i) - 0.5) * 7.5, z = -2.2 + props_rnd(i + 7) * 3.4, y = Math.max(0.05, 3.4 - u * 3.4 * (1 + props_rnd(i + 2) * 0.2));
+      return /* @__PURE__ */ (0,jsx_runtime.jsx)(Popsicle, { p: [x, y, z], c: ["#f07a3a", "#e2405a", "#8a4fd0", "#f2b234", "#3fb37a"][i % 5], s: 1.1, r: i + 3 * u }, i);
+    }),
+    /* @__PURE__ */ (0,jsx_runtime.jsx)(Q, { m: textCard("bill", [["BILLIONS", 1, "#e2405a"], ["EVERY YEAR", 0.6, props_INK]], "#ffffff", 640, 260), p: [0, 2.75, -3.17], s: [1.9 * props_pop(props_cl(r * 2)), 0.78 * props_pop(props_cl(r * 2))] }),
+    /* @__PURE__ */ (0,jsx_runtime.jsx)(Pendant, { p: [0.2, 3.3, -1], c: "#3fb37a" })
   ] });
 };
-const MicroProps = ({ fx }) => {
+const PopProps = ({ fx }) => {
   switch (fx.sc) {
-    case "radar":
-      return /* @__PURE__ */ (0,jsx_runtime.jsx)(RadarRoom, { fx });
-    case "work":
-      return /* @__PURE__ */ (0,jsx_runtime.jsx)(Workshop, { fx });
-    case "patent":
-      return /* @__PURE__ */ (0,jsx_runtime.jsx)(PatentOffice, { fx });
-    case "diner":
-      return /* @__PURE__ */ (0,jsx_runtime.jsx)(Restaurant, { fx });
-    case "home50":
-      return /* @__PURE__ */ (0,jsx_runtime.jsx)(Home50, { fx });
+    case "porch":
+      return /* @__PURE__ */ (0,jsx_runtime.jsx)(Porch, { fx });
+    case "beach":
+      return /* @__PURE__ */ (0,jsx_runtime.jsx)(Beach, { fx });
+    case "shop":
+      return /* @__PURE__ */ (0,jsx_runtime.jsx)(Shop, { fx });
+    case "america":
+      return /* @__PURE__ */ (0,jsx_runtime.jsx)(America, { fx });
+    case "street30":
+      return /* @__PURE__ */ (0,jsx_runtime.jsx)(Street30, { fx });
     case "today":
       return /* @__PURE__ */ (0,jsx_runtime.jsx)(Today, { fx });
   }
   return null;
 };
 
-;// ./src/videos/microwave/stage.ts
+;// ./src/videos/popsicle/stage.ts
 
 
 
@@ -105767,180 +106008,162 @@ const F = (s) => s * 30;
 const w = (shot, word, n = 1) => F(clock_T(shot, word, n));
 const k01 = (f, a, b) => Math.min(1, Math.max(0, (f - a) / Math.max(1, b - a)));
 const stage_ease = (t) => t * t * (3 - 2 * t);
+const stage_lerp3 = (a, b, k) => [a[0] + (b[0] - a[0]) * k, a[1] + (b[1] - a[1]) * k, a[2] + (b[2] - a[2]) * k];
+const mv = (f, a, b, f0, f1) => {
+  const u = k01(f, f0, f1), e = u < 0.15 ? u * u / 0.3 : u > 0.85 ? 0.85 - (1 - u) * (1 - u) / 0.3 : u - 0.075;
+  return stage_lerp3(a, b, Math.min(1, e / 0.85));
+};
 const BEAT_SET = {
-  hook: "radar",
-  melted: "radar",
-  lab: "radar",
-  percy: "radar",
-  warm: "radar",
-  goo: "radar",
-  shrug: "work",
-  popcorn: "work",
-  kernels: "work",
-  popped: "work",
-  morning: "work",
-  lean: "work",
-  boom: "work",
-  patent: "patent",
-  radarange: "diner",
-  tall: "diner",
-  heavy: "diner",
-  cost: "diner",
-  pipes: "diner",
-  nobody: "home50",
+  hook: "porch",
+  millions: "porch",
+  cup: "porch",
+  cold: "porch",
+  frozen: "porch",
+  lick: "porch",
+  years: "beach",
+  beach: "beach",
+  twist: "shop",
+  sold: "shop",
+  regret: "shop",
+  after: "america",
+  payoff: "america",
+  twin: "street30",
   today: "today",
-  pockets: "today"
+  callback: "porch"
 };
 const beatOf = (f) => shotAt(f).name;
-const PERCY = "magee", COLL = "banker", CHEF = "man", MOM = "woman", KID = "kid";
-const P_RAD = [0.55, 0, -1.05], P_WK = [1.35, 0, -1.2], C_WK = [-0.75, 0, -1.25], C_LEAN = [-0.3, 0, -1.35];
-const bar = (p) => [p[0] + 0.3, 0.95, p[2] + 0.22];
-const HEAD = (p) => [p[0] + 0.02, 1.42, p[2] + 0.2];
+const KID = "kid", FRANK = "youngman", BUYER = "banker";
+const K_TABLE = [0.42, 0, -1.55], K_DOOR = [DOOR[0], 0, -2.75], F_STAND = [-0.55, 0, -1.6], F_DESK = [-0.55, 0, -1.55], B_DESK = [1.25, 0, -1.65];
+const CUPTOP = [CUP[0], CUP[1] + 0.18, CUP[2]];
 function stage(f) {
   const P = [], t = f / 30, b = beatOf(f), fx = { t, sc: BEAT_SET[b] }, extra = [];
   const push = (who, p, list, o = {}) => P.push({ who, p, ...seq(f, list), ...o });
   const look = (q, y = 1) => [q[0], y, q[2]];
   switch (b) {
     case "hook": {
-      fx.waves = 0.9;
-      fx.bar = k01(f, w("hook", "pocket") - 4, w("hook", "pocket") + 4) > 0 ? bar(P_RAD) : void 0;
-      push(PERCY, P_RAD, [[0, "idle", "neutral"], [w("hook", "reached") - 2, "lookSide", "neutral"]], { gaze: t < clock_T("hook", "pocket") ? look(MAG, 0.9) : bar(P_RAD) });
+      const r0 = F(1.25), r1 = w("hook", "porch") + 4, p = mv(f, K_TABLE, K_DOOR, r0, r1);
+      fx.door = stage_ease(k01(f, r1 - 14, r1 - 2));
+      if (f < r1 + 4) push(KID, p, [[0, "work", "happy"], [r0, "run", "happy"]], { gaze: f < r0 ? CUPTOP : "cam" });
       break;
     }
-    case "melted": {
-      fx.waves = 0.9;
-      fx.bar = bar(P_RAD);
-      fx.melt = stage_ease(k01(f, F(SHOT_REAL.melted), w("melted", "melted") + 8));
-      push(PERCY, P_RAD, [[F(SHOT_REAL.melted), "idle", "surprised"], [w("melted", "melted"), "idle", "shock"]], { gaze: bar(P_RAD) });
+    case "millions": {
+      fx.coins = k01(f, F(SHOT_REAL.millions), w("millions", "millions") + 12);
+      const jn = w("millions", "just");
+      fx.door = 0.35 * stage_ease(k01(f, jn - 8, jn));
+      if (f >= w("millions", "him")) fx.coins = void 0;
+      if (f >= jn - 6) push(KID, [DOOR[0] + 0.45, 0, -2.8], [[jn - 6, "peek", "sad"]], { gaze: CUPTOP, dir: 1 });
       break;
     }
-    case "lab": {
-      fx.waves = 0.7;
-      push(PERCY, P_RAD, [[F(SHOT_REAL.lab), "push", "neutral"]], { gaze: look(MAG, 0.9) });
+    case "cup":
+      break;
+    // close-up of the cup: powder, water, the stick
+    case "cold": {
+      fx.snow = 1;
+      fx.frost = stage_ease(k01(f, F(SHOT_REAL.cold), F(SHOT_REAL.frozen)));
+      fx.freeze = fx.frost;
       break;
     }
-    case "percy": {
-      fx.waves = 0.8;
-      push(PERCY, P_RAD, [[F(SHOT_REAL.percy), "wave", "happy"], [w("percy", "building") - 2, "present", "proud"]], { gaze: t < clock_T("percy", "building") ? "cam" : look(MAG, 0.9) });
+    case "frozen": {
+      fx.morning = true;
+      fx.freeze = 1;
+      fx.frost = 1;
+      fx.door = 1;
+      push(KID, mv(f, K_DOOR, K_TABLE, F(SHOT_REAL.frozen) + 4, F(SHOT_REAL.lick) - 4), [[F(SHOT_REAL.frozen), "sneak", "surprised"]], { gaze: CUPTOP });
       break;
     }
-    case "warm": {
-      fx.waves = 1;
-      push(PERCY, [0.95, 0, -1.25], [[F(SHOT_REAL.warm), "idle", "neutral"], [w("warm", "felt") - 2, "think", "surprised"]], { gaze: t < clock_T("warm", "felt") ? look(MAG, 0.9) : "cam" });
+    case "lick": {
+      fx.morning = true;
+      fx.freeze = 1;
+      fx.frost = 0.7;
+      fx.door = 1;
+      const pl = w("lick", "pulled");
+      fx.pull = stage_ease(k01(f, pl, pl + 14));
+      push(KID, K_TABLE, [[F(SHOT_REAL.lick), "crouch", "surprised"], [pl - 6, "reach", "happy"], [w("lick", "stick") - 2, "jump", "grin"], [w("lick", "stick") + 34, "laugh", "happy"]], { gaze: f < w("lick", "stick") ? CUPTOP : "cam" });
       break;
     }
-    case "goo": {
-      fx.waves = 1;
-      fx.bar = bar([0.95, 0, -1.25]);
-      fx.melt = 0.6 + 0.4 * stage_ease(k01(f, F(SHOT_REAL.goo), w("goo", "goo") + 6));
-      push(PERCY, [0.95, 0, -1.25], [[F(SHOT_REAL.goo), "idle", "shock"], [w("goo", "goo"), "shrug", "angry"]], { gaze: bar([0.95, 0, -1.25]) });
+    case "years": {
+      const p = mv(f, [-3.9, 0, -1.35], F_STAND, F(SHOT_REAL.years) + 2, F(SHOT_REAL.beach) - 6), arr = f >= F(SHOT_REAL.beach) - 6;
+      fx.icebox = arr ? [F_STAND[0] + 0.38, 0.15, F_STAND[2] - 0.1] : [p[0] + 0.3, 0.68, p[2] + 0.2];
+      push(FRANK, p, [[F(SHOT_REAL.years), "carryWalk", "happy"], [F(SHOT_REAL.beach) - 6, "present", "grin"]], { gaze: "cam" });
       break;
     }
-    case "shrug": {
-      fx.waves = 0.6;
-      push(COLL, C_WK, [[F(SHOT_REAL.shrug), "shrug", "smug"]], { gaze: "cam" });
-      push(PERCY, P_WK, [[F(SHOT_REAL.shrug), "think", "neutral"]], { gaze: look(MAG, 0.9) });
+    case "beach": {
+      fx.icebox = [F_STAND[0] + 0.38, 0.15, F_STAND[2] - 0.1];
+      const th = w("beach", "thousands");
+      fx.tally = stage_ease(k01(f, th - 6, F(SHOT_REAL.twist) - 10));
+      push(FRANK, F_STAND, [[F(SHOT_REAL.beach), "present", "grin"], [th - 4, "count", "happy"], [w("beach", "day") - 4, "laugh", "happy"]], { gaze: f < th ? "cam" : [1.4, 1, -1.3] });
+      const Q = [["kid", [0.95, 0, -1.3], 0], ["youngwoman", [1.85, 0, -1.05], 12], ["shopper2", [2.75, 0, -0.85], 24], ["grandma", [3.6, 0, -0.65], 36]];
+      for (const [who, q, d] of Q) {
+        const start = [4.7, 0, q[2]], f0 = F(SHOT_REAL.beach) + d, f1 = f0 + Math.max(8, Math.round((start[0] - q[0]) / 0.13));
+        if (f >= f0) push(who, mv(f, start, q, f0, f1), [[F(SHOT_REAL.beach), "run", "happy"], [f1, who === "kid" ? "jump" : "clap", "grin"], [f1 + 40, "bounce", "happy"]], { gaze: look(STAND, 1.3) });
+      }
       break;
     }
-    case "popcorn": {
-      fx.waves = 0.6;
-      fx.bag = k01(f, w("popcorn", "popcorn") - 4, w("popcorn", "popcorn") + 4);
-      push(PERCY, P_WK, [[F(SHOT_REAL.popcorn), "eureka", "grin"]], { gaze: "cam" });
-      push(COLL, C_WK, [[F(SHOT_REAL.popcorn), "cross", "smirk"]], { gaze: [P_WK[0], 1.4, P_WK[2]] });
+    case "twist": {
+      const br = w("twist", "broke");
+      fx.empty = stage_ease(k01(f, F(SHOT_REAL.twist) + 4, br + 6));
+      fx.closed = k01(f, br - 2, br + 6);
+      push(FRANK, F_DESK, [[F(SHOT_REAL.twist), "doubleTake", "surprised"], [br - 2, "facepalm", "sad"]], { gaze: [DESK[0] - 0.5, 0.85, DESK[2]], dir: 1 });
       break;
     }
-    case "kernels": {
-      fx.waves = 1;
-      fx.bag = 1;
-      push(PERCY, [1.45, 0, -1.35], [[F(SHOT_REAL.kernels), "present", "happy"]], { gaze: look(BAG, 1) });
-      push(COLL, C_WK, [[F(SHOT_REAL.kernels), "cross", "smirk"]], { gaze: look(BAG, 1) });
+    case "sold": {
+      fx.empty = 1;
+      fx.closed = 1;
+      const st = w("sold", "invention");
+      fx.contract = [0.15, 0.78, 0.12];
+      fx.stamp = k01(f, st - 3, st + 5);
+      push(BUYER, mv(f, [4.5, 0, -1.4], B_DESK, F(SHOT_REAL.sold), F(SHOT_REAL.sold) + 30), [[F(SHOT_REAL.sold), "walk", "smug"], [F(SHOT_REAL.sold) + 30, "reach", "smirk"], [st, "proud", "smug"]], { gaze: look(DESK, 0.8) });
+      push(FRANK, F_DESK, [[F(SHOT_REAL.sold), "idle", "sad"], [F(SHOT_REAL.sold) + 24, "present", "worried"], [st + 2, "headShake", "sad"]], { gaze: f < st ? [B_DESK[0], 1.5, B_DESK[2]] : look(DESK, 0.8) });
       break;
     }
-    case "popped": {
-      fx.waves = 1;
-      fx.bag = 1;
-      fx.pops = stage_ease(k01(f, w("popped", "popped") - 3, w("popped", "lab") + 8));
-      push(PERCY, [1.45, 0, -1.35], [[F(SHOT_REAL.popped), "idle", "surprised"], [w("popped", "popped"), "cheer", "grin"]], { gaze: t < clock_T("popped", "all") ? look(BAG, 1) : "cam" });
-      push(COLL, C_WK, [[F(SHOT_REAL.popped), "idle", "shock"]], { gaze: look(BAG, 1.2) });
+    case "regret": {
+      fx.empty = 1;
+      fx.closed = 1;
+      fx.stamp = 1;
+      fx.contract = void 0;
+      const bp = mv(f, B_DESK, [4.6, 0, -1.3], F(SHOT_REAL.regret) + 6, F(SHOT_REAL.after) - 8);
+      fx.signAt = [bp[0] + 0.3, 1.05, bp[2] + 0.12];
+      if (bp[0] < 4.5) push(BUYER, bp, [[F(SHOT_REAL.regret), "carryWalk", "smug"]], { gaze: "cam" });
+      push(FRANK, [-1.2, 0, -1.55], [[F(SHOT_REAL.regret), "idle", "sad"], [w("regret", "said") - 4, "headShake", "sad"]], { sit: true, gaze: [0, 0.4, 0] });
       break;
     }
-    case "morning": {
-      fx.waves = 0.8;
-      fx.sunny = true;
-      fx.kettle = k01(f, w("morning", "kettle") - 4, w("morning", "kettle") + 4);
-      push(PERCY, P_WK, [[F(SHOT_REAL.morning), "idle", "happy"], [w("morning", "egg") - 2, "present", "grin"]], { gaze: t < clock_T("morning", "kettle") ? "cam" : look(KETTLE, 1) });
+    case "after": {
+      fx.pins = stage_ease(k01(f, F(SHOT_REAL.after) + 10, F(SHOT_REAL.payoff) - 6));
+      push(BUYER, [-1.9, 0, -1.7], [[F(SHOT_REAL.after), "point", "proud"], [w("after", "america") - 4, "proud", "smug"]], { gaze: look(MAP, 1.9) });
       break;
     }
-    case "lean": {
-      fx.waves = 1;
-      fx.sunny = true;
-      fx.kettle = 1;
-      push(COLL, C_LEAN, [[F(SHOT_REAL.lean), "think", "smirk"], [w("lean", "closer") - 2, "lookSide", "neutral"]], { gaze: look(KETTLE, 1) });
-      push(PERCY, P_WK, [[F(SHOT_REAL.lean), "idle", "worried"]], { gaze: [C_LEAN[0], 1.4, C_LEAN[2]] });
+    case "payoff": {
+      fx.pins = 1;
+      const nm = w("payoff", "name");
+      fx.flip = stage_ease(k01(f, nm, nm + 14));
+      push(BUYER, [-1.9, 0, -1.7], [[F(SHOT_REAL.payoff), "lookUp", "surprised"]], { gaze: look(SIGN, 3) });
+      const kd = w("payoff", "kids");
+      push(KID, mv(f, [4.6, 0, -1.2], [0.65, 0, -1.45], kd - 18, kd + 10), [[F(SHOT_REAL.payoff), "run", "happy"], [kd + 10, "jump", "grin"], [kd + 45, "clap", "happy"]], { gaze: look(SIGN, 3), seed: 3 });
+      push(KID, mv(f, [4.6, 0, -0.9], [1.5, 0, -1.3], kd - 10, kd + 18), [[F(SHOT_REAL.payoff), "run", "happy"], [kd + 18, "clap", "grin"], [kd + 50, "jump", "happy"]], { gaze: look(SIGN, 3), seed: 7 });
       break;
     }
-    case "boom": {
-      fx.waves = 1;
-      fx.sunny = true;
-      fx.kettle = 1;
-      fx.egg = k01(f, w("boom", "exploded") - 2, w("boom", "exploded") + 10);
-      fx.splat = HEAD(C_LEAN);
-      push(COLL, C_LEAN, [[F(SHOT_REAL.boom), "lookSide", "neutral"], [w("boom", "exploded"), "idle", "shock"]], { gaze: t < clock_T("boom", "exploded") ? look(KETTLE, 1) : "cam" });
-      push(PERCY, P_WK, [[F(SHOT_REAL.boom), "idle", "worried"], [w("boom", "face"), "shrug", "grin"]], { gaze: [C_LEAN[0], 1.4, C_LEAN[2]] });
-      break;
-    }
-    case "patent": {
-      fx.stamp = k01(f, w("patent", "patent") - 3, w("patent", "patent") + 5);
-      push(PERCY, [DESKP[0] - 1.15, 0, DESKP[2] + 0.25], [[F(SHOT_REAL.patent), "proud", "proud"]], { gaze: look(PATENT, 0.95) });
-      break;
-    }
-    case "radarange": {
-      push(CHEF, [0.4, 0, -1.4], [[F(SHOT_REAL.radarange), "present", "proud"]], { gaze: t < clock_T("radarange", "Radarange") ? "cam" : look(RANGE, 1.4) });
-      break;
-    }
-    case "tall": {
-      fx.tall = stage_ease(k01(f, F(SHOT_REAL.tall), w("tall", "tall") + 6));
-      push(CHEF, [0.4, 0, -1.4], [[F(SHOT_REAL.tall), "idle", "surprised"]], { gaze: look(RANGE, 1.9) });
-      break;
-    }
-    case "heavy": {
-      fx.tall = 1;
-      fx.scale = k01(f, w("heavy", "pounds") - 6, w("heavy", "pounds") + 2);
-      push(CHEF, [-0.65, 0, -1.75], [[F(SHOT_REAL.heavy), "push", "tired"]], { gaze: look(RANGE, 1) });
-      break;
-    }
-    case "cost": {
-      fx.tall = 1;
-      fx.scale = 1;
-      fx.tag = k01(f, w("cost", "$5,000") - 3, w("cost", "$5,000") + 5);
-      push(CHEF, [0.4, 0, -1.4], [[F(SHOT_REAL.cost), "idle", "neutral"], [w("cost", "$5,000"), "idle", "shock"]], { gaze: t < clock_T("cost", "$5,000") ? "cam" : look(TAG, 1.4) });
-      break;
-    }
-    case "pipes": {
-      fx.tall = 1;
-      fx.scale = 1;
-      fx.tag = 1;
-      fx.water = stage_ease(k01(f, w("pipes", "water") - 2, w("pipes", "cool") + 6));
-      push(CHEF, [0.4, 0, -1.4], [[F(SHOT_REAL.pipes), "shrug", "worried"]], { gaze: look(RANGE, 2) });
-      break;
-    }
-    case "nobody": {
-      fx.empty = k01(f, w("nobody", "one") - 3, w("nobody", "one") + 5);
-      push(MOM, [-0.4, 0, -1.6], [[F(SHOT_REAL.nobody), "shrug", "neutral"]], { gaze: t < clock_T("nobody", "home") ? look(MICRO, 1.1) : "cam" });
+    case "twin": {
+      const A = [-0.55, 0, -1.5], B = [0.6, 0, -1.5], sh = w("twin", "share");
+      fx.split = stage_ease(k01(f, sh - 4, sh + 10));
+      const bp = mv(f, [4.4, 0, -1.3], B, F(SHOT_REAL.twin) + 4, w("twin", "second"));
+      fx.twinA = fx.split > 0.02 ? [A[0] + 0.24, 0.42, A[2] + 0.16] : [A[0] + 0.28 + 0.2 * k01(f, sh - 20, sh - 4), 0.44, A[2] + 0.16];
+      fx.twinB = [bp[0] - 0.24, 0.42, bp[2] + 0.16];
+      push(KID, A, [[F(SHOT_REAL.twin), "idle", "neutral"], [w("twin", "second") - 4, "present", "happy"], [sh + 10, "laugh", "happy"]], { gaze: [bp[0], 1, bp[2]], seed: 3 });
+      push(KID, bp, [[F(SHOT_REAL.twin), "walk", "sad"], [w("twin", "second"), "reach", "surprised"], [sh + 10, "nod", "happy"]], { gaze: [A[0], 1, A[2]], seed: 7 });
       break;
     }
     case "today": {
-      fx.spin = t;
-      push(KID, [-0.25, 0, -1.6], [[F(SHOT_REAL.today), "bounce", "happy"]], { gaze: t < clock_T("today", "kitchens") ? look(MICRO, 1) : "cam" });
+      const bi = w("today", "billions");
+      fx.rain = k01(f, bi - 4, bi + 50);
+      push(KID, [-0.4, 0, -1.3], [[F(SHOT_REAL.today), "idle", "happy"], [bi, "jump", "grin"], [bi + 34, "laugh", "happy"]], { gaze: [0, 3, 0], seed: 3 });
+      push("woman", [1.2, 0, -1.6], [[F(SHOT_REAL.today), "idle", "neutral"], [bi + 4, "lookUp", "surprised"], [bi + 40, "stumble", "worried"]], { gaze: [0, 3, 0] });
       break;
     }
-    case "pockets": {
-      fx.spin = t;
-      fx.beep = stage_ease(k01(f, w("pockets", "leftovers") - 2, w("pockets", "leftovers") + 8));
-      const kidP = [-0.25, 0, -1.6];
-      fx.bar = t >= clock_T("pockets", "check") ? [kidP[0] + 0.22, 0.62, kidP[2] + 0.22] : void 0;
-      fx.melt = 1;
-      push(KID, kidP, [[F(SHOT_REAL.pockets), "idle", "happy"], [w("pockets", "check") - 2, "lookSide", "surprised"], [w("pockets", "pockets") + 3, "wink", "wink"]], { gaze: t < clock_T("pockets", "check") ? look(MICRO, 1) : "cam" });
+    case "callback": {
+      fx.modern = true;
+      fx.door = 1;
+      const lv = w("callback", "leave");
+      push(KID, mv(f, K_DOOR, K_TABLE, F(SHOT_REAL.callback), F(SHOT_REAL.callback) + 30), [[F(SHOT_REAL.callback), "walk", "happy"], [F(SHOT_REAL.callback) + 30, "work", "happy"], [lv, "wink", "wink"]], { gaze: f < lv ? CUPTOP : "cam", seed: 5 });
       break;
     }
   }
@@ -106019,116 +106242,86 @@ function velocities(f, st) {
 const U = (at, sub, size, az, el, fov, o = {}) => ({ at, sub: Array.isArray(sub) ? sub : [sub], size, az, el, fov, ...o });
 const K = U;
 
+const SHOT = {
+  hero: (t, sub, size = "FS", az = 8, o = {}) => U(t, sub, size, az, -9, 52, { crane: 5, push: 1.04, why: "low angle: pride / awe / power", ...o }),
+  small: (t, sub, size = "FS", az = 10, o = {}) => U(t, sub, size, az, 40, 50, { push: 1.03, why: "high angle: small / defeated / overwhelmed", ...o }),
+  top: (t, sub, size = "MS", o = {}) => U(t, sub, size, 4, 56, 68, { arc: 16, why: "bird's-eye: overview of a table / plan", ...o }),
+  dutch: (t, sub, size = "MS", az = 10, roll = 9, o = {}) => U(t, sub, size, az, 4, 46, { roll, roll1: roll * 1.35, push: 1.04, why: "tilted: tension / something is wrong", ...o }),
+  vertigo: (t, sub, size = "MCU", az = 0, o = {}) => U(t, sub, size, az, 3, 26, { fov1: 62, ease: "in", why: "dolly-zoom: shock realization", ...o }),
+  craneDown: (t, sub, size = "FS", az = 6, o = {}) => U(t, sub, size, az, 46, 54, { crane: -40, why: "crane down: arrival / reveal of a place", ...o }),
+  craneUp: (t, sub, size = "MS", az = 6, o = {}) => U(t, sub, size, az, 4, 50, { crane: 30, why: "crane up: ending / lift-off", ...o }),
+  orbit: (t, sub, size = "MS", az = -24, o = {}) => U(t, sub, size, az, 7, 46, { arc: 46, ease: "lin", why: "orbit: hero moment", ...o }),
+  profile: (t, sub, size = "FS", side = 1, o = {}) => U(t, sub, size, 62 * side, 4, 50, { pan: true, why: "side view: walking / running across", ...o }),
+  insert: (t, sub, az = 10, o = {}) => U(t, sub, "CU", az, 20, 34, { ecu: true, push: 1.08, why: "insert: detail of a prop", ...o }),
+  twoShot: (t, sub, az = 18, o = {}) => U(t, sub, "MS", az, 5, 44, { sx: 0.06 * Math.sign(az), push: 1.03, why: "two-shot: conversation / reaction", ...o })
+};
 
-;// ./src/videos/microwave/takes.ts
-
+;// ./src/videos/popsicle/takes.ts
 
 
 
 
 const PROPS = {
-  mag: [[MAG[0], MAG[1], MAG[2]], [0.3, 0.25, 0.25]],
-  dish: [[DISH[0], 1.4, DISH[2]], [0.7, 0.8, 0.3]],
-  console: [[CONSOLE[0], 0.8, CONSOLE[2]], [0.65, 0.4, 0.3]],
-  bar: [[0.85, 0.95, -0.83], [0.18, 0.1, 0.05]],
-  bar2: [[1.25, 0.95, -1.03], [0.18, 0.1, 0.05]],
-  bag: [[BAG[0], BAG[1] + 0.2, BAG[2]], [0.25, 0.25, 0.2]],
-  burst: [[BAG[0], 1.3, BAG[2] + 0.2], [0.9, 0.55, 0.4]],
-  kettle: [[KETTLE[0], KETTLE[1] + 0.15, KETTLE[2]], [0.25, 0.18, 0.18]],
-  face: [HEAD([-0.3, 0, -1.35]), [0.22, 0.22, 0.1]],
-  patent: [[PATENT[0], PATENT[1], PATENT[2]], [0.3, 0.06, 0.32]],
-  desk: [[DESKP[0], 0.85, DESKP[2]], [0.9, 0.15, 0.4]],
-  range: [[RANGE[0], 0.93, RANGE[2]], [0.55, 0.95, 0.45]],
-  tag: [[TAG[0], TAG[1] - 0.08, TAG[2]], [0.22, 0.12, 0.03]],
-  counter: [[MICRO[0], 1.15, -2.4], [0.5, 0.35, 0.2]],
-  micro: [[MICRO[0], MICRO[1] + 0.17, MICRO[2]], [0.35, 0.2, 0.25]],
-  kidbar: [[-0.03, 0.62, -1.38], [0.15, 0.1, 0.05]]
+  cup: [[CUP[0], CUP[1] - 0.02, CUP[2]], [0.12, 0.14, 0.1]],
+  table: [[CUP[0] - 0.2, 0.7, CUP[2]], [0.55, 0.45, 0.35]],
+  porch: [[-0.3, 1.2, -2.3], [2.6, 1.3, 0.9]],
+  door: [[DOOR[0] + 0.3, 1.2, -2.8], [0.6, 1.1, 0.3]],
+  stand: [[STAND[0], 1.4, STAND[2] + 0.3], [1.1, 1.3, 0.4]],
+  queue: [[1.6, 0.8, -1.2], [1.6, 0.8, 0.4]],
+  tally: [[-2.6, 1.75, -2.85], [0.55, 0.36, 0.05]],
+  desk: [[DESK[0], 0.85, DESK[2]], [0.95, 0.2, 0.45]],
+  map: [[MAP[0], MAP[1], MAP[2]], [1.6, 0.95, 0.05]],
+  sign: [[SIGN[0], SIGN[1], SIGN[2]], [1.25, 0.35, 0.05]],
+  twins: [[0.05, 0.85, -1.3], [0.7, 0.35, 0.2]],
+  freezers: [[0, 1.4, -2.75], [3.2, 1.4, 0.4]]
 };
 const t = clock_T;
 const TAKES = [
-  { name: "hook", why: "he reaches into his pocket", keys: [
-    K(SHOT_REAL.hook, ["magee", "prop:mag"], "MS", 10, 6, 50, { push: 1.04 }),
-    K(t("hook", "pocket") - 0.15, "prop:bar", "MCU", 6, 6, 40, { move: "dolly", lead: 0.12, dur: 0.45, push: 1.03 })
+  { name: "hook", why: "a kid stirs his drink, then runs inside", keys: [
+    K(SHOT_REAL.hook, ["kid", "prop:cup"], "MS", 12, 7, 46, { push: 1.04 }),
+    K(1.2, ["kid", "prop:porch"], "FS", -18, 8, 58, { move: "arc", lead: 0.15, dur: 0.8, pan: true })
   ] },
-  { name: "melted", why: "the candy bar is melting", keys: [
-    K(SHOT_REAL.melted, "prop:bar", "MCU", 4, 6, 38, { push: 1.06 }),
-    K(t("melted", "melted") - 0.05, "magee", "MCU", 8, 3, 38, { move: "pullpush", bump: 0.1, lead: 0.12, dur: 0.4 })
+  { name: "millions", why: "coins rain: high angle over the cup; then he peeks out", keys: [
+    SHOT.small(SHOT_REAL.millions, ["prop:table", "prop:cup"], "FS", 6, { fov: 56 }),
+    K(t("millions", "just") - 0.1, ["kid", "prop:door"], "MS", -14, 4, 44, { move: "dolly", lead: 0.12, dur: 0.45, push: 1.04 })
   ] },
-  { name: "lab", why: "wide: the Raytheon radar room, 1945", keys: [
-    K(SHOT_REAL.lab, ["magee", "prop:dish", "prop:console"], "FS", 0, 8, 62, { push: 1.03 })
+  { name: "cup", why: "insert: powder, water, the stick", keys: [SHOT.insert(SHOT_REAL.cup, "prop:cup", 14, { push: 1.1 })] },
+  { name: "cold", why: "crane down through the snow", keys: [SHOT.craneDown(SHOT_REAL.cold, ["prop:cup", "prop:table"], "MS", 4, { fov: 50 })] },
+  { name: "frozen", why: "morning: side view, he sneaks out", keys: [K(SHOT_REAL.frozen, ["kid", "prop:table", "prop:door"], "FS", 24, 6, 58, { pan: true, push: 1.03 })] },
+  { name: "lick", why: "crouch, pull it out: low hero angle", keys: [
+    K(SHOT_REAL.lick, ["kid", "prop:cup"], "MS", 18, 8, 44, { push: 1.03 }),
+    SHOT.hero(t("lick", "stick") - 0.1, ["kid", "prop:cup"], "MS", 10, { fov: 50 })
   ] },
-  { name: "percy", why: "meet Percy Spencer; the magnetron", keys: [
-    K(SHOT_REAL.percy, "magee", "MCU", -8, 3, 38, { push: 1.03 }),
-    K(t("percy", "building") - 0.1, ["magee", "prop:mag"], "MS", 14, 8, 48, { move: "arc", lead: 0.15, dur: 0.6 })
+  { name: "years", why: "WHIP to the beach: side view, he carries the icebox in", keys: [K(SHOT_REAL.years, "youngman", "FS", 16, 6, 54, { pan: true, push: 1.02 })] },
+  { name: "beach", why: "kids run to the stand (bird's-eye), then the tally (hero)", keys: [
+    K(SHOT_REAL.beach, ["prop:stand", "prop:queue"], "FS", 8, 18, 58, { push: 1.03 }),
+    K(t("beach", "thousands") - 0.15, ["youngman", "prop:tally", "prop:queue"], "FS", -14, 6, 58, { move: "arc", lead: 0.12, dur: 0.5 }),
+    SHOT.hero(t("beach", "day") - 0.1, ["youngman", "prop:stand"], "MS", 10)
   ] },
-  { name: "warm", why: "standing beside it switched on: the waves", keys: [
-    K(SHOT_REAL.warm, "prop:mag", "MCU", -22, 8, 42, { push: 1.05 }),
-    K(t("warm", "felt") - 0.1, "magee", "MCU", 6, 3, 38, { move: "dolly", lead: 0.12, dur: 0.5, push: 1.03 })
+  { name: "twist", why: "WHIP + FLASH: broke. Tilted horizon", keys: [SHOT.dutch(SHOT_REAL.twist, ["youngman", "prop:desk"], "MS", 10, 10)] },
+  { name: "sold", why: "two-shot: the buyer walks in; insert on the SOLD stamp", keys: [
+    SHOT.twoShot(SHOT_REAL.sold, ["youngman", "banker"], 16),
+    SHOT.insert(t("sold", "invention") - 0.1, "prop:desk", 6, { fov: 40 })
   ] },
-  { name: "goo", why: "the chocolate has turned to goo", keys: [
-    K(SHOT_REAL.goo, ["prop:bar2", "magee"], "MS", 0, 6, 46, { push: 1.05 })
+  { name: "regret", why: "high angle: alone on a crate", keys: [SHOT.small(SHOT_REAL.regret, ["youngman"], "FS", -18, { fov: 54 })] },
+  { name: "after", why: "WHIP: crane down onto the map filling with pins", keys: [K(SHOT_REAL.after, ["banker", "prop:map"], "FS", 8, -6, 58, { crane: 10, push: 1.03 })] },
+  { name: "payoff", why: "the sign flips; orbit as the kids run in", keys: [
+    K(SHOT_REAL.payoff, ["prop:sign", "prop:map"], "MS", 4, -6, 50, { push: 1.04 }),
+    SHOT.orbit(t("payoff", "kids") - 0.1, ["kid", "prop:sign"], "FS", -22, { fov: 58 })
   ] },
-  { name: "shrug", why: "WHIP to the workshop: most people would have shrugged", keys: [
-    K(SHOT_REAL.shrug, "banker", "MS", -8, 4, 46, { push: 1.04 })
+  { name: "twin", why: "WHIP to the Depression: two-shot, insert on the split", keys: [
+    SHOT.twoShot(SHOT_REAL.twin, ["prop:twins"], 14, { fov: 50 }),
+    SHOT.insert(t("twin", "share") - 0.2, "prop:twins", 8, { fov: 42 })
   ] },
-  { name: "popcorn", why: "Percy sends out for popcorn", keys: [
-    K(SHOT_REAL.popcorn, ["magee", "prop:bag"], "MS", 10, 6, 48, { push: 1.04 })
-  ] },
-  { name: "kernels", why: "the bag held near the magnetron", keys: [
-    K(SHOT_REAL.kernels, ["prop:bag", "prop:mag"], "MCU", -12, 14, 44, { push: 1.05 })
-  ] },
-  { name: "popped", why: "popcorn bursts all over the lab", keys: [
-    K(SHOT_REAL.popped, ["prop:burst", "magee"], "MS", 0, 8, 54, { push: 1.03 })
-  ] },
-  { name: "morning", why: "next morning: the kettle with a hole", keys: [
-    K(SHOT_REAL.morning, "magee", "MS", 10, 5, 46, { push: 1.03 }),
-    K(t("morning", "kettle") - 0.15, "prop:kettle", "MS", 34, 12, 46, { move: "dolly", lead: 0.12, dur: 0.5, push: 1.04 })
-  ] },
-  { name: "lean", why: "a doubtful colleague leans in (tension)", keys: [
-    K(SHOT_REAL.lean, ["banker", "prop:kettle"], "MS", -14, 6, 46, { push: 1.06 })
-  ] },
-  { name: "boom", why: "BOOM: egg in his face", keys: [
-    K(SHOT_REAL.boom, ["banker", "prop:kettle"], "MS", -10, 6, 46, { push: 1.04 }),
-    K(t("boom", "exploded") + 0.05, "banker", "MCU", -6, 3, 38, { move: "pullpush", bump: 0.14, lead: 0.1, dur: 0.35 })
-  ] },
-  { name: "patent", why: "WHIP to the patent office: FILED stamp", keys: [
-    K(SHOT_REAL.patent, ["prop:patent", "magee"], "MS", 8, 24, 48, { push: 1.04 })
-  ] },
-  { name: "radarange", why: "WHIP to Boston 1947: the Radarange", keys: [
-    K(SHOT_REAL.radarange, ["man", "prop:range"], "FS", 10, 6, 60, { push: 1.03 })
-  ] },
-  { name: "tall", why: "almost six feet tall", keys: [
-    K(SHOT_REAL.tall, ["prop:range", "man"], "FS", 18, 2, 58, { push: 1.03 })
-  ] },
-  { name: "heavy", why: "about 750 pounds: he tries to push it", keys: [
-    K(SHOT_REAL.heavy, ["man", "prop:range"], "MS", -14, 6, 52, { push: 1.04 })
-  ] },
-  { name: "cost", why: "around $5,000: price tag", keys: [
-    K(SHOT_REAL.cost, ["prop:tag", "man"], "MS", 12, 5, 48, { push: 1.04 })
-  ] },
-  { name: "pipes", why: "water pipes just to keep it cool", keys: [
-    K(SHOT_REAL.pipes, "prop:range", "MS", 20, 10, 52, { push: 1.04 })
-  ] },
-  { name: "nobody", why: "WHIP to 1950: nobody had one at home", keys: [
-    K(SHOT_REAL.nobody, ["woman", "prop:counter"], "MS", 6, 5, 50, { push: 1.04 })
-  ] },
-  { name: "today", why: "WHIP to today: the microwave spinning", keys: [
-    K(SHOT_REAL.today, ["kid", "prop:micro"], "MS", 8, 6, 48, { push: 1.04 })
-  ] },
-  { name: "pockets", why: "check your pockets: melted chocolate, wink", keys: [
-    K(SHOT_REAL.pockets, ["kid", "prop:micro"], "MS", 8, 6, 48, { push: 1.03 }),
-    K(t("pockets", "check") - 0.1, ["kid", "prop:kidbar"], "MCU", 2, 3, 40, { move: "dolly", lead: 0.1, dur: 0.45, push: 1.03 })
+  { name: "today", why: "WHIP to today: crane up as billions rain down", keys: [K(SHOT_REAL.today, ["kid", "woman", "prop:freezers"], "FS", 6, -4, 60, { crane: 16, push: 1.03 })] },
+  { name: "callback", why: "WHIP home: a kid today leaves the stick in, wink", keys: [
+    K(SHOT_REAL.callback, ["kid", "prop:table"], "FS", 14, 6, 50, { push: 1.03 }),
+    K(t("callback", "leave") - 0.1, ["kid", "prop:cup"], "MS", 8, 3, 42, { move: "dolly", lead: 0.12, dur: 0.45, push: 1.03 })
   ] }
 ];
-const WHIPS = [{ t: SHOT_REAL.shrug, s: 1 }, { t: SHOT_REAL.patent, s: -1 }, { t: SHOT_REAL.radarange, s: 1 }, { t: SHOT_REAL.nobody, s: -1 }, { t: SHOT_REAL.today, s: 1 }];
-const FLASHES = [{ t: clock_T("popped", "popped"), a: 0.35 }, { t: clock_T("boom", "exploded"), a: 0.85 }, { t: SHOT_REAL.radarange + 0.05, a: 0.3 }];
-const KICKS = [
-  { t: clock_T("popped", "popped"), a: 0.6, z: 0.02 },
-  { t: clock_T("boom", "exploded"), a: 1.3, z: 0.05 },
-  { t: clock_T("patent", "patent"), a: 0.6, z: 0.02 },
-  { t: clock_T("heavy", "pounds"), a: 0.5, z: 0.02 },
-  { t: clock_T("cost", "$5,000"), a: 0.5, z: 0.02 }
-];
+const WHIPS = [{ t: SHOT_REAL.years, s: 1 }, { t: SHOT_REAL.twist, s: -1 }, { t: SHOT_REAL.after, s: 1 }, { t: SHOT_REAL.twin, s: -1 }, { t: SHOT_REAL.today, s: 1 }, { t: SHOT_REAL.callback, s: -1 }];
+const FLASHES = [{ t: clock_T("twist", "broke"), a: 0.6 }, { t: clock_T("payoff", "name") + 0.3, a: 0.3 }, { t: clock_T("today", "billions"), a: 0.3 }];
+const KICKS = [{ t: clock_T("twist", "broke"), a: 1, z: 0.04 }, { t: clock_T("sold", "invention"), a: 0.6, z: 0.02 }, { t: clock_T("lick", "stick"), a: 0.4, z: 0.015 }];
 
 ;// ./src/engine/camera/camera.ts
 /* unused harmony import specifier */ var camera_WHIPS;
@@ -108133,48 +108326,48 @@ const Products = ({ m }) => {
   }, [m]);
   return /* @__PURE__ */ store_jsx("group", { children: meshes.map((o, i) => /* @__PURE__ */ store_jsx("primitive", { object: o }, i)) });
 };
-const M = ({ g = box, m, p, s, r, sh = true, rc = true }) => /* @__PURE__ */ store_jsx("mesh", { geometry: g, material: m, position: p, scale: s, rotation: r, castShadow: sh, receiveShadow: rc });
+const store_M = ({ g = box, m, p, s, r, sh = true, rc = true }) => /* @__PURE__ */ store_jsx("mesh", { geometry: g, material: m, position: p, scale: s, rotation: r, castShadow: sh, receiveShadow: rc });
 const Tb = ({ a, b, r = 0.012, m, sq }) => {
   const d = store_V(b[0] - a[0], b[1] - a[1], b[2] - a[2]), len = d.length(), q = new store_THREE.Quaternion().setFromUnitVectors(store_V(0, 1, 0), d.normalize());
   return /* @__PURE__ */ store_jsx("mesh", { geometry: sq ? box : cyl, material: m, position: [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2, (a[2] + b[2]) / 2], quaternion: q, scale: sq ? [r * 2, len, r * 2] : [r, len, r], castShadow: true });
 };
 const Win = ({ m, p, ry = 0, w, h, gx = 2, gy = 3, frame, glass, curtain }) => {
   const fm = frame ?? m.trim, t = 0.09, mu = [];
-  for (let i = 1; i < gx; i++) mu.push(/* @__PURE__ */ store_jsx(M, { m: fm, p: [-w / 2 + w * i / gx, 0, 0.03], s: [0.035, h, 0.05], sh: false }, "v" + i));
-  for (let i = 1; i < gy; i++) mu.push(/* @__PURE__ */ store_jsx(M, { m: fm, p: [0, -h / 2 + h * i / gy, 0.03], s: [w, 0.035, 0.05], sh: false }, "h" + i));
+  for (let i = 1; i < gx; i++) mu.push(/* @__PURE__ */ store_jsx(store_M, { m: fm, p: [-w / 2 + w * i / gx, 0, 0.03], s: [0.035, h, 0.05], sh: false }, "v" + i));
+  for (let i = 1; i < gy; i++) mu.push(/* @__PURE__ */ store_jsx(store_M, { m: fm, p: [0, -h / 2 + h * i / gy, 0.03], s: [w, 0.035, 0.05], sh: false }, "h" + i));
   return /* @__PURE__ */ jsxs("group", { position: p, rotation: [0, ry, 0], children: [
-    /* @__PURE__ */ store_jsx(M, { m: glass ?? m.day, g: plane, p: [0, 0, 5e-3], s: [w, h, 1], sh: false, rc: false }),
-    /* @__PURE__ */ store_jsx(M, { m: fm, p: [0, h / 2 + t / 2, 0.04], s: [w + 2 * t, t, 0.09] }),
-    /* @__PURE__ */ store_jsx(M, { m: fm, p: [0, -h / 2 - t / 2, 0.04], s: [w + 2 * t, t, 0.09] }),
-    /* @__PURE__ */ store_jsx(M, { m: fm, p: [-w / 2 - t / 2, 0, 0.04], s: [t, h, 0.09] }),
-    /* @__PURE__ */ store_jsx(M, { m: fm, p: [w / 2 + t / 2, 0, 0.04], s: [t, h, 0.09] }),
-    /* @__PURE__ */ store_jsx(M, { m: fm, p: [0, -h / 2 - t - 0.02, 0.1], s: [w + 0.34, 0.05, 0.2] }),
+    /* @__PURE__ */ store_jsx(store_M, { m: glass ?? m.day, g: plane, p: [0, 0, 5e-3], s: [w, h, 1], sh: false, rc: false }),
+    /* @__PURE__ */ store_jsx(store_M, { m: fm, p: [0, h / 2 + t / 2, 0.04], s: [w + 2 * t, t, 0.09] }),
+    /* @__PURE__ */ store_jsx(store_M, { m: fm, p: [0, -h / 2 - t / 2, 0.04], s: [w + 2 * t, t, 0.09] }),
+    /* @__PURE__ */ store_jsx(store_M, { m: fm, p: [-w / 2 - t / 2, 0, 0.04], s: [t, h, 0.09] }),
+    /* @__PURE__ */ store_jsx(store_M, { m: fm, p: [w / 2 + t / 2, 0, 0.04], s: [t, h, 0.09] }),
+    /* @__PURE__ */ store_jsx(store_M, { m: fm, p: [0, -h / 2 - t - 0.02, 0.1], s: [w + 0.34, 0.05, 0.2] }),
     mu,
     curtain && /* @__PURE__ */ jsxs(store_Fragment, { children: [
-      /* @__PURE__ */ store_jsx(M, { m: m.cloth, p: [-w / 2 + 0.06, 0, 0.14], s: [0.2, h * 0.96, 0.05], sh: false }),
-      /* @__PURE__ */ store_jsx(M, { m: m.cloth, p: [w / 2 - 0.06, 0, 0.14], s: [0.2, h * 0.96, 0.05], sh: false }),
-      /* @__PURE__ */ store_jsx(M, { m: m.cloth, p: [0, h / 2 - 0.08, 0.15], s: [w + 0.1, 0.2, 0.06], sh: false })
+      /* @__PURE__ */ store_jsx(store_M, { m: m.cloth, p: [-w / 2 + 0.06, 0, 0.14], s: [0.2, h * 0.96, 0.05], sh: false }),
+      /* @__PURE__ */ store_jsx(store_M, { m: m.cloth, p: [w / 2 - 0.06, 0, 0.14], s: [0.2, h * 0.96, 0.05], sh: false }),
+      /* @__PURE__ */ store_jsx(store_M, { m: m.cloth, p: [0, h / 2 - 0.08, 0.15], s: [w + 0.1, 0.2, 0.06], sh: false })
     ] })
   ] });
 };
 const DoorFace = ({ m, z, dz, fm, gl }) => /* @__PURE__ */ jsxs("group", { position: [0, 0, z], scale: [1, 1, dz], children: [
-  /* @__PURE__ */ store_jsx(M, { m: gl, g: plane, p: [0, 1.45, 0], s: [2.34, 1.7, 1], sh: false, rc: false }),
-  /* @__PURE__ */ store_jsx(M, { m: gl, g: plane, p: [0, 2.45, 0], s: [2.34, 0.3, 1], sh: false, rc: false }),
-  /* @__PURE__ */ store_jsx(M, { m: fm, p: [0, 0.3, 0.03], s: [2.4, 0.6, 0.07] }),
-  [-1.2, -0.55, 0.55, 1.2].map((x) => /* @__PURE__ */ store_jsx(M, { m: fm, p: [x, 1.3, 0.04], s: [0.1, 2.6, 0.09] }, x)),
-  /* @__PURE__ */ store_jsx(M, { m: fm, p: [0, 2.3, 0.04], s: [2.4, 0.1, 0.09] }),
-  /* @__PURE__ */ store_jsx(M, { m: fm, p: [0, 0.62, 0.04], s: [2.4, 0.08, 0.09] }),
-  /* @__PURE__ */ store_jsx(M, { m: fm, p: [0, 2.62, 0.04], s: [2.5, 0.1, 0.09] }),
+  /* @__PURE__ */ store_jsx(store_M, { m: gl, g: plane, p: [0, 1.45, 0], s: [2.34, 1.7, 1], sh: false, rc: false }),
+  /* @__PURE__ */ store_jsx(store_M, { m: gl, g: plane, p: [0, 2.45, 0], s: [2.34, 0.3, 1], sh: false, rc: false }),
+  /* @__PURE__ */ store_jsx(store_M, { m: fm, p: [0, 0.3, 0.03], s: [2.4, 0.6, 0.07] }),
+  [-1.2, -0.55, 0.55, 1.2].map((x) => /* @__PURE__ */ store_jsx(store_M, { m: fm, p: [x, 1.3, 0.04], s: [0.1, 2.6, 0.09] }, x)),
+  /* @__PURE__ */ store_jsx(store_M, { m: fm, p: [0, 2.3, 0.04], s: [2.4, 0.1, 0.09] }),
+  /* @__PURE__ */ store_jsx(store_M, { m: fm, p: [0, 0.62, 0.04], s: [2.4, 0.08, 0.09] }),
+  /* @__PURE__ */ store_jsx(store_M, { m: fm, p: [0, 2.62, 0.04], s: [2.5, 0.1, 0.09] }),
   [0.4, -0.4].map((x) => /* @__PURE__ */ store_jsx(Tb, { a: [x, 0.85, 0.12], b: [x, 1.35, 0.12], r: 0.016, m: m.brass }, x)),
-  /* @__PURE__ */ store_jsx(M, { m: m.brass, p: [0, 0.3, 0.075], s: [1, 0.16, 0.01], sh: false })
+  /* @__PURE__ */ store_jsx(store_M, { m: m.brass, p: [0, 0.3, 0.075], s: [1, 0.16, 0.01], sh: false })
 ] });
 const store_Pendant = ({ m, p, s = 1 }) => /* @__PURE__ */ jsxs("group", { position: p, scale: s, children: [
-  /* @__PURE__ */ store_jsx(M, { m: m.iron, g: cyl, p: [0, 0.3, 0], s: [8e-3, 0.6, 8e-3], sh: false, rc: false }),
-  /* @__PURE__ */ store_jsx(M, { m: m.iron, g: cyl, p: [0, 0.6, 0], s: [0.05, 0.03, 0.05], sh: false, rc: false }),
-  /* @__PURE__ */ store_jsx(M, { m: m.shade, g: cone, p: [0, 0.1, 0], s: [0.46, 0.2, 0.46], sh: false, rc: false }),
-  /* @__PURE__ */ store_jsx(M, { m: m.iron, g: cyl, p: [0, 0.21, 0], s: [0.025, 0.04, 0.025], sh: false, rc: false }),
-  /* @__PURE__ */ store_jsx(M, { m: m.lamp, g: circ, p: [0, 0, 0], s: [0.2, 0.2, 1], r: [Math.PI / 2, 0, 0], sh: false, rc: false }),
-  /* @__PURE__ */ store_jsx(M, { m: m.lamp, g: sph, p: [0, -0.04, 0], s: [0.07, 0.07, 0.07], sh: false, rc: false })
+  /* @__PURE__ */ store_jsx(store_M, { m: m.iron, g: cyl, p: [0, 0.3, 0], s: [8e-3, 0.6, 8e-3], sh: false, rc: false }),
+  /* @__PURE__ */ store_jsx(store_M, { m: m.iron, g: cyl, p: [0, 0.6, 0], s: [0.05, 0.03, 0.05], sh: false, rc: false }),
+  /* @__PURE__ */ store_jsx(store_M, { m: m.shade, g: cone, p: [0, 0.1, 0], s: [0.46, 0.2, 0.46], sh: false, rc: false }),
+  /* @__PURE__ */ store_jsx(store_M, { m: m.iron, g: cyl, p: [0, 0.21, 0], s: [0.025, 0.04, 0.025], sh: false, rc: false }),
+  /* @__PURE__ */ store_jsx(store_M, { m: m.lamp, g: circ, p: [0, 0, 0], s: [0.2, 0.2, 1], r: [Math.PI / 2, 0, 0], sh: false, rc: false }),
+  /* @__PURE__ */ store_jsx(store_M, { m: m.lamp, g: sph, p: [0, -0.04, 0], s: [0.07, 0.07, 0.07], sh: false, rc: false })
 ] });
 const PriceCards = ({ m }) => {
   const meshes = store_useMemo(() => {
@@ -108206,18 +108399,18 @@ const PriceCards = ({ m }) => {
 const ShelfUnits = ({ m }) => /* @__PURE__ */ store_jsx("group", { children: RUNS.map((r, ri) => {
   const aisle = !!r.top, uc = r.u0 + r.len / 2, y0 = r.yb - 0.02, H = r.levels * r.pitch, els = [];
   for (let l = 0; l <= r.levels; l++) {
-    els.push(/* @__PURE__ */ store_jsx(M, { m: m.shelfBoard, p: wpos(r, uc, -0.03, y0 + l * r.pitch), s: wsz(r, r.len, 0.04, 0.36) }, "b" + l));
-    if (l < r.levels) els.push(/* @__PURE__ */ store_jsx(M, { m: m.trim, p: wpos(r, uc, 0.158, y0 + l * r.pitch + 0.0275), s: wsz(r, r.len, 0.055, 0.02), sh: false }, "l" + l));
+    els.push(/* @__PURE__ */ store_jsx(store_M, { m: m.shelfBoard, p: wpos(r, uc, -0.03, y0 + l * r.pitch), s: wsz(r, r.len, 0.04, 0.36) }, "b" + l));
+    if (l < r.levels) els.push(/* @__PURE__ */ store_jsx(store_M, { m: m.trim, p: wpos(r, uc, 0.158, y0 + l * r.pitch + 0.0275), s: wsz(r, r.len, 0.055, 0.02), sh: false }, "l" + l));
   }
   const n = Math.round(r.len / 1.6);
-  for (let i = 0; i <= n; i++) els.push(/* @__PURE__ */ store_jsx(M, { m: m.woodD, p: wpos(r, r.u0 + r.len * i / n, 0.18, y0 + H / 2 + 0.03), s: wsz(r, 0.05, H + 0.1, 0.05) }, "u" + i));
+  for (let i = 0; i <= n; i++) els.push(/* @__PURE__ */ store_jsx(store_M, { m: m.woodD, p: wpos(r, r.u0 + r.len * i / n, 0.18, y0 + H / 2 + 0.03), s: wsz(r, 0.05, H + 0.1, 0.05) }, "u" + i));
   if (aisle) {
-    els.push(/* @__PURE__ */ store_jsx(M, { m: m.shelf, p: [r.base * (1.5 / 1.3), 1, -7.1], s: [0.12, 2, 9.8] }, "slab"));
-    els.push(/* @__PURE__ */ store_jsx(M, { m: m.trim, p: wpos(r, uc, 0.03, y0 + H + 0.08), s: wsz(r, r.len + 0.05, 0.1, 0.46) }, "cor"));
-    els.push(/* @__PURE__ */ store_jsx(M, { m: m.woodD, p: wpos(r, uc, 0.255, y0 + H + 0.06), s: wsz(r, r.len + 0.05, 0.06, 0.03), sh: false }, "cor2"));
-    [0, 1, 2, 3].forEach((i) => els.push(/* @__PURE__ */ store_jsx(M, { m: m.ad[(i + ri * 2 + 1) % 6], p: wpos(r, -11 + i * 2.5, 0.12, y0 + H + 0.35), s: wsz(r, 0.95, 0.36, 0.035) }, "ad" + i)));
-    els.push(/* @__PURE__ */ store_jsx(M, { m: m.woodD, p: wpos(r, r.u0 + r.len + 0.03, -0.03, y0 + H / 2 + 0.03), s: wsz(r, 0.05, H + 0.1, 0.4) }, "endcap"));
-  } else els.push(/* @__PURE__ */ store_jsx(M, { m: m.shelf, p: wpos(r, uc, -0.2, y0 + H / 2 + 0.03), s: wsz(r, r.len, H + 0.1, 0.03) }, "panel"));
+    els.push(/* @__PURE__ */ store_jsx(store_M, { m: m.shelf, p: [r.base * (1.5 / 1.3), 1, -7.1], s: [0.12, 2, 9.8] }, "slab"));
+    els.push(/* @__PURE__ */ store_jsx(store_M, { m: m.trim, p: wpos(r, uc, 0.03, y0 + H + 0.08), s: wsz(r, r.len + 0.05, 0.1, 0.46) }, "cor"));
+    els.push(/* @__PURE__ */ store_jsx(store_M, { m: m.woodD, p: wpos(r, uc, 0.255, y0 + H + 0.06), s: wsz(r, r.len + 0.05, 0.06, 0.03), sh: false }, "cor2"));
+    [0, 1, 2, 3].forEach((i) => els.push(/* @__PURE__ */ store_jsx(store_M, { m: m.ad[(i + ri * 2 + 1) % 6], p: wpos(r, -11 + i * 2.5, 0.12, y0 + H + 0.35), s: wsz(r, 0.95, 0.36, 0.035) }, "ad" + i)));
+    els.push(/* @__PURE__ */ store_jsx(store_M, { m: m.woodD, p: wpos(r, r.u0 + r.len + 0.03, -0.03, y0 + H / 2 + 0.03), s: wsz(r, 0.05, H + 0.1, 0.4) }, "endcap"));
+  } else els.push(/* @__PURE__ */ store_jsx(store_M, { m: m.shelf, p: wpos(r, uc, -0.2, y0 + H / 2 + 0.03), s: wsz(r, r.len, H + 0.1, 0.03) }, "panel"));
   return /* @__PURE__ */ store_jsx("group", { children: els }, ri);
 }) });
 const store_Set = ({ m, f }) => {
@@ -108229,192 +108422,192 @@ const store_Set = ({ m, f }) => {
   m.brass.color.set("#ffffff").lerp(new store_THREE.Color("#8091c8"), k);
   const pend = [[0, 2.95, -10], [0, 2.95, -6], [0, 2.95, -2], [0, 2.95, 1.5], [-2.4, 2.95, 1.6], [2.6, 2.95, 1.5]];
   return /* @__PURE__ */ jsxs("group", { children: [
-    /* @__PURE__ */ store_jsx(M, { m: m.floor, g: plane, p: [0, 0, -5], s: [8, 18, 1], r: [-Math.PI / 2, 0, 0], sh: false }),
-    /* @__PURE__ */ store_jsx(M, { m: m.wall, p: [0, 1.8, -14], s: [8, 3.6, 0.1] }),
-    /* @__PURE__ */ store_jsx(M, { m: m.wallS, p: [-4, 1.8, -5], s: [0.1, 3.6, 18] }),
-    /* @__PURE__ */ store_jsx(M, { m: m.wallS, p: [4, 1.8, -5], s: [0.1, 3.6, 18] }),
-    /* @__PURE__ */ store_jsx(M, { m: m.wall, p: [-2.6, 1.8, 4], s: [2.8, 3.6, 0.1] }),
-    /* @__PURE__ */ store_jsx(M, { m: m.wall, p: [2.6, 1.8, 4], s: [2.8, 3.6, 0.1] }),
-    /* @__PURE__ */ store_jsx(M, { m: m.wall, p: [0, 3.1, 4], s: [2.4, 1, 0.1] }),
-    /* @__PURE__ */ store_jsx(M, { m: m.tin, g: plane, p: [0, 3.6, -5], s: [8, 18, 1], r: [Math.PI / 2, 0, 0], sh: false, rc: false }),
-    [-13, -10, -7, -4, -1, 2].map((z) => /* @__PURE__ */ store_jsx(M, { m: m.woodD, p: [0, 3.5, z], s: [8, 0.2, 0.26], sh: false, rc: false }, z)),
-    /* @__PURE__ */ store_jsx(M, { m: m.woodD, p: [0, 3.5, -13.95], s: [8, 0.2, 0.1], sh: false, rc: false }),
-    /* @__PURE__ */ store_jsx(M, { m: m.roof, p: [0, 3.72, -5], s: [8.2, 0.2, 18.4], sh: false }),
+    /* @__PURE__ */ store_jsx(store_M, { m: m.floor, g: plane, p: [0, 0, -5], s: [8, 18, 1], r: [-Math.PI / 2, 0, 0], sh: false }),
+    /* @__PURE__ */ store_jsx(store_M, { m: m.wall, p: [0, 1.8, -14], s: [8, 3.6, 0.1] }),
+    /* @__PURE__ */ store_jsx(store_M, { m: m.wallS, p: [-4, 1.8, -5], s: [0.1, 3.6, 18] }),
+    /* @__PURE__ */ store_jsx(store_M, { m: m.wallS, p: [4, 1.8, -5], s: [0.1, 3.6, 18] }),
+    /* @__PURE__ */ store_jsx(store_M, { m: m.wall, p: [-2.6, 1.8, 4], s: [2.8, 3.6, 0.1] }),
+    /* @__PURE__ */ store_jsx(store_M, { m: m.wall, p: [2.6, 1.8, 4], s: [2.8, 3.6, 0.1] }),
+    /* @__PURE__ */ store_jsx(store_M, { m: m.wall, p: [0, 3.1, 4], s: [2.4, 1, 0.1] }),
+    /* @__PURE__ */ store_jsx(store_M, { m: m.tin, g: plane, p: [0, 3.6, -5], s: [8, 18, 1], r: [Math.PI / 2, 0, 0], sh: false, rc: false }),
+    [-13, -10, -7, -4, -1, 2].map((z) => /* @__PURE__ */ store_jsx(store_M, { m: m.woodD, p: [0, 3.5, z], s: [8, 0.2, 0.26], sh: false, rc: false }, z)),
+    /* @__PURE__ */ store_jsx(store_M, { m: m.woodD, p: [0, 3.5, -13.95], s: [8, 0.2, 0.1], sh: false, rc: false }),
+    /* @__PURE__ */ store_jsx(store_M, { m: m.roof, p: [0, 3.72, -5], s: [8.2, 0.2, 18.4], sh: false }),
     pend.map((p, i) => /* @__PURE__ */ store_jsx(store_Pendant, { m, p, s: i > 3 ? 0.8 : 1 }, i)),
-    /* @__PURE__ */ store_jsx(M, { m: m.woodD, p: [-3.95, 0.07, -5], s: [0.1, 0.14, 18], sh: false }),
-    /* @__PURE__ */ store_jsx(M, { m: m.woodD, p: [3.95, 0.07, -5], s: [0.1, 0.14, 18], sh: false }),
+    /* @__PURE__ */ store_jsx(store_M, { m: m.woodD, p: [-3.95, 0.07, -5], s: [0.1, 0.14, 18], sh: false }),
+    /* @__PURE__ */ store_jsx(store_M, { m: m.woodD, p: [3.95, 0.07, -5], s: [0.1, 0.14, 18], sh: false }),
     /* @__PURE__ */ store_jsx(ShelfUnits, { m }),
     /* @__PURE__ */ store_jsx(Products, { m }),
     /* @__PURE__ */ store_jsx(PriceCards, { m }),
     [-11, -7.5, -4].map((z, i) => /* @__PURE__ */ jsxs("group", { children: [
-      /* @__PURE__ */ store_jsx(M, { m: m.ad[(i + 3) % 6], p: [-3.93, 2.95, z], s: [0.04, 0.5, 1.3], sh: false }),
-      /* @__PURE__ */ store_jsx(M, { m: m.ad[(i + 1) % 6], p: [3.93, 2.95, z + 0.6], s: [0.04, 0.5, 1.3], sh: false }),
-      /* @__PURE__ */ store_jsx(M, { m: m.woodD, p: [-3.94, 2.95, z], s: [0.03, 0.58, 1.38], sh: false }),
-      /* @__PURE__ */ store_jsx(M, { m: m.woodD, p: [3.94, 2.95, z + 0.6], s: [0.03, 0.58, 1.38], sh: false })
+      /* @__PURE__ */ store_jsx(store_M, { m: m.ad[(i + 3) % 6], p: [-3.93, 2.95, z], s: [0.04, 0.5, 1.3], sh: false }),
+      /* @__PURE__ */ store_jsx(store_M, { m: m.ad[(i + 1) % 6], p: [3.93, 2.95, z + 0.6], s: [0.04, 0.5, 1.3], sh: false }),
+      /* @__PURE__ */ store_jsx(store_M, { m: m.woodD, p: [-3.94, 2.95, z], s: [0.03, 0.58, 1.38], sh: false }),
+      /* @__PURE__ */ store_jsx(store_M, { m: m.woodD, p: [3.94, 2.95, z + 0.6], s: [0.03, 0.58, 1.38], sh: false })
     ] }, z)),
     /* @__PURE__ */ store_jsx(Win, { m, p: [-3.93, 1.75, -1.2], ry: Math.PI / 2, w: 1.3, h: 1.2, gx: 2, gy: 2, curtain: true }),
     /* @__PURE__ */ store_jsx(Win, { m, p: [3.93, 1.75, 0.5], ry: -Math.PI / 2, w: 1.3, h: 1.2, gx: 2, gy: 2, curtain: true }),
     /* @__PURE__ */ store_jsx("mesh", { geometry: pyramidG(), material: m.red, position: [-2.2, 0, -1.4], castShadow: true }),
     /* @__PURE__ */ store_jsx("mesh", { geometry: pyramidG(), material: m.shade, position: [2.2, 0, -1.4], castShadow: true }),
-    /* @__PURE__ */ store_jsx(M, { m: m.ad[3], p: [-2.2, 0.62, -1.4], s: [0.5, 0.2, 0.03], sh: false, r: [0, 0.3, 0] }),
-    /* @__PURE__ */ store_jsx(M, { m: m.ad[0], p: [2.2, 0.62, -1.4], s: [0.5, 0.2, 0.03], sh: false, r: [0, -0.3, 0] }),
-    /* @__PURE__ */ store_jsx(M, { m: m.counter, p: [-2.4, 0.45, 1.6], s: [1.6, 0.9, 0.7] }),
-    /* @__PURE__ */ store_jsx(M, { m: m.counterTop, p: [-2.4, 1.015, 1.6], s: [1.72, 0.07, 0.84] }),
-    /* @__PURE__ */ store_jsx(M, { m: m.woodD, p: [-2.4, 0.04, 1.6], s: [1.64, 0.08, 0.74] }),
+    /* @__PURE__ */ store_jsx(store_M, { m: m.ad[3], p: [-2.2, 0.62, -1.4], s: [0.5, 0.2, 0.03], sh: false, r: [0, 0.3, 0] }),
+    /* @__PURE__ */ store_jsx(store_M, { m: m.ad[0], p: [2.2, 0.62, -1.4], s: [0.5, 0.2, 0.03], sh: false, r: [0, -0.3, 0] }),
+    /* @__PURE__ */ store_jsx(store_M, { m: m.counter, p: [-2.4, 0.45, 1.6], s: [1.6, 0.9, 0.7] }),
+    /* @__PURE__ */ store_jsx(store_M, { m: m.counterTop, p: [-2.4, 1.015, 1.6], s: [1.72, 0.07, 0.84] }),
+    /* @__PURE__ */ store_jsx(store_M, { m: m.woodD, p: [-2.4, 0.04, 1.6], s: [1.64, 0.08, 0.74] }),
     [0, 1, 2, 3].map((i) => /* @__PURE__ */ jsxs("group", { children: [
-      /* @__PURE__ */ store_jsx(M, { m: m.counterP, p: [-2.4 - 0.6 + i * 0.4, 0.46, 1.955], s: [0.32, 0.62, 0.03] }),
-      /* @__PURE__ */ store_jsx(M, { m: m.woodD, p: [-2.4 - 0.6 + i * 0.4, 0.46, 1.945], s: [0.36, 0.66, 0.02], sh: false })
+      /* @__PURE__ */ store_jsx(store_M, { m: m.counterP, p: [-2.4 - 0.6 + i * 0.4, 0.46, 1.955], s: [0.32, 0.62, 0.03] }),
+      /* @__PURE__ */ store_jsx(store_M, { m: m.woodD, p: [-2.4 - 0.6 + i * 0.4, 0.46, 1.945], s: [0.36, 0.66, 0.02], sh: false })
     ] }, i)),
     /* @__PURE__ */ store_jsx(Tb, { a: [-3.15, 0.16, 2], b: [-1.65, 0.16, 2], r: 0.018, m: m.brass }),
     /* @__PURE__ */ jsxs("group", { position: [-2.6, 1.05, 1.6], children: [
-      /* @__PURE__ */ store_jsx(M, { m: m.brass, p: [0, 0.1, 0], s: [0.5, 0.2, 0.42] }),
-      /* @__PURE__ */ store_jsx(M, { m: m.cream, p: [0, 0.07, 0.215], s: [0.4, 0.04, 0.012], sh: false }),
-      /* @__PURE__ */ store_jsx(M, { m: m.iron, p: [0, 0.07, 0.222], s: [0.04, 0.025, 0.01], sh: false }),
-      /* @__PURE__ */ store_jsx(M, { m: m.brass, p: [0, 0.27, -0.02], s: [0.46, 0.15, 0.34] }),
-      /* @__PURE__ */ store_jsx(M, { m: m.regKeys, g: plane, p: [0, 0.27, 0.16], s: [0.42, 0.14, 1], r: [-0.5, 0, 0], sh: false }),
-      /* @__PURE__ */ store_jsx(M, { m: m.brass, p: [0, 0.4, -0.04], s: [0.34, 0.14, 0.14] }),
-      /* @__PURE__ */ store_jsx(M, { m: m.regTag, g: plane, p: [0, 0.41, 0.032], s: [0.28, 0.1, 1], sh: false }),
-      /* @__PURE__ */ store_jsx(M, { m: m.brass, p: [0, 0.49, -0.04], s: [0.38, 0.035, 0.18] }),
+      /* @__PURE__ */ store_jsx(store_M, { m: m.brass, p: [0, 0.1, 0], s: [0.5, 0.2, 0.42] }),
+      /* @__PURE__ */ store_jsx(store_M, { m: m.cream, p: [0, 0.07, 0.215], s: [0.4, 0.04, 0.012], sh: false }),
+      /* @__PURE__ */ store_jsx(store_M, { m: m.iron, p: [0, 0.07, 0.222], s: [0.04, 0.025, 0.01], sh: false }),
+      /* @__PURE__ */ store_jsx(store_M, { m: m.brass, p: [0, 0.27, -0.02], s: [0.46, 0.15, 0.34] }),
+      /* @__PURE__ */ store_jsx(store_M, { m: m.regKeys, g: plane, p: [0, 0.27, 0.16], s: [0.42, 0.14, 1], r: [-0.5, 0, 0], sh: false }),
+      /* @__PURE__ */ store_jsx(store_M, { m: m.brass, p: [0, 0.4, -0.04], s: [0.34, 0.14, 0.14] }),
+      /* @__PURE__ */ store_jsx(store_M, { m: m.regTag, g: plane, p: [0, 0.41, 0.032], s: [0.28, 0.1, 1], sh: false }),
+      /* @__PURE__ */ store_jsx(store_M, { m: m.brass, p: [0, 0.49, -0.04], s: [0.38, 0.035, 0.18] }),
       /* @__PURE__ */ store_jsx("mesh", { geometry: sph, material: m.brass, position: [0, 0.52, -0.04], scale: 0.03 }),
       /* @__PURE__ */ store_jsx(Tb, { a: [0.26, 0.3, 0], b: [0.34, 0.38, 0], r: 0.012, m: m.brass }),
       /* @__PURE__ */ store_jsx("mesh", { geometry: sph, material: m.red, position: [0.34, 0.39, 0], scale: 0.03 })
     ] }),
     /* @__PURE__ */ jsxs("group", { position: [-1.95, 1.05, 1.62], children: [
-      /* @__PURE__ */ store_jsx(M, { m: m.iron, g: cyl, p: [0, 0.02, 0], s: [0.14, 0.04, 0.14] }),
-      /* @__PURE__ */ store_jsx(M, { m: m.cream, p: [0, 0.2, -0.02], s: [0.14, 0.34, 0.1] }),
-      /* @__PURE__ */ store_jsx(M, { m: m.dial, g: plane, p: [0, 0.3, 0.04], s: [0.2, 0.2, 1], sh: false }),
-      /* @__PURE__ */ store_jsx(M, { m: m.chrome, g: cyl, p: [0, 0.4, 0], s: [0.14, 0.015, 0.14] })
+      /* @__PURE__ */ store_jsx(store_M, { m: m.iron, g: cyl, p: [0, 0.02, 0], s: [0.14, 0.04, 0.14] }),
+      /* @__PURE__ */ store_jsx(store_M, { m: m.cream, p: [0, 0.2, -0.02], s: [0.14, 0.34, 0.1] }),
+      /* @__PURE__ */ store_jsx(store_M, { m: m.dial, g: plane, p: [0, 0.3, 0.04], s: [0.2, 0.2, 1], sh: false }),
+      /* @__PURE__ */ store_jsx(store_M, { m: m.chrome, g: cyl, p: [0, 0.4, 0], s: [0.14, 0.015, 0.14] })
     ] }),
     [[-1.78, 0], [-1.9, 1], [-1.72, 2]].map(([x, i], j) => /* @__PURE__ */ jsxs("group", { position: [x, 1.05, 1.95 - j % 2 * 0.1], children: [
-      /* @__PURE__ */ store_jsx(M, { m: m.plain, g: cyl16, p: [0, 0.08, 0], s: [0.11, 0.16, 0.11], sh: false }),
-      /* @__PURE__ */ store_jsx(M, { m: [m.red, m.green, m.bread][i], g: cyl16, p: [0, 0.17, 0], s: [0.115, 0.035, 0.115], sh: false })
+      /* @__PURE__ */ store_jsx(store_M, { m: m.plain, g: cyl16, p: [0, 0.08, 0], s: [0.11, 0.16, 0.11], sh: false }),
+      /* @__PURE__ */ store_jsx(store_M, { m: [m.red, m.green, m.bread][i], g: cyl16, p: [0, 0.17, 0], s: [0.115, 0.035, 0.115], sh: false })
     ] }, j)),
-    /* @__PURE__ */ store_jsx(M, { m: m.bread, p: [-3.05, 1.12, 1.8], s: [0.22, 0.14, 0.14] }),
-    /* @__PURE__ */ store_jsx(M, { m: m.bread, p: [-3.05, 1.26, 1.8], s: [0.2, 0.1, 0.13] }),
-    /* @__PURE__ */ store_jsx(M, { m: m.ad[2], p: [-3.93, 2.7, 1.7], s: [0.04, 0.4, 1.3], sh: false }),
-    /* @__PURE__ */ store_jsx(M, { m: m.clock, g: circ, p: [-3.9, 2.35, 0.8], s: [0.25, 0.25, 1], r: [0, Math.PI / 2, 0], sh: false, rc: false }),
-    /* @__PURE__ */ store_jsx(M, { m: m.chalk, g: plane, p: [-3.9, 1.85, 3.3], s: [0.9, 0.68, 1], r: [0, Math.PI / 2, 0], sh: false, rc: false }),
+    /* @__PURE__ */ store_jsx(store_M, { m: m.bread, p: [-3.05, 1.12, 1.8], s: [0.22, 0.14, 0.14] }),
+    /* @__PURE__ */ store_jsx(store_M, { m: m.bread, p: [-3.05, 1.26, 1.8], s: [0.2, 0.1, 0.13] }),
+    /* @__PURE__ */ store_jsx(store_M, { m: m.ad[2], p: [-3.93, 2.7, 1.7], s: [0.04, 0.4, 1.3], sh: false }),
+    /* @__PURE__ */ store_jsx(store_M, { m: m.clock, g: circ, p: [-3.9, 2.35, 0.8], s: [0.25, 0.25, 1], r: [0, Math.PI / 2, 0], sh: false, rc: false }),
+    /* @__PURE__ */ store_jsx(store_M, { m: m.chalk, g: plane, p: [-3.9, 1.85, 3.3], s: [0.9, 0.68, 1], r: [0, Math.PI / 2, 0], sh: false, rc: false }),
     /* @__PURE__ */ store_jsx(Win, { m, p: [-2.4, 1.5, 3.94], ry: Math.PI, w: 2, h: 1.5, gx: 3, gy: 2, curtain: true }),
     /* @__PURE__ */ store_jsx(Win, { m, p: [2.4, 1.5, 3.94], ry: Math.PI, w: 2, h: 1.5, gx: 3, gy: 2, curtain: true }),
-    /* @__PURE__ */ store_jsx(M, { m: m.doormat, p: [0, 0.012, 3.35], s: [1.5, 0.024, 0.8], sh: false }),
+    /* @__PURE__ */ store_jsx(store_M, { m: m.doormat, p: [0, 0.012, 3.35], s: [1.5, 0.024, 0.8], sh: false }),
     /* @__PURE__ */ jsxs("group", { position: [3.6, 0, 3.55], children: [
-      /* @__PURE__ */ store_jsx(M, { m: m.barrel, g: cyl16, p: [0, 0.3, 0], s: [0.56, 0.6, 0.56] }),
+      /* @__PURE__ */ store_jsx(store_M, { m: m.barrel, g: cyl16, p: [0, 0.3, 0], s: [0.56, 0.6, 0.56] }),
       /* @__PURE__ */ store_jsx(Tb, { a: [-0.28, 0.12, 0], b: [0.28, 0.12, 0], r: 1e-4, m: m.iron }),
-      [0.12, 0.48].map((y) => /* @__PURE__ */ store_jsx(M, { m: m.iron, g: cyl16, p: [0, y, 0], s: [0.585, 0.035, 0.585], sh: false }, y)),
-      /* @__PURE__ */ store_jsx(M, { m: m.cream, g: cyl16, p: [0, 0.61, 0], s: [0.52, 0.02, 0.52], sh: false })
+      [0.12, 0.48].map((y) => /* @__PURE__ */ store_jsx(store_M, { m: m.iron, g: cyl16, p: [0, y, 0], s: [0.585, 0.035, 0.585], sh: false }, y)),
+      /* @__PURE__ */ store_jsx(store_M, { m: m.cream, g: cyl16, p: [0, 0.61, 0], s: [0.52, 0.02, 0.52], sh: false })
     ] }),
     [[-3.45, 3.5, 0], [-3.45, 3.5, 1], [-3.35, 3.55, 2]].map(([x, z, i], j) => /* @__PURE__ */ jsxs("group", { children: [
-      /* @__PURE__ */ store_jsx(M, { m: m.crate, p: [x, 0.1 + (i === 2 ? 0.2 : 0), z - (i === 1 ? 0.45 : 0)], s: [0.55, 0.2, 0.4] }),
+      /* @__PURE__ */ store_jsx(store_M, { m: m.crate, p: [x, 0.1 + (i === 2 ? 0.2 : 0), z - (i === 1 ? 0.45 : 0)], s: [0.55, 0.2, 0.4] }),
       [0, 1, 2, 3].map((a) => /* @__PURE__ */ store_jsx("mesh", { geometry: sph12, material: [m.apple, m.orange, m.cabbage][i], position: [x - 0.2 + a * 0.13, 0.25 + (i === 2 ? 0.2 : 0), z - (i === 1 ? 0.45 : 0) + a % 2 * 0.04], scale: 0.14, castShadow: true }, a))
     ] }, j)),
-    /* @__PURE__ */ store_jsx(M, { m: m.woodD, p: [-2.2, 1.1, -13.93], s: [1, 2.2, 0.06] }),
-    /* @__PURE__ */ store_jsx(M, { m: m.green, p: [-2.2, 1.14, -13.9], s: [0.92, 2.12, 0.04] }),
-    [0.55, -0.45].map((y, i) => /* @__PURE__ */ store_jsx(M, { m: m.greenD, p: [-2.2, 1.1 + y * 0.8, -13.88], s: [0.66, i ? 0.7 : 0.8, 0.03], sh: false }, i)),
-    /* @__PURE__ */ store_jsx(M, { m: m.trim, p: [-2.2, 2.28, -13.9], s: [1.3, 0.1, 0.1] }),
-    /* @__PURE__ */ store_jsx(M, { m: m.trim, p: [-2.78, 1.1, -13.9], s: [0.1, 2.3, 0.1] }),
-    /* @__PURE__ */ store_jsx(M, { m: m.trim, p: [-1.62, 1.1, -13.9], s: [0.1, 2.3, 0.1] }),
+    /* @__PURE__ */ store_jsx(store_M, { m: m.woodD, p: [-2.2, 1.1, -13.93], s: [1, 2.2, 0.06] }),
+    /* @__PURE__ */ store_jsx(store_M, { m: m.green, p: [-2.2, 1.14, -13.9], s: [0.92, 2.12, 0.04] }),
+    [0.55, -0.45].map((y, i) => /* @__PURE__ */ store_jsx(store_M, { m: m.greenD, p: [-2.2, 1.1 + y * 0.8, -13.88], s: [0.66, i ? 0.7 : 0.8, 0.03], sh: false }, i)),
+    /* @__PURE__ */ store_jsx(store_M, { m: m.trim, p: [-2.2, 2.28, -13.9], s: [1.3, 0.1, 0.1] }),
+    /* @__PURE__ */ store_jsx(store_M, { m: m.trim, p: [-2.78, 1.1, -13.9], s: [0.1, 2.3, 0.1] }),
+    /* @__PURE__ */ store_jsx(store_M, { m: m.trim, p: [-1.62, 1.1, -13.9], s: [0.1, 2.3, 0.1] }),
     /* @__PURE__ */ store_jsx("mesh", { geometry: sph, material: m.brass, position: [-1.88, 1, -13.86], scale: 0.04 }),
-    /* @__PURE__ */ store_jsx(M, { m: m.ad[4], p: [-2.2, 2.62, -13.93], s: [1, 0.26, 0.03], sh: false }),
+    /* @__PURE__ */ store_jsx(store_M, { m: m.ad[4], p: [-2.2, 2.62, -13.93], s: [1, 0.26, 0.03], sh: false }),
     /* @__PURE__ */ store_jsx(Tb, { a: [-1.3, 1.9, -13.9], b: [-1.3, 1.9, -13.75], r: 0.012, m: m.iron }),
-    /* @__PURE__ */ store_jsx(M, { m: m.lamp, g: sph, p: [-1.3, 1.9, -13.72], s: [0.09, 0.09, 0.09], sh: false, rc: false }),
-    /* @__PURE__ */ store_jsx(M, { m: m.clock, g: circ, p: [1.4, 2.95, -13.92], s: [0.3, 0.3, 1], sh: false, rc: false }),
-    /* @__PURE__ */ store_jsx(M, { m: m.ad[0], p: [-0.6 + 0, 2.95, -13.93], s: [1.3, 0.46, 0.04], sh: false }),
-    /* @__PURE__ */ store_jsx(M, { m: m.ad[5], p: [3, 2.95, -13.93], s: [1.3, 0.46, 0.04], sh: false }),
-    [[-1.3, 0], [-1.3, 1]].map(([x, i], j) => /* @__PURE__ */ store_jsx(M, { m: m.crate, p: [x, 0.15 + i * 0.3, -13.6], s: [0.55, 0.28, 0.42] }, j)),
-    /* @__PURE__ */ store_jsx(M, { m: m.burlap, g: sph12, p: [-0.95, 0.15, -13.55], s: [0.4, 0.3, 0.3] }),
+    /* @__PURE__ */ store_jsx(store_M, { m: m.lamp, g: sph, p: [-1.3, 1.9, -13.72], s: [0.09, 0.09, 0.09], sh: false, rc: false }),
+    /* @__PURE__ */ store_jsx(store_M, { m: m.clock, g: circ, p: [1.4, 2.95, -13.92], s: [0.3, 0.3, 1], sh: false, rc: false }),
+    /* @__PURE__ */ store_jsx(store_M, { m: m.ad[0], p: [-0.6 + 0, 2.95, -13.93], s: [1.3, 0.46, 0.04], sh: false }),
+    /* @__PURE__ */ store_jsx(store_M, { m: m.ad[5], p: [3, 2.95, -13.93], s: [1.3, 0.46, 0.04], sh: false }),
+    [[-1.3, 0], [-1.3, 1]].map(([x, i], j) => /* @__PURE__ */ store_jsx(store_M, { m: m.crate, p: [x, 0.15 + i * 0.3, -13.6], s: [0.55, 0.28, 0.42] }, j)),
+    /* @__PURE__ */ store_jsx(store_M, { m: m.burlap, g: sph12, p: [-0.95, 0.15, -13.55], s: [0.4, 0.3, 0.3] }),
     [-1, 1].map((sx) => /* @__PURE__ */ jsxs("group", { children: [
-      /* @__PURE__ */ store_jsx(M, { m: m.facade, p: [sx * 2.65, 2.3, 4.12], s: [2.9, 4.6, 0.12] }),
-      /* @__PURE__ */ store_jsx(M, { m: m.green, p: [sx * 2.65, 0.3, 4.22], s: [2.9, 0.6, 0.1] }),
-      /* @__PURE__ */ store_jsx(M, { m: m.stone, p: [sx * 2.65, 0.63, 4.24], s: [2.9, 0.06, 0.16] })
+      /* @__PURE__ */ store_jsx(store_M, { m: m.facade, p: [sx * 2.65, 2.3, 4.12], s: [2.9, 4.6, 0.12] }),
+      /* @__PURE__ */ store_jsx(store_M, { m: m.green, p: [sx * 2.65, 0.3, 4.22], s: [2.9, 0.6, 0.1] }),
+      /* @__PURE__ */ store_jsx(store_M, { m: m.stone, p: [sx * 2.65, 0.63, 4.24], s: [2.9, 0.06, 0.16] })
     ] }, "fc" + sx)),
-    /* @__PURE__ */ store_jsx(M, { m: m.facade, p: [0, 3.6, 4.12], s: [2.4, 2, 0.12] }),
+    /* @__PURE__ */ store_jsx(store_M, { m: m.facade, p: [0, 3.6, 4.12], s: [2.4, 2, 0.12] }),
     /* @__PURE__ */ store_jsx(Win, { m, p: [-2.4, 1.55, 4.2], w: 2, h: 1.6, gx: 3, gy: 1, frame: m.greenD, glass: m.disp }),
     /* @__PURE__ */ store_jsx(Win, { m, p: [2.4, 1.55, 4.2], w: 2, h: 1.6, gx: 3, gy: 1, frame: m.greenD, glass: m.disp }),
     [-1, 1].map((sx) => /* @__PURE__ */ jsxs("group", { position: [sx * 1.17, 0, 4.1], rotation: [0, sx * 1.35, 0], children: [
-      /* @__PURE__ */ store_jsx(M, { m: m.greenD, p: [-sx * 0.58, 1.3, 0], s: [1.16, 2.6, 0.06] }),
-      /* @__PURE__ */ store_jsx(M, { m: m.glass, g: plane, p: [-sx * 0.58, 1.5, 0.035], s: [0.9, 1.6, 1], sh: false, rc: false })
+      /* @__PURE__ */ store_jsx(store_M, { m: m.greenD, p: [-sx * 0.58, 1.3, 0], s: [1.16, 2.6, 0.06] }),
+      /* @__PURE__ */ store_jsx(store_M, { m: m.glass, g: plane, p: [-sx * 0.58, 1.5, 0.035], s: [0.9, 1.6, 1], sh: false, rc: false })
     ] }, sx)),
-    /* @__PURE__ */ store_jsx(M, { m: m.greenD, p: [0, 2.62, 4.2], s: [2.5, 0.1, 0.12] }),
-    /* @__PURE__ */ store_jsx(M, { m: m.stone, p: [0, 0.03, 4.55], s: [2.7, 0.06, 0.7] }),
-    [-4, 4].map((x) => /* @__PURE__ */ store_jsx(M, { m: m.stone, p: [x, 2.2, 4.23], s: [0.3, 4.2, 0.18] }, x)),
-    /* @__PURE__ */ store_jsx(M, { m: m.stone, p: [0, 4.46, 4.26], s: [8.4, 0.14, 0.22] }),
-    /* @__PURE__ */ store_jsx(M, { m: m.stone, p: [0, 4.66, 4.3], s: [8.6, 0.18, 0.4] }),
-    /* @__PURE__ */ store_jsx(M, { m: m.trim, p: [0, 4.78, 4.12], s: [8.4, 0.14, 0.14] }),
-    Array.from({ length: 18 }, (_, i) => /* @__PURE__ */ store_jsx(M, { m: m.trim, p: [-3.85 + i * 0.45, 4.54, 4.32], s: [0.12, 0.12, 0.12], sh: false }, i)),
-    /* @__PURE__ */ store_jsx(M, { m: m.iron, p: [0, 3.7, 4.2], s: [3.85, 1.02, 0.05] }),
-    /* @__PURE__ */ store_jsx(M, { m: m.sign, p: [0, 3.7, 4.235], s: [3.6, 0.9, 0.05] }),
+    /* @__PURE__ */ store_jsx(store_M, { m: m.greenD, p: [0, 2.62, 4.2], s: [2.5, 0.1, 0.12] }),
+    /* @__PURE__ */ store_jsx(store_M, { m: m.stone, p: [0, 0.03, 4.55], s: [2.7, 0.06, 0.7] }),
+    [-4, 4].map((x) => /* @__PURE__ */ store_jsx(store_M, { m: m.stone, p: [x, 2.2, 4.23], s: [0.3, 4.2, 0.18] }, x)),
+    /* @__PURE__ */ store_jsx(store_M, { m: m.stone, p: [0, 4.46, 4.26], s: [8.4, 0.14, 0.22] }),
+    /* @__PURE__ */ store_jsx(store_M, { m: m.stone, p: [0, 4.66, 4.3], s: [8.6, 0.18, 0.4] }),
+    /* @__PURE__ */ store_jsx(store_M, { m: m.trim, p: [0, 4.78, 4.12], s: [8.4, 0.14, 0.14] }),
+    Array.from({ length: 18 }, (_, i) => /* @__PURE__ */ store_jsx(store_M, { m: m.trim, p: [-3.85 + i * 0.45, 4.54, 4.32], s: [0.12, 0.12, 0.12], sh: false }, i)),
+    /* @__PURE__ */ store_jsx(store_M, { m: m.iron, p: [0, 3.7, 4.2], s: [3.85, 1.02, 0.05] }),
+    /* @__PURE__ */ store_jsx(store_M, { m: m.sign, p: [0, 3.7, 4.235], s: [3.6, 0.9, 0.05] }),
     [-1.4, 1.4].map((x) => /* @__PURE__ */ jsxs("group", { children: [
       /* @__PURE__ */ store_jsx(Tb, { a: [x, 4.3, 4.24], b: [x, 4.36, 4.55], r: 0.012, m: m.iron }),
-      /* @__PURE__ */ store_jsx(M, { m: m.shade, g: cone, p: [x, 4.3, 4.56], s: [0.26, 0.14, 0.26], sh: false }),
-      /* @__PURE__ */ store_jsx(M, { m: m.lamp, g: sph, p: [x, 4.24, 4.56], s: [0.05, 0.05, 0.05], sh: false, rc: false })
+      /* @__PURE__ */ store_jsx(store_M, { m: m.shade, g: cone, p: [x, 4.3, 4.56], s: [0.26, 0.14, 0.26], sh: false }),
+      /* @__PURE__ */ store_jsx(store_M, { m: m.lamp, g: sph, p: [x, 4.24, 4.56], s: [0.05, 0.05, 0.05], sh: false, rc: false })
     ] }, x)),
-    /* @__PURE__ */ store_jsx(M, { m: m.awning, g: plane, p: [0, 2.75, 4.7], s: [8.2, 1.1, 1], r: [-0.95, 0, 0] }),
-    /* @__PURE__ */ store_jsx(M, { m: m.valance, g: plane, p: [0, 2.31, 5.16], s: [8.2, 0.26, 1], sh: false }),
+    /* @__PURE__ */ store_jsx(store_M, { m: m.awning, g: plane, p: [0, 2.75, 4.7], s: [8.2, 1.1, 1], r: [-0.95, 0, 0] }),
+    /* @__PURE__ */ store_jsx(store_M, { m: m.valance, g: plane, p: [0, 2.31, 5.16], s: [8.2, 0.26, 1], sh: false }),
     /* @__PURE__ */ store_jsx(Tb, { a: [-4.05, 2.43, 5.15], b: [4.05, 2.43, 5.15], r: 0.02, m: m.iron }),
     [-3.95, 3.95].map((x) => /* @__PURE__ */ store_jsx(Tb, { a: [x, 2.43, 5.15], b: [x, 0, 5.15], r: 0.03, m: m.iron }, x)),
     [[2.6, -0.25, "sign2"], [-2.7, 0.3, "chalk"]].map(([x, ry, mk]) => /* @__PURE__ */ jsxs("group", { position: [x, 0, 4.85], rotation: [0, ry, 0], children: [
       /* @__PURE__ */ store_jsx("mesh", { geometry: box, material: [m.woodD, m.woodD, m.woodD, m.woodD, m[mk], m.woodD], position: [0, 0.46, 0], rotation: [-0.12, 0, 0], scale: [0.64, 0.92, 0.05], castShadow: true }),
-      /* @__PURE__ */ store_jsx(M, { m: m.woodD, p: [0, 0.43, -0.2], s: [0.58, 0.88, 0.03], r: [0.2, 0, 0] })
+      /* @__PURE__ */ store_jsx(store_M, { m: m.woodD, p: [0, 0.43, -0.2], s: [0.58, 0.88, 0.03], r: [0.2, 0, 0] })
     ] }, mk)),
     /* @__PURE__ */ jsxs("group", { position: [-3.7, 0, 4.75], children: [
-      /* @__PURE__ */ store_jsx(M, { m: m.sign2, p: [0, 0.9, 0], s: [0.4, 0.5, 0.4] }),
-      /* @__PURE__ */ store_jsx(M, { m: m.iron, p: [0, 0.3, 0], s: [0.06, 0.6, 0.06] })
+      /* @__PURE__ */ store_jsx(store_M, { m: m.sign2, p: [0, 0.9, 0], s: [0.4, 0.5, 0.4] }),
+      /* @__PURE__ */ store_jsx(store_M, { m: m.iron, p: [0, 0.3, 0], s: [0.06, 0.6, 0.06] })
     ] }),
-    /* @__PURE__ */ store_jsx(M, { m: m.woodFloor, g: plane, p: [12, 0, 0.85], s: [4.2, 4.7, 1], r: [-Math.PI / 2, 0, 0], sh: false }),
-    /* @__PURE__ */ store_jsx(M, { m: m.workWall, p: [12, 1.6, -1.5], s: [4.2, 3.2, 0.1] }),
-    /* @__PURE__ */ store_jsx(M, { m: m.workWall, p: [9.95, 1.6, 1.25], s: [0.1, 3.2, 5.5] }),
-    /* @__PURE__ */ store_jsx(M, { m: m.workWall, p: [14.05, 1.6, 1.25], s: [0.1, 3.2, 5.5] }),
-    /* @__PURE__ */ store_jsx(M, { m: m.woodFloor, g: plane, p: [12, 2e-3, 3.6], s: [4.2, 0.9, 1], r: [-Math.PI / 2, 0, 0], sh: false }),
-    /* @__PURE__ */ store_jsx(M, { m: m.woodD, p: [12, 3.15, 0.85], s: [4.2, 0.12, 0.2], sh: false }),
-    /* @__PURE__ */ store_jsx(M, { m: m.woodD, p: [12, 0.08, -1.42], s: [4.2, 0.16, 0.06], sh: false }),
-    /* @__PURE__ */ store_jsx(M, { m: m.help, p: [3.94, 1.9, -1], s: [0.04, 0.6, 1.2] }),
-    /* @__PURE__ */ store_jsx(M, { m: m.peg, g: plane, p: [11.35, 1.85, -1.44], s: [2.2, 1.1, 1], sh: false }),
-    /* @__PURE__ */ store_jsx(M, { m: m.woodD, p: [11.35, 2.43, -1.44], s: [2.3, 0.06, 0.05], sh: false }),
-    /* @__PURE__ */ store_jsx(M, { m: m.woodD, p: [11.35, 1.27, -1.44], s: [2.3, 0.06, 0.05], sh: false }),
+    /* @__PURE__ */ store_jsx(store_M, { m: m.woodFloor, g: plane, p: [12, 0, 0.85], s: [4.2, 4.7, 1], r: [-Math.PI / 2, 0, 0], sh: false }),
+    /* @__PURE__ */ store_jsx(store_M, { m: m.workWall, p: [12, 1.6, -1.5], s: [4.2, 3.2, 0.1] }),
+    /* @__PURE__ */ store_jsx(store_M, { m: m.workWall, p: [9.95, 1.6, 1.25], s: [0.1, 3.2, 5.5] }),
+    /* @__PURE__ */ store_jsx(store_M, { m: m.workWall, p: [14.05, 1.6, 1.25], s: [0.1, 3.2, 5.5] }),
+    /* @__PURE__ */ store_jsx(store_M, { m: m.woodFloor, g: plane, p: [12, 2e-3, 3.6], s: [4.2, 0.9, 1], r: [-Math.PI / 2, 0, 0], sh: false }),
+    /* @__PURE__ */ store_jsx(store_M, { m: m.woodD, p: [12, 3.15, 0.85], s: [4.2, 0.12, 0.2], sh: false }),
+    /* @__PURE__ */ store_jsx(store_M, { m: m.woodD, p: [12, 0.08, -1.42], s: [4.2, 0.16, 0.06], sh: false }),
+    /* @__PURE__ */ store_jsx(store_M, { m: m.help, p: [3.94, 1.9, -1], s: [0.04, 0.6, 1.2] }),
+    /* @__PURE__ */ store_jsx(store_M, { m: m.peg, g: plane, p: [11.35, 1.85, -1.44], s: [2.2, 1.1, 1], sh: false }),
+    /* @__PURE__ */ store_jsx(store_M, { m: m.woodD, p: [11.35, 2.43, -1.44], s: [2.3, 0.06, 0.05], sh: false }),
+    /* @__PURE__ */ store_jsx(store_M, { m: m.woodD, p: [11.35, 1.27, -1.44], s: [2.3, 0.06, 0.05], sh: false }),
     /* @__PURE__ */ store_jsx(Win, { m, p: [13.25, 2.3, -1.44], w: 0.9, h: 0.8, gx: 2, gy: 2, frame: m.woodD }),
     /* @__PURE__ */ jsxs("group", { position: [11.4, 0, -1.1], children: [
-      /* @__PURE__ */ store_jsx(M, { m: m.wood, p: [0, 0.88, 0], s: [2.3, 0.07, 0.72] }),
-      [[-1.05, -0.3], [1.05, -0.3], [-1.05, 0.3], [1.05, 0.3]].map(([x, z], i) => /* @__PURE__ */ store_jsx(M, { m: m.woodD, p: [x, 0.42, z], s: [0.09, 0.84, 0.09] }, i)),
-      /* @__PURE__ */ store_jsx(M, { m: m.woodD, p: [0, 0.25, 0], s: [2.1, 0.04, 0.62] }),
-      /* @__PURE__ */ store_jsx(M, { m: m.woodD, p: [0, 0.78, 0.33], s: [2.1, 0.1, 0.03] }),
-      /* @__PURE__ */ store_jsx(M, { m: m.iron, p: [-1, 0.99, 0.2], s: [0.14, 0.14, 0.16] }),
-      /* @__PURE__ */ store_jsx(M, { m: m.chrome, p: [-1, 1.04, 0.31], s: [0.1, 0.1, 0.04] }),
+      /* @__PURE__ */ store_jsx(store_M, { m: m.wood, p: [0, 0.88, 0], s: [2.3, 0.07, 0.72] }),
+      [[-1.05, -0.3], [1.05, -0.3], [-1.05, 0.3], [1.05, 0.3]].map(([x, z], i) => /* @__PURE__ */ store_jsx(store_M, { m: m.woodD, p: [x, 0.42, z], s: [0.09, 0.84, 0.09] }, i)),
+      /* @__PURE__ */ store_jsx(store_M, { m: m.woodD, p: [0, 0.25, 0], s: [2.1, 0.04, 0.62] }),
+      /* @__PURE__ */ store_jsx(store_M, { m: m.woodD, p: [0, 0.78, 0.33], s: [2.1, 0.1, 0.03] }),
+      /* @__PURE__ */ store_jsx(store_M, { m: m.iron, p: [-1, 0.99, 0.2], s: [0.14, 0.14, 0.16] }),
+      /* @__PURE__ */ store_jsx(store_M, { m: m.chrome, p: [-1, 1.04, 0.31], s: [0.1, 0.1, 0.04] }),
       [-0.5, -0.28, -0.06, 0.16].map((x, i) => /* @__PURE__ */ jsxs("group", { children: [
-        /* @__PURE__ */ store_jsx(M, { m: m.tire, g: cyl, p: [x, 1, -0.1], s: [0.07, 0.04, 0.07], r: [Math.PI / 2, 0, 0], sh: false }),
-        /* @__PURE__ */ store_jsx(M, { m: m.chrome, g: cyl, p: [x, 1, -0.1], s: [0.03, 0.05, 0.03], r: [Math.PI / 2, 0, 0], sh: false })
+        /* @__PURE__ */ store_jsx(store_M, { m: m.tire, g: cyl, p: [x, 1, -0.1], s: [0.07, 0.04, 0.07], r: [Math.PI / 2, 0, 0], sh: false }),
+        /* @__PURE__ */ store_jsx(store_M, { m: m.chrome, g: cyl, p: [x, 1, -0.1], s: [0.03, 0.05, 0.03], r: [Math.PI / 2, 0, 0], sh: false })
       ] }, i)),
       /* @__PURE__ */ store_jsx(Tb, { a: [0.1, 0.945, 0.15], b: [0.9, 0.945, 0.15], r: 0.012, m: m.chrome }),
       /* @__PURE__ */ store_jsx(Tb, { a: [0.1, 0.945, 0.2], b: [0.8, 0.945, 0.2], r: 0.012, m: m.chrome }),
       /* @__PURE__ */ store_jsx(Tb, { a: [0.3, 0.945, 0.25], b: [0.9, 0.945, 0.25], r: 0.012, m: m.chrome }),
-      /* @__PURE__ */ store_jsx(M, { m: m.paint, g: cyl16, p: [0.6, 0.98, -0.2], s: [0.12, 0.14, 0.12] }),
-      /* @__PURE__ */ store_jsx(M, { m: m.red, g: cyl16, p: [0.78, 0.97, -0.15], s: [0.1, 0.12, 0.1] }),
-      /* @__PURE__ */ store_jsx(M, { m: m.cream, p: [0.2, 0.92, -0.2], s: [0.46, 6e-3, 0.32], r: [0, 0.2, 0], sh: false }),
-      /* @__PURE__ */ store_jsx(M, { m: m.iron, g: circ, p: [-0.3, 0.925, 0.2], s: [0.1, 0.1, 1], r: [-Math.PI / 2, 0, 0], sh: false }),
-      /* @__PURE__ */ store_jsx(M, { m: m.shade, g: cone, p: [0.3, 2.45, 0.7], s: [0.4, 0.2, 0.4], sh: false }),
-      /* @__PURE__ */ store_jsx(M, { m: m.iron, g: cyl, p: [0.3, 2.85, 0.7], s: [8e-3, 0.8, 8e-3], sh: false }),
-      /* @__PURE__ */ store_jsx(M, { m: m.lamp, g: sph, p: [0.3, 2.34, 0.7], s: [0.09, 0.09, 0.09], sh: false, rc: false })
+      /* @__PURE__ */ store_jsx(store_M, { m: m.paint, g: cyl16, p: [0.6, 0.98, -0.2], s: [0.12, 0.14, 0.12] }),
+      /* @__PURE__ */ store_jsx(store_M, { m: m.red, g: cyl16, p: [0.78, 0.97, -0.15], s: [0.1, 0.12, 0.1] }),
+      /* @__PURE__ */ store_jsx(store_M, { m: m.cream, p: [0.2, 0.92, -0.2], s: [0.46, 6e-3, 0.32], r: [0, 0.2, 0], sh: false }),
+      /* @__PURE__ */ store_jsx(store_M, { m: m.iron, g: circ, p: [-0.3, 0.925, 0.2], s: [0.1, 0.1, 1], r: [-Math.PI / 2, 0, 0], sh: false }),
+      /* @__PURE__ */ store_jsx(store_M, { m: m.shade, g: cone, p: [0.3, 2.45, 0.7], s: [0.4, 0.2, 0.4], sh: false }),
+      /* @__PURE__ */ store_jsx(store_M, { m: m.iron, g: cyl, p: [0.3, 2.85, 0.7], s: [8e-3, 0.8, 8e-3], sh: false }),
+      /* @__PURE__ */ store_jsx(store_M, { m: m.lamp, g: sph, p: [0.3, 2.34, 0.7], s: [0.09, 0.09, 0.09], sh: false, rc: false })
     ] }),
     /* @__PURE__ */ jsxs("group", { position: [13.3, 0, -1.15], children: [
-      [0.05, 0.6, 1.15, 1.7].map((y, i) => /* @__PURE__ */ store_jsx(M, { m: m.woodD, p: [0, y, 0], s: [1.1, 0.04, 0.5] }, i)),
-      /* @__PURE__ */ store_jsx(M, { m: m.woodD, p: [-0.54, 0.85, 0], s: [0.05, 1.7, 0.5] }),
-      /* @__PURE__ */ store_jsx(M, { m: m.woodD, p: [0.54, 0.85, 0], s: [0.05, 1.7, 0.5] }),
+      [0.05, 0.6, 1.15, 1.7].map((y, i) => /* @__PURE__ */ store_jsx(store_M, { m: m.woodD, p: [0, y, 0], s: [1.1, 0.04, 0.5] }, i)),
+      /* @__PURE__ */ store_jsx(store_M, { m: m.woodD, p: [-0.54, 0.85, 0], s: [0.05, 1.7, 0.5] }),
+      /* @__PURE__ */ store_jsx(store_M, { m: m.woodD, p: [0.54, 0.85, 0], s: [0.05, 1.7, 0.5] }),
       /* @__PURE__ */ jsxs("group", { position: [0, 0, 0], children: [
         /* @__PURE__ */ store_jsx(Basket, { m, p: [-0.15, 0.78, 0], fill: 0 }),
         /* @__PURE__ */ store_jsx(Basket, { m, p: [0.2, 0.75, 0], fill: 0 })
       ] }),
-      [-0.35, -0.15, 0.05, 0.25, 0.42].map((x, i) => /* @__PURE__ */ store_jsx(M, { m: [m.paint, m.red, m.cream, m.paint, m.red][i], g: cyl16, p: [x, 1.24, 0], s: [0.14, 0.16, 0.14] }, i)),
-      [-0.3, 0, 0.3].map((x, i) => /* @__PURE__ */ store_jsx(M, { m: m.crate, p: [x, 0.17, 0], s: [0.28, 0.2, 0.36] }, i))
+      [-0.35, -0.15, 0.05, 0.25, 0.42].map((x, i) => /* @__PURE__ */ store_jsx(store_M, { m: [m.paint, m.red, m.cream, m.paint, m.red][i], g: cyl16, p: [x, 1.24, 0], s: [0.14, 0.16, 0.14] }, i)),
+      [-0.3, 0, 0.3].map((x, i) => /* @__PURE__ */ store_jsx(store_M, { m: m.crate, p: [x, 0.17, 0], s: [0.28, 0.2, 0.36] }, i))
     ] }),
     /* @__PURE__ */ jsxs("group", { position: [10.5, 0, 0.9], children: [
       [-0.4, 0.4].map((x) => /* @__PURE__ */ jsxs("group", { children: [
         /* @__PURE__ */ store_jsx(Tb, { a: [x, 0, -0.18], b: [x, 0.72, 0], r: 0.035, m: m.wood, sq: true }),
         /* @__PURE__ */ store_jsx(Tb, { a: [x, 0, 0.18], b: [x, 0.72, 0], r: 0.035, m: m.wood, sq: true })
       ] }, x)),
-      /* @__PURE__ */ store_jsx(M, { m: m.woodFrame, p: [0, 0.76, 0], s: [1.3, 0.05, 0.24] })
+      /* @__PURE__ */ store_jsx(store_M, { m: m.woodFrame, p: [0, 0.76, 0], s: [1.3, 0.05, 0.24] })
     ] }),
-    /* @__PURE__ */ store_jsx(M, { m: m.cream, g: cone, p: [10.9, 0.05, -0.5], s: [0.4, 0.1, 0.4], sh: false }),
-    /* @__PURE__ */ store_jsx(M, { m: m.crate, p: [13.55, 0.2, 0.9], s: [0.5, 0.35, 0.4] }),
-    /* @__PURE__ */ store_jsx(M, { m: m.crate, p: [13.5, 0.5, 0.9], s: [0.45, 0.25, 0.38], r: [0, 0.3, 0] })
+    /* @__PURE__ */ store_jsx(store_M, { m: m.cream, g: cone, p: [10.9, 0.05, -0.5], s: [0.4, 0.1, 0.4], sh: false }),
+    /* @__PURE__ */ store_jsx(store_M, { m: m.crate, p: [13.55, 0.2, 0.9], s: [0.5, 0.35, 0.4] }),
+    /* @__PURE__ */ store_jsx(store_M, { m: m.crate, p: [13.5, 0.5, 0.9], s: [0.45, 0.25, 0.38], r: [0, 0.3, 0] })
   ] });
 };
 const Basket = ({ m, p, fill }) => /* @__PURE__ */ jsxs("group", { position: p, children: [
@@ -108434,12 +108627,12 @@ const Cart = ({ m, c, f }) => {
   return /* @__PURE__ */ jsxs("group", { position: c.p, rotation: [0, c.ry ?? 0, 0], scale: (c.sc ?? 1) * store_CART_K, children: [
     /* @__PURE__ */ store_jsx("mesh", { geometry: circ, material: m.blob, rotation: [-Math.PI / 2, 0, 0], position: [0, 4e-3, 0], scale: [0.42, 0.3, 1] }),
     /* @__PURE__ */ store_jsx("mesh", { geometry: frameG(wood), material: wood ? m.woodFrame : m.chrome, castShadow: true, receiveShadow: true }),
-    !wood && /* @__PURE__ */ store_jsx(M, { m: m.rubber, g: cyl, p: [-0.3, 1, 0], s: [0.021, 0.27, 0.021], r: [Math.PI / 2, 0, 0] }),
+    !wood && /* @__PURE__ */ store_jsx(store_M, { m: m.rubber, g: cyl, p: [-0.3, 1, 0], s: [0.021, 0.27, 0.021], r: [Math.PI / 2, 0, 0] }),
     wood && b1 < 0.05 && /* @__PURE__ */ store_jsx("mesh", { geometry: seatG(), material: m.woodFrame, castShadow: true, receiveShadow: true }),
     w > 1e-3 && [[-0.26, -0.2], [-0.26, 0.2], [0.26, -0.2], [0.26, 0.2]].map(([x, z], i) => /* @__PURE__ */ jsxs("group", { children: [
-      /* @__PURE__ */ store_jsx(M, { m: m.tire, g: cyl, p: [x, 0.055, z], s: [0.055 * store_pop(w), 0.034 * store_pop(w), 0.055 * store_pop(w)], r: [Math.PI / 2, 0, c.spin ?? 0] }),
-      /* @__PURE__ */ store_jsx(M, { m: m.chrome, g: cyl, p: [x, 0.055, z], s: [0.026 * store_pop(w), 0.04 * store_pop(w), 0.026 * store_pop(w)], r: [Math.PI / 2, 0, c.spin ?? 0], sh: false }),
-      !wood && /* @__PURE__ */ store_jsx(M, { m: m.chrome, p: [x, 0.11, z], s: [0.04, 0.03, 0.045], sh: false })
+      /* @__PURE__ */ store_jsx(store_M, { m: m.tire, g: cyl, p: [x, 0.055, z], s: [0.055 * store_pop(w), 0.034 * store_pop(w), 0.055 * store_pop(w)], r: [Math.PI / 2, 0, c.spin ?? 0] }),
+      /* @__PURE__ */ store_jsx(store_M, { m: m.chrome, g: cyl, p: [x, 0.055, z], s: [0.026 * store_pop(w), 0.04 * store_pop(w), 0.026 * store_pop(w)], r: [Math.PI / 2, 0, c.spin ?? 0], sh: false }),
+      !wood && /* @__PURE__ */ store_jsx(store_M, { m: m.chrome, p: [x, 0.11, z], s: [0.04, 0.03, 0.045], sh: false })
     ] }, i)),
     b1 > 1e-3 && /* @__PURE__ */ store_jsx(Basket, { m, p: [0, 0.62 + 0.14 + (1 - store_ease(b1)) * 1.4, 0], fill: c.fill ?? 0 }),
     b2 > 1e-3 && /* @__PURE__ */ store_jsx(Basket, { m, p: [0, 0.2 + 0.12 + (1 - store_ease(b2)) * 1.4, 0], fill: 0 }),
@@ -108471,13 +108664,13 @@ const Extras = ({ m, f, x }) => {
 };
 
 
-;// ./src/videos/microwave/set.tsx
+;// ./src/videos/popsicle/set.tsx
 
 
 
-const AUDIO = { voice: "microwave/voice.wav", bed: null };
+const AUDIO = { voice: "popsicle/voice.wav", bed: null };
 const useSetData = () => useMats();
-const SetBefore = ({ st }) => /* @__PURE__ */ (0,jsx_runtime.jsx)(MicroProps, { fx: st.fx });
+const SetBefore = ({ st }) => /* @__PURE__ */ (0,jsx_runtime.jsx)(PopProps, { fx: st.fx });
 const SetAfter = () => null;
 
 ;// ./src/engine/audio/sfx_api.ts
@@ -108503,47 +108696,43 @@ function cameraSfx(o = {}) {
 }
 const sfxPath = (s) => s.includes("/") ? s : `sfx/${s}.wav`;
 
-;// ./src/videos/microwave/sfx.ts
+;// ./src/videos/popsicle/sfx.ts
 
 
 
 const fr = (n) => n / 30;
-const ticks = (a, b, why) => {
-  const out = [];
-  for (let x = a; x < b - 0.05; x += 0.5) out.push(cue(x, "tick", why, 0.2));
-  return out;
-};
 const SFX = [
-  cue(clock_T("hook", "pocket") - fr(2), "paper", "he pulls out the candy bar", 0.22),
-  cue(clock_T("melted", "melted") - fr(2), "chime_down", "it has melted", 0.24),
-  cue(SHOT_REAL.lab, "type", "radar room hum and clicks", 0.2),
-  ...ticks(SHOT_REAL.warm + 0.2, clock_T("warm", "felt"), "tension: he stands beside it"),
-  cue(clock_T("warm", "felt") - fr(2), "ding", "he feels it", 0.2),
-  cue(clock_T("goo", "goo") - fr(2), "boing", "goo", 0.22),
-  cue(SHOT_REAL.shrug - WHOOSH_LEAD, "whoosh", "whip to the workshop", 0.28),
-  cue(clock_T("popcorn", "popcorn") - fr(3), "pop_soft", "the popcorn bag", 0.22),
-  cue(SHOT_REAL.kernels + 0.2, "riser", "riser before the pop", 0.22),
-  cue(clock_T("popped", "popped") - fr(1), "pop", "popcorn bursts", 0.3),
-  cue(clock_T("popped", "lab") - fr(4), "pop_soft", "more popcorn", 0.22),
-  cue(SHOT_REAL.morning - WHOOSH_LEAD, "whoosh_soft", "cut: next morning", 0.22),
-  cue(clock_T("morning", "kettle") - fr(3), "click", "the kettle goes down", 0.22),
-  ...ticks(SHOT_REAL.lean + 0.2, SHOT_REAL.boom + 0.4, "tension: the colleague leans in"),
-  cue(SHOT_REAL.boom + 0.45, "riser", "riser to the egg", 0.24),
-  cue(clock_T("boom", "exploded") - fr(1), "impact", "BOOM: the egg explodes", 0.3),
-  cue(clock_T("boom", "face"), "thud", "splat", 0.24),
-  cue(SHOT_REAL.patent - WHOOSH_LEAD, "whoosh", "whip to the patent office", 0.28),
-  cue(clock_T("patent", "patent") - fr(3), "stamp", "FILED stamp", 0.28),
-  cue(SHOT_REAL.radarange - WHOOSH_LEAD, "whoosh", "whip to Boston 1947", 0.28),
-  cue(SHOT_REAL.radarange + 0.05, "impact", "the Radarange reveal", 0.24),
-  cue(clock_T("tall", "tall") - fr(6), "riser", "the height marker climbs", 0.22),
-  cue(clock_T("heavy", "pounds") - fr(2), "thud", "750 LB", 0.28),
-  cue(clock_T("cost", "$5,000") - fr(2), "cash", "$5,000 tag", 0.26),
-  cue(clock_T("pipes", "water") - fr(2), "slide", "water runs into the pipes", 0.22),
-  cue(SHOT_REAL.nobody - WHOOSH_LEAD, "whoosh", "whip to 1950", 0.26),
-  cue(clock_T("nobody", "one") - fr(2), "buzz_wrong", "empty spot", 0.2),
-  cue(SHOT_REAL.today - WHOOSH_LEAD, "whoosh", "whip to today", 0.26),
-  cue(clock_T("pockets", "leftovers") - fr(1), "ding", "microwave beeps", 0.26),
-  cue(clock_T("pockets", "pockets") + fr(2), "pop_soft", "wink", 0.2)
+  cue(0.35, "click", "spoon taps the cup", 0.2),
+  cue(clock_T("hook", "porch") - fr(2), "slide", "the door", 0.2),
+  cue(clock_T("millions", "millions") - fr(3), "coins", "coins rain", 0.26),
+  cue(clock_T("millions", "him") - fr(1), "chime_down", "coins vanish", 0.22),
+  cue(SHOT_REAL.cup + 0.1, "pop_soft", "insert on the cup", 0.2),
+  cue(SHOT_REAL.cold + 0.1, "riser", "the night freezes", 0.2),
+  cue(clock_T("cold", "freezing") - fr(2), "chime_up", "frost", 0.2),
+  cue(clock_T("frozen", "ice") - fr(2), "ding", "solid ice", 0.22),
+  cue(clock_T("lick", "pulled") - fr(1), "pop", "it pulls free", 0.26),
+  cue(clock_T("lick", "stick") + fr(4), "boing", "he jumps", 0.22),
+  cue(SHOT_REAL.years - WHOOSH_LEAD, "whoosh", "whip to the beach", 0.28),
+  cue(SHOT_REAL.beach + 0.3, "shop_bell", "kids arrive", 0.2),
+  cue(clock_T("beach", "thousands") - fr(2), "cash", "tally climbs", 0.26),
+  cue(SHOT_REAL.twist - 0.65, "riser", "riser into the twist", 0.22),
+  cue(SHOT_REAL.twist - WHOOSH_LEAD, "whoosh", "whip to the empty shop", 0.28),
+  cue(clock_T("twist", "broke") - fr(1), "impact", "BROKE", 0.3),
+  cue(SHOT_REAL.sold + 0.3, "tick", "tension", 0.2),
+  cue(SHOT_REAL.sold + 0.8, "tick", "tension", 0.2),
+  cue(SHOT_REAL.sold + 1.3, "tick", "tension", 0.2),
+  cue(clock_T("sold", "invention") - fr(2), "stamp", "SOLD", 0.28),
+  cue(clock_T("regret", "since") - fr(2), "chime_down", "regret", 0.2),
+  cue(SHOT_REAL.after - WHOOSH_LEAD, "whoosh", "whip to the map", 0.28),
+  cue(SHOT_REAL.after + 0.5, "pop_soft", "pins pop up", 0.2),
+  cue(clock_T("payoff", "name") - fr(1), "swish", "the sign flips", 0.26),
+  cue(clock_T("payoff", "kids") + fr(10), "boing", "kids jump", 0.2),
+  cue(SHOT_REAL.twin - WHOOSH_LEAD, "whoosh_soft", "whip to the Depression", 0.24),
+  cue(clock_T("twin", "share") - fr(2), "pop", "snap in two", 0.24),
+  cue(SHOT_REAL.today - WHOOSH_LEAD, "whoosh", "whip to today", 0.28),
+  cue(clock_T("today", "billions") - fr(2), "impact", "billions rain", 0.24),
+  cue(SHOT_REAL.callback - WHOOSH_LEAD, "whoosh_soft", "whip home", 0.22),
+  cue(clock_T("callback", "leave") + fr(6), "ding", "wink", 0.2)
 ];
 
 ;// ./src/engine/audio/SfxTrack.tsx
@@ -132454,7 +132643,7 @@ addSequenceStackTraces(Folder);
 /******/ 	
 /******/ 	/* webpack/runtime/getFullHash */
 /******/ 	(() => {
-/******/ 		__webpack_require__.h = () => ("16c4b37d45af953c")
+/******/ 		__webpack_require__.h = () => ("32f7d46b1ab219d5")
 /******/ 	})();
 /******/ 	
 /******/ 	/* webpack/runtime/global */
@@ -132655,7 +132844,7 @@ addSequenceStackTraces(Folder);
 /******/ 	// This entry module is referenced by other modules so it can't be inlined
 /******/ 	__webpack_require__(6507);
 /******/ 	__webpack_require__(3999);
-/******/ 	__webpack_require__(3260);
+/******/ 	__webpack_require__(6440);
 /******/ 	__webpack_require__(3610);
 /******/ 	var __webpack_exports__ = __webpack_require__(3482);
 /******/ 	

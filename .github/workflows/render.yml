@@ -1,4 +1,4 @@
-name: render microwave
+name: render popsicle
 on: workflow_dispatch
 jobs:
   render:
@@ -8,7 +8,7 @@ jobs:
       fail-fast: false
       max-parallel: 20
       matrix:
-        include: [{"part": 1, "start": 0, "end": 180}, {"part": 2, "start": 181, "end": 361}, {"part": 3, "start": 362, "end": 542}, {"part": 4, "start": 543, "end": 723}, {"part": 5, "start": 724, "end": 904}, {"part": 6, "start": 905, "end": 1085}, {"part": 7, "start": 1086, "end": 1266}, {"part": 8, "start": 1267, "end": 1447}, {"part": 9, "start": 1448, "end": 1628}, {"part": 10, "start": 1629, "end": 1809}, {"part": 11, "start": 1810, "end": 1990}, {"part": 12, "start": 1991, "end": 2171}, {"part": 13, "start": 2172, "end": 2352}, {"part": 14, "start": 2353, "end": 2533}, {"part": 15, "start": 2534, "end": 2714}, {"part": 16, "start": 2715, "end": 2895}, {"part": 17, "start": 2896, "end": 3076}, {"part": 18, "start": 3077, "end": 3257}, {"part": 19, "start": 3258, "end": 3438}, {"part": 20, "start": 3439, "end": 3606}]
+        include: [{"part": 1, "start": 0, "end": 130}, {"part": 2, "start": 131, "end": 261}, {"part": 3, "start": 262, "end": 392}, {"part": 4, "start": 393, "end": 523}, {"part": 5, "start": 524, "end": 654}, {"part": 6, "start": 655, "end": 785}, {"part": 7, "start": 786, "end": 916}, {"part": 8, "start": 917, "end": 1047}, {"part": 9, "start": 1048, "end": 1178}, {"part": 10, "start": 1179, "end": 1309}, {"part": 11, "start": 1310, "end": 1440}, {"part": 12, "start": 1441, "end": 1571}, {"part": 13, "start": 1572, "end": 1702}, {"part": 14, "start": 1703, "end": 1833}, {"part": 15, "start": 1834, "end": 1964}, {"part": 16, "start": 1965, "end": 2095}, {"part": 17, "start": 2096, "end": 2226}, {"part": 18, "start": 2227, "end": 2357}, {"part": 19, "start": 2358, "end": 2488}, {"part": 20, "start": 2489, "end": 2619}]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -20,16 +20,16 @@ jobs:
           sudo apt-get -qq install -y libasound2t64 >/dev/null || sudo apt-get -qq install -y libasound2 >/dev/null
           pip install -q numpy pillow
       - name: remotion
-        working-directory: microwave_render
+        working-directory: popsicle_render
         run: npm install --no-audit --no-fund --loglevel=error && npx remotion browser ensure
       - name: render part ${{ matrix.part }}
-        working-directory: microwave_render
+        working-directory: popsicle_render
         run: python3 render_part.py ${{ matrix.part }} ${{ matrix.start }} ${{ matrix.end }} ../out
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: microwave_part${{ matrix.part }}
+          name: popsicle_part${{ matrix.part }}
           path: |
-            out/microwave_part${{ matrix.part }}.mp4
+            out/popsicle_part${{ matrix.part }}.mp4
             out/frames_part${{ matrix.part }}/
           retention-days: 3
