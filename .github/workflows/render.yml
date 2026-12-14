@@ -1,4 +1,4 @@
-name: render teflon
+name: render microwave
 on: workflow_dispatch
 jobs:
   render:
@@ -8,7 +8,7 @@ jobs:
       fail-fast: false
       max-parallel: 20
       matrix:
-        include: [{"part": 1, "start": 0, "end": 182}, {"part": 2, "start": 183, "end": 365}, {"part": 3, "start": 366, "end": 548}, {"part": 4, "start": 549, "end": 731}, {"part": 5, "start": 732, "end": 914}, {"part": 6, "start": 915, "end": 1097}, {"part": 7, "start": 1098, "end": 1280}, {"part": 8, "start": 1281, "end": 1463}, {"part": 9, "start": 1464, "end": 1646}, {"part": 10, "start": 1647, "end": 1829}, {"part": 11, "start": 1830, "end": 2012}, {"part": 12, "start": 2013, "end": 2195}, {"part": 13, "start": 2196, "end": 2378}, {"part": 14, "start": 2379, "end": 2561}, {"part": 15, "start": 2562, "end": 2744}, {"part": 16, "start": 2745, "end": 2927}, {"part": 17, "start": 2928, "end": 3110}, {"part": 18, "start": 3111, "end": 3293}, {"part": 19, "start": 3294, "end": 3476}, {"part": 20, "start": 3477, "end": 3658}]
+        include: [{"part": 1, "start": 0, "end": 180}, {"part": 2, "start": 181, "end": 361}, {"part": 3, "start": 362, "end": 542}, {"part": 4, "start": 543, "end": 723}, {"part": 5, "start": 724, "end": 904}, {"part": 6, "start": 905, "end": 1085}, {"part": 7, "start": 1086, "end": 1266}, {"part": 8, "start": 1267, "end": 1447}, {"part": 9, "start": 1448, "end": 1628}, {"part": 10, "start": 1629, "end": 1809}, {"part": 11, "start": 1810, "end": 1990}, {"part": 12, "start": 1991, "end": 2171}, {"part": 13, "start": 2172, "end": 2352}, {"part": 14, "start": 2353, "end": 2533}, {"part": 15, "start": 2534, "end": 2714}, {"part": 16, "start": 2715, "end": 2895}, {"part": 17, "start": 2896, "end": 3076}, {"part": 18, "start": 3077, "end": 3257}, {"part": 19, "start": 3258, "end": 3438}, {"part": 20, "start": 3439, "end": 3606}]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -20,16 +20,16 @@ jobs:
           sudo apt-get -qq install -y libasound2t64 >/dev/null || sudo apt-get -qq install -y libasound2 >/dev/null
           pip install -q numpy pillow
       - name: remotion
-        working-directory: teflon_render
+        working-directory: microwave_render
         run: npm install --no-audit --no-fund --loglevel=error && npx remotion browser ensure
       - name: render part ${{ matrix.part }}
-        working-directory: teflon_render
+        working-directory: microwave_render
         run: python3 render_part.py ${{ matrix.part }} ${{ matrix.start }} ${{ matrix.end }} ../out
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: teflon_part${{ matrix.part }}
+          name: microwave_part${{ matrix.part }}
           path: |
-            out/teflon_part${{ matrix.part }}.mp4
+            out/microwave_part${{ matrix.part }}.mp4
             out/frames_part${{ matrix.part }}/
           retention-days: 3
